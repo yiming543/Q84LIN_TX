@@ -1,0 +1,19 @@
+{
+    "configurations": [
+        {
+            "name": "Win32-PIC18F16Q84-XC8",
+            "includePath": [
+                "${workspaceFolder}",
+                "${workspaceFolder}/mcc_generated_files",
+                "${workspaceFolder}/mcc_generated_files/LINDrivers"
+            ],
+            "defines": [
+                "__18F16Q84"
+            ],
+            "compilerPath": "C:/Program Files/Microchip/xc8/vX.XX/bin/xc8-cc.exe",
+            "cStandard": "c99",
+            "intelliSenseMode": "windows-gcc-x86"
+        }
+    ],
+    "version": 4
+}
