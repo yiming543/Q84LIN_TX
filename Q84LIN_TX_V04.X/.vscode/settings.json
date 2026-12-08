@@ -4,5 +4,6 @@
         "--header-insertion=never"
     ],
     "mplab.clangd.path": "c:\\Program Files\\Microchip\\xc8\\v3.10\\bin\\xc8-clangd.exe",
-    "cmake.sourceDirectory": "D:/yiming/00work/Q84LIN_TX_V04.X/cmake/Q84LIN_TX_V03/default"
+    "cmake.sourceDirectory": "D:/yiming/00work/Q84LIN_TX_V04.X/cmake/Q84LIN_TX_V04/default",
+    "C_Cpp.intelliSenseEngine": "disabled"
 }

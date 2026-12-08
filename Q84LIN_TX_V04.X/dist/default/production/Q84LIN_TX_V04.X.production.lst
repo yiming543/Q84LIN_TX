@@ -1,7 +1,7 @@
 
 
 Microchip MPLAB XC8 Assembler V3.10 build 20250813170317 
-                                                                                               Tue Dec  8 09:54:01 2026
+                                                                                               Tue Dec  8 10:14:59 2026
 
 Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1 
      1                           	processor	18F26Q84
@@ -29213,7 +29213,7 @@ DATA                 0      0     163      0.0%
 
 
 Microchip Technology PIC18 Macro Assembler V3.10 build 20250813170317 
-Symbol Table                                                                                   Tue Dec  8 09:54:01 2026
+Symbol Table                                                                                   Tue Dec  8 10:14:59 2026
 
                               ?_swState_update 053A                                    ?_HI_BEAM_ON 053A  
                   __end_of_DMA2_SetDMAPriority 426E                      __end_of_LED_HI_BEAM_IS_ON 46F0  
