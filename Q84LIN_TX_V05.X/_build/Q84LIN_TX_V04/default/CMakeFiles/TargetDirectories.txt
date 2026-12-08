@@ -1,0 +1,4 @@
+D:/yiming/00work/Q84LIN_TX_V05.X/_build/Q84LIN_TX_V04/default/CMakeFiles/Q84LIN_TX_V04_default_default_XC8_compile.dir
+D:/yiming/00work/Q84LIN_TX_V05.X/_build/Q84LIN_TX_V04/default/CMakeFiles/Q84LIN_TX_V04_default_image_aZGieJrQ.dir
+D:/yiming/00work/Q84LIN_TX_V05.X/_build/Q84LIN_TX_V04/default/CMakeFiles/edit_cache.dir
+D:/yiming/00work/Q84LIN_TX_V05.X/_build/Q84LIN_TX_V04/default/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,22 @@
+# ninja log v6
+707	8159	8184163810278825	CMakeFiles/Q84LIN_TX_V04_default_default_XC8_compile.dir/D_/yiming/00work/Q84LIN_TX_V05.X/mcc_generated_files/device_config.c.p1	3c2a119c1e9250c0
+37	8876	8184163803537278	CMakeFiles/Q84LIN_TX_V04_default_default_XC8_compile.dir/D_/yiming/00work/Q84LIN_TX_V05.X/BOARD.c.p1	b5c2fe5ae87545f4
+75	10219	8184163803915359	CMakeFiles/Q84LIN_TX_V04_default_default_XC8_compile.dir/D_/yiming/00work/Q84LIN_TX_V05.X/LED.c.p1	a49b7bb96d50728e
+237	10370	8184163805608528	CMakeFiles/Q84LIN_TX_V04_default_default_XC8_compile.dir/D_/yiming/00work/Q84LIN_TX_V05.X/Warning_ignored.c.p1	b377207d79a15cd5
+918	10462	8184163812362091	CMakeFiles/Q84LIN_TX_V04_default_default_XC8_compile.dir/D_/yiming/00work/Q84LIN_TX_V05.X/mcc_generated_files/dma2.c.p1	a35e51c0b4083542
+800	10493	8184163811184905	CMakeFiles/Q84LIN_TX_V04_default_default_XC8_compile.dir/D_/yiming/00work/Q84LIN_TX_V05.X/mcc_generated_files/dma1.c.p1	dd188523fa7be739
+160	10734	8184163804776038	CMakeFiles/Q84LIN_TX_V04_default_default_XC8_compile.dir/D_/yiming/00work/Q84LIN_TX_V05.X/SWITCH.c.p1	6e8aa3e2c0786f3e
+396	11110	8184163807180515	CMakeFiles/Q84LIN_TX_V04_default_default_XC8_compile.dir/D_/yiming/00work/Q84LIN_TX_V05.X/lin_master_dma.c.p1	5dcedf630fb29c43
+591	11125	8184163809079143	CMakeFiles/Q84LIN_TX_V04_default_default_XC8_compile.dir/D_/yiming/00work/Q84LIN_TX_V05.X/main.c.p1	74b9d1d3ed78123c
+1019	11374	8184163813355072	CMakeFiles/Q84LIN_TX_V04_default_default_XC8_compile.dir/D_/yiming/00work/Q84LIN_TX_V05.X/mcc_generated_files/interrupt_manager.c.p1	90869419d4c5c97
+1158	11440	8184163814777843	CMakeFiles/Q84LIN_TX_V04_default_default_XC8_compile.dir/D_/yiming/00work/Q84LIN_TX_V05.X/mcc_generated_files/pin_manager.c.p1	8807c5a17f5051aa
+1303	11759	8184163816188104	CMakeFiles/Q84LIN_TX_V04_default_default_XC8_compile.dir/D_/yiming/00work/Q84LIN_TX_V05.X/mcc_generated_files/tmr0.c.p1	64de280bc53a4f0a
+1495	12014	8184163818246032	CMakeFiles/Q84LIN_TX_V04_default_default_XC8_compile.dir/D_/yiming/00work/Q84LIN_TX_V05.X/mcc_generated_files/uart1.c.p1	840d420b50f1fdcd
+1082	12028	8184163813973827	CMakeFiles/Q84LIN_TX_V04_default_default_XC8_compile.dir/D_/yiming/00work/Q84LIN_TX_V05.X/mcc_generated_files/mcc.c.p1	2e7c635468d52705
+12029	20351	8184163923513555	D:/yiming/00work/Q84LIN_TX_V05.X/out/Q84LIN_TX_V05/default.elf	9bcd675de839d834
+35	3312	8184165091964811	CMakeFiles/Q84LIN_TX_V04_default_default_XC8_compile.dir/D_/yiming/00work/Q84LIN_TX_V05.X/lin_master_dma.c.p1	5dcedf630fb29c43
+3319	9261	8184165124803650	D:/yiming/00work/Q84LIN_TX_V05.X/out/Q84LIN_TX_V05/default.elf	9bcd675de839d834
+33	3181	8184165629675032	CMakeFiles/Q84LIN_TX_V04_default_default_XC8_compile.dir/D_/yiming/00work/Q84LIN_TX_V05.X/lin_master_dma.c.p1	5dcedf630fb29c43
+3187	9372	8184165661189758	D:/yiming/00work/Q84LIN_TX_V05.X/out/Q84LIN_TX_V05/default.elf	9bcd675de839d834
+19	3368	8184166140315163	CMakeFiles/Q84LIN_TX_V04_default_default_XC8_compile.dir/D_/yiming/00work/Q84LIN_TX_V05.X/lin_master_dma.c.p1	5dcedf630fb29c43
+3374	8269	8184166173865947	D:/yiming/00work/Q84LIN_TX_V05.X/out/Q84LIN_TX_V05/default.elf	9bcd675de839d834

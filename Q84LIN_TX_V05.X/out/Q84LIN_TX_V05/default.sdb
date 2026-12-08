@@ -1,0 +1,1695 @@
+[p GLOBOPT AUTOSTATIC IEEE_FLT IEEE_DBL LFSROK EMI_WORD ]
+[d version 1.1 ]
+[d edition pro ]
+[d chip 18F26Q84 ]
+[d frameptr 1249 ]
+"81 D:\yiming\00work\Q84LIN_TX_V05.X\BOARD.c
+[e E92 . `uc
+LIN_DIR_TX 0
+LIN_DIR_RX 1
+]
+"14 D:\yiming\00work\Q84LIN_TX_V05.X\LED.c
+[e E57 . `uc
+POS 0
+DRL 1
+LO_BEAM 2
+HI_BEAM 3
+TURN_LEFT 4
+TURN_RIGHT 5
+TURN_LEFT_RESPONSE 6
+TURN_RIGHT_RESPONSE 7
+LED_COUNT 8
+]
+"26 D:\yiming\00work\Q84LIN_TX_V05.X\lin_master_dma.c
+[e E22912 . `uc
+LIN_STATE_IDLE 0
+LIN_STATE_WAIT_PID 1
+LIN_STATE_TX_DMA_BUSY 2
+LIN_STATE_RX_DMA_BUSY 3
+]
+"33
+[e E36 . `uc
+LIN_DIR_TX 0
+LIN_DIR_RX 1
+]
+"7 c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common\__lldiv.c
+[v ___lldiv __lldiv `(ul  1 e 4 0 ]
+"7 c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common\aldiv.c
+[v ___aldiv __aldiv `(l  1 e 4 0 ]
+"7 c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common\almod.c
+[v ___almod __almod `(l  1 e 4 0 ]
+"9 c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common\aodiv.c
+[v ___aodiv __aodiv `(o  1 e 8 0 ]
+"9 c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common\aomod.c
+[v ___aomod __aomod `(o  1 e 8 0 ]
+"7 c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common\atdiv.c
+[v ___atdiv __atdiv `(m  1 e 3 0 ]
+"7 c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common\atmod.c
+[v ___atmod __atmod `(m  1 e 3 0 ]
+"7 c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common\awdiv.c
+[v ___awdiv __awdiv `(i  1 e 2 0 ]
+"7 c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common\awmod.c
+[v ___awmod __awmod `(i  1 e 2 0 ]
+"4 c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common\fleq.c
+[v ___fleq __fleq `(b  1 e 0 0 ]
+"62 c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common\float.c
+[v ___ftpack __ftpack `(f  1 e 4 0 ]
+"86 c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common\ftadd.c
+[v ___ftadd __ftadd `(f  1 e 4 0 ]
+"54 c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common\ftdiv.c
+[v ___ftdiv __ftdiv `(f  1 e 4 0 ]
+"62 c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common\ftmul.c
+[v ___ftmul __ftmul `(f  1 e 4 0 ]
+"19 c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common\ftsub.c
+[v ___ftsub __ftsub `(f  1 e 4 0 ]
+"7 c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common\llmod.c
+[v ___llmod __llmod `(ul  1 e 4 0 ]
+"9 c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common\lodiv.c
+[v ___lodiv __lodiv `(uo  1 e 8 0 ]
+"9 c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common\lomod.c
+[v ___lomod __lomod `(uo  1 e 8 0 ]
+"7 c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common\ltdiv.c
+[v ___ltdiv __ltdiv `(um  1 e 3 0 ]
+"7 c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common\ltmod.c
+[v ___ltmod __ltmod `(um  1 e 3 0 ]
+"7 c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+[v ___lwdiv __lwdiv `(ui  1 e 2 0 ]
+"7 c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common\lwmod.c
+[v ___lwmod __lwmod `(ui  1 e 2 0 ]
+"10 c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common\sprcadd.c
+[v ___fladd __fladd `(d  1 e 4 0 ]
+"245
+[v ___flsub __flsub `(d  1 e 4 0 ]
+"11 c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common\sprcdiv.c
+[v ___fldiv __fldiv `(d  1 e 4 0 ]
+"8 c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common\sprcmul.c
+[v ___flmul __flmul `(d  1 e 4 0 ]
+"15 c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common\Umul16.c
+[v ___wmul __wmul `(ui  1 e 2 0 ]
+"15 c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common\Umul24.c
+[v ___tmul __tmul `(um  1 e 3 0 ]
+"15 c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common\Umul32.c
+[v ___lmul __lmul `(ul  1 e 4 0 ]
+"91 c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common\Umul64.c
+[v ___omul __omul `(uo  1 e 8 0 ]
+"89 D:\yiming\00work\Q84LIN_TX_V05.X\BOARD.c
+[v _PublishLinData PublishLinData `(v  1 s 1 PublishLinData ]
+"105
+[v _board_init board_init `(v  1 e 1 0 ]
+"118
+[v _swSetModeControl swSetModeControl `(v  1 e 1 0 ]
+"142
+[v _swSetLED swSetLED `(v  1 e 1 0 ]
+"192
+[v _swSetDATA swSetDATA `(v  1 e 1 0 ]
+"218
+[v _board_update board_update `(v  1 e 1 0 ]
+"13 D:\yiming\00work\Q84LIN_TX_V05.X\LED.c
+[v _POS_ON POS_ON `(v  1 s 1 POS_ON ]
+"20
+[v _POS_OFF POS_OFF `(v  1 s 1 POS_OFF ]
+"27
+[v _LED_POS_IS_ON LED_POS_IS_ON `(uc  1 s 1 LED_POS_IS_ON ]
+"31
+[v _DRL_ON DRL_ON `(v  1 s 1 DRL_ON ]
+"38
+[v _DRL_OFF DRL_OFF `(v  1 s 1 DRL_OFF ]
+"45
+[v _LED_DRL_IS_ON LED_DRL_IS_ON `(uc  1 s 1 LED_DRL_IS_ON ]
+"49
+[v _LO_BEAM_ON LO_BEAM_ON `(v  1 s 1 LO_BEAM_ON ]
+"56
+[v _LO_BEAM_OFF LO_BEAM_OFF `(v  1 s 1 LO_BEAM_OFF ]
+"63
+[v _LED_LO_BEAM_IS_ON LED_LO_BEAM_IS_ON `(uc  1 s 1 LED_LO_BEAM_IS_ON ]
+"67
+[v _HI_BEAM_ON HI_BEAM_ON `(v  1 s 1 HI_BEAM_ON ]
+"74
+[v _HI_BEAM_OFF HI_BEAM_OFF `(v  1 s 1 HI_BEAM_OFF ]
+"81
+[v _LED_HI_BEAM_IS_ON LED_HI_BEAM_IS_ON `(uc  1 s 1 LED_HI_BEAM_IS_ON ]
+"85
+[v _TURN_LEFT_ON TURN_LEFT_ON `(v  1 s 1 TURN_LEFT_ON ]
+"92
+[v _TURN_LEFT_OFF TURN_LEFT_OFF `(v  1 s 1 TURN_LEFT_OFF ]
+"99
+[v _LED_TURN_LEFT_IS_ON LED_TURN_LEFT_IS_ON `(uc  1 s 1 LED_TURN_LEFT_IS_ON ]
+"103
+[v _TURN_RIGHT_ON TURN_RIGHT_ON `(v  1 s 1 TURN_RIGHT_ON ]
+"110
+[v _TURN_RIGHT_OFF TURN_RIGHT_OFF `(v  1 s 1 TURN_RIGHT_OFF ]
+"117
+[v _LED_TURN_RIGHT_IS_ON LED_TURN_RIGHT_IS_ON `(uc  1 s 1 LED_TURN_RIGHT_IS_ON ]
+"170
+[v _LED_Init LED_Init `(v  1 e 1 0 ]
+"43 D:\yiming\00work\Q84LIN_TX_V05.X\lin_master_dma.c
+[v _LIN_DMA1_TxComplete_ISR LIN_DMA1_TxComplete_ISR `(v  1 s 1 LIN_DMA1_TxComplete_ISR ]
+"47
+[v _LIN_DMA2_RxComplete_ISR LIN_DMA2_RxComplete_ISR `(v  1 s 1 LIN_DMA2_RxComplete_ISR ]
+"51
+[v _LIN_Now LIN_Now `(us  1 s 2 LIN_Now ]
+"59
+[v _LIN_Elapsed LIN_Elapsed `(a  1 s 1 LIN_Elapsed ]
+"63
+[v _LIN_ProtectedId LIN_ProtectedId `(uc  1 s 1 LIN_ProtectedId ]
+"70
+[v _LIN_StopDma LIN_StopDma `(v  1 s 1 LIN_StopDma ]
+"77
+[v _LIN_ArmRxDma LIN_ArmRxDma `(v  1 s 1 LIN_ArmRxDma ]
+"89
+[v _LIN_StartTxResponse LIN_StartTxResponse `(v  1 s 1 LIN_StartTxResponse ]
+"108
+[v _LIN_ResetFrame LIN_ResetFrame `(v  1 s 1 LIN_ResetFrame ]
+"116
+[v _LIN_FinishSlot LIN_FinishSlot `(v  1 s 1 LIN_FinishSlot ]
+"136
+[v _LIN_TxIdle LIN_TxIdle `(a  1 s 1 LIN_TxIdle ]
+"141
+[v _LIN_StartHeader LIN_StartHeader `(v  1 s 1 LIN_StartHeader ]
+"156
+[v _DMA_SetDMAPriority DMA_SetDMAPriority `(v  1 e 1 0 ]
+"168
+[v _LIN_DMA_Init LIN_DMA_Init `(v  1 e 1 0 ]
+"176
+[v _LIN_DMA_SetSchedule LIN_DMA_SetSchedule `(v  1 e 1 0 ]
+"190
+[v _LIN_DMA_Tick1ms LIN_DMA_Tick1ms `(v  1 e 1 0 ]
+"194
+[v _LIN_DMA_Task LIN_DMA_Task `(v  1 e 1 0 ]
+"40 D:\yiming\00work\Q84LIN_TX_V05.X\main.c
+[v _main main `(i  1 e 2 0 ]
+"60 D:\yiming\00work\Q84LIN_TX_V05.X\mcc_generated_files\dma1.c
+[v _DMA1_Initialize DMA1_Initialize `(v  1 e 1 0 ]
+"99
+[v _DMA1_SelectSourceRegion DMA1_SelectSourceRegion `(v  1 e 1 0 ]
+"105
+[v _DMA1_SetSourceAddress DMA1_SetSourceAddress `(v  1 e 1 0 ]
+"111
+[v _DMA1_SetDestinationAddress DMA1_SetDestinationAddress `(v  1 e 1 0 ]
+"117
+[v _DMA1_SetSourceSize DMA1_SetSourceSize `(v  1 e 1 0 ]
+"123
+[v _DMA1_SetDestinationSize DMA1_SetDestinationSize `(v  1 e 1 0 ]
+"129
+[v _DMA1_GetSourcePointer DMA1_GetSourcePointer `(um  1 e 3 0 ]
+"135
+[v _DMA1_GetDestinationPointer DMA1_GetDestinationPointer `(us  1 e 2 0 ]
+"141
+[v _DMA1_SetStartTrigger DMA1_SetStartTrigger `(v  1 e 1 0 ]
+"147
+[v _DMA1_SetAbortTrigger DMA1_SetAbortTrigger `(v  1 e 1 0 ]
+"153
+[v _DMA1_StartTransfer DMA1_StartTransfer `(v  1 e 1 0 ]
+"159
+[v _DMA1_StartTransferWithTrigger DMA1_StartTransferWithTrigger `(v  1 e 1 0 ]
+"165
+[v _DMA1_StopTransfer DMA1_StopTransfer `(v  1 e 1 0 ]
+"172
+[v _DMA1_SetDMAPriority DMA1_SetDMAPriority `(v  1 e 1 0 ]
+"184
+[v _DMA1_DMASCNTI_ISR DMA1_DMASCNTI_ISR `IIH(v  1 e 1 0 ]
+"193
+[v _DMA1_SetSCNTIInterruptHandler DMA1_SetSCNTIInterruptHandler `(v  1 e 1 0 ]
+"198
+[v _DMA1_DefaultInterruptHandler DMA1_DefaultInterruptHandler `(v  1 e 1 0 ]
+"60 D:\yiming\00work\Q84LIN_TX_V05.X\mcc_generated_files\dma2.c
+[v _DMA2_Initialize DMA2_Initialize `(v  1 e 1 0 ]
+"99
+[v _DMA2_SelectSourceRegion DMA2_SelectSourceRegion `(v  1 e 1 0 ]
+"105
+[v _DMA2_SetSourceAddress DMA2_SetSourceAddress `(v  1 e 1 0 ]
+"111
+[v _DMA2_SetDestinationAddress DMA2_SetDestinationAddress `(v  1 e 1 0 ]
+"117
+[v _DMA2_SetSourceSize DMA2_SetSourceSize `(v  1 e 1 0 ]
+"123
+[v _DMA2_SetDestinationSize DMA2_SetDestinationSize `(v  1 e 1 0 ]
+"129
+[v _DMA2_GetSourcePointer DMA2_GetSourcePointer `(um  1 e 3 0 ]
+"135
+[v _DMA2_GetDestinationPointer DMA2_GetDestinationPointer `(us  1 e 2 0 ]
+"141
+[v _DMA2_SetStartTrigger DMA2_SetStartTrigger `(v  1 e 1 0 ]
+"147
+[v _DMA2_SetAbortTrigger DMA2_SetAbortTrigger `(v  1 e 1 0 ]
+"153
+[v _DMA2_StartTransfer DMA2_StartTransfer `(v  1 e 1 0 ]
+"159
+[v _DMA2_StartTransferWithTrigger DMA2_StartTransferWithTrigger `(v  1 e 1 0 ]
+"165
+[v _DMA2_StopTransfer DMA2_StopTransfer `(v  1 e 1 0 ]
+"172
+[v _DMA2_SetDMAPriority DMA2_SetDMAPriority `(v  1 e 1 0 ]
+"184
+[v _DMA2_DMADCNTI_ISR DMA2_DMADCNTI_ISR `IIH(v  1 e 1 0 ]
+"193
+[v _DMA2_SetDCNTIInterruptHandler DMA2_SetDCNTIInterruptHandler `(v  1 e 1 0 ]
+"198
+[v _DMA2_DefaultInterruptHandler DMA2_DefaultInterruptHandler `(v  1 e 1 0 ]
+"52 D:\yiming\00work\Q84LIN_TX_V05.X\mcc_generated_files\interrupt_manager.c
+[v _INTERRUPT_Initialize INTERRUPT_Initialize `(v  1 e 1 0 ]
+"78
+[v _Default_ISR Default_ISR `IIH(v  1 e 1 0 ]
+"50 D:\yiming\00work\Q84LIN_TX_V05.X\mcc_generated_files\mcc.c
+[v _SYSTEM_Initialize SYSTEM_Initialize `(v  1 e 1 0 ]
+"62
+[v _OSCILLATOR_Initialize OSCILLATOR_Initialize `(v  1 e 1 0 ]
+"76
+[v _PMD_Initialize PMD_Initialize `(v  1 e 1 0 ]
+"55 D:\yiming\00work\Q84LIN_TX_V05.X\mcc_generated_files\pin_manager.c
+[v _PIN_MANAGER_Initialize PIN_MANAGER_Initialize `(v  1 e 1 0 ]
+"120
+[v _PIN_MANAGER_IOC PIN_MANAGER_IOC `(v  1 e 1 0 ]
+"62 D:\yiming\00work\Q84LIN_TX_V05.X\mcc_generated_files\tmr0.c
+[v _TMR0_Initialize TMR0_Initialize `(v  1 e 1 0 ]
+"88
+[v _TMR0_StartTimer TMR0_StartTimer `(v  1 e 1 0 ]
+"94
+[v _TMR0_StopTimer TMR0_StopTimer `(v  1 e 1 0 ]
+"100
+[v _TMR0_ReadTimer TMR0_ReadTimer `(uc  1 e 1 0 ]
+"110
+[v _TMR0_WriteTimer TMR0_WriteTimer `(v  1 e 1 0 ]
+"116
+[v _TMR0_Reload TMR0_Reload `(v  1 e 1 0 ]
+"122
+[v _TMR0_ISR TMR0_ISR `IIH(v  1 e 1 0 ]
+"135
+[v _TMR0_SetInterruptHandler TMR0_SetInterruptHandler `(v  1 e 1 0 ]
+"139
+[v _TMR0_DefaultInterruptHandler TMR0_DefaultInterruptHandler `(v  1 e 1 0 ]
+"66 D:\yiming\00work\Q84LIN_TX_V05.X\mcc_generated_files\uart1.c
+[v _UART1_Initialize UART1_Initialize `(v  1 e 1 0 ]
+"126
+[v _UART1_is_rx_ready UART1_is_rx_ready `(a  1 e 1 0 ]
+"131
+[v _UART1_is_tx_ready UART1_is_tx_ready `(a  1 e 1 0 ]
+"136
+[v _UART1_is_tx_done UART1_is_tx_done `(a  1 e 1 0 ]
+"74 D:\yiming\00work\Q84LIN_TX_V05.X/mcc_generated_files/uart1.h
+"75
+[s S476 . 1 `uc 1 perr 1 0 :1:0 
+`uc 1 ferr 1 0 :1:1 
+`uc 1 oerr 1 0 :1:2 
+`uc 1 reserved 1 0 :5:3 
+]
+"141 D:\yiming\00work\Q84LIN_TX_V05.X\mcc_generated_files\uart1.c
+[u S481 . 1 `S476 1 . 1 0 `uc 1 status 1 0 ]
+[v _UART1_get_last_status UART1_get_last_status `(S481  1 e 1 0 ]
+"145
+[v _UART1_Read UART1_Read `(uc  1 e 1 0 ]
+"170
+[v _UART1_Write UART1_Write `(v  1 e 1 0 ]
+"183
+[v _UART1_DefaultFramingErrorHandler UART1_DefaultFramingErrorHandler `(v  1 e 1 0 ]
+"185
+[v _UART1_DefaultOverrunErrorHandler UART1_DefaultOverrunErrorHandler `(v  1 e 1 0 ]
+"187
+[v _UART1_DefaultErrorHandler UART1_DefaultErrorHandler `(v  1 e 1 0 ]
+"190
+[v _UART1_SetFramingErrorHandler UART1_SetFramingErrorHandler `(v  1 e 1 0 ]
+"194
+[v _UART1_SetOverrunErrorHandler UART1_SetOverrunErrorHandler `(v  1 e 1 0 ]
+"198
+[v _UART1_SetErrorHandler UART1_SetErrorHandler `(v  1 e 1 0 ]
+"26 D:\yiming\00work\Q84LIN_TX_V05.X\SWITCH.c
+[v _SW_POS_GET SW_POS_GET `(uc  1 s 1 SW_POS_GET ]
+"30
+[v _SW_DRL_GET SW_DRL_GET `(uc  1 s 1 SW_DRL_GET ]
+"34
+[v _SW_LO_BEAM_GET SW_LO_BEAM_GET `(uc  1 s 1 SW_LO_BEAM_GET ]
+"38
+[v _SW_HI_BEAM_GET SW_HI_BEAM_GET `(uc  1 s 1 SW_HI_BEAM_GET ]
+"42
+[v _SW_TURN_LEFT_GET SW_TURN_LEFT_GET `(uc  1 s 1 SW_TURN_LEFT_GET ]
+"46
+[v _SW_TURN_RIGHT_GET SW_TURN_RIGHT_GET `(uc  1 s 1 SW_TURN_RIGHT_GET ]
+"50
+[v _SW_POS_IS_ON SW_POS_IS_ON `(uc  1 s 1 SW_POS_IS_ON ]
+"54
+[v _SW_DRL_IS_ON SW_DRL_IS_ON `(uc  1 s 1 SW_DRL_IS_ON ]
+"58
+[v _SW_LO_BEAM_IS_ON SW_LO_BEAM_IS_ON `(uc  1 s 1 SW_LO_BEAM_IS_ON ]
+"62
+[v _SW_HI_BEAM_IS_ON SW_HI_BEAM_IS_ON `(uc  1 s 1 SW_HI_BEAM_IS_ON ]
+"66
+[v _SW_TURN_LEFT_IS_ON SW_TURN_LEFT_IS_ON `(uc  1 s 1 SW_TURN_LEFT_IS_ON ]
+"70
+[v _SW_TURN_RIGHT_IS_ON SW_TURN_RIGHT_IS_ON `(uc  1 s 1 SW_TURN_RIGHT_IS_ON ]
+"84
+[v _swState_update swState_update `(v  1 e 1 0 ]
+"21 D:\yiming\00work\Q84LIN_TX_V05.X\Warning_ignored.c
+[v _Clear_No_Call_Warning Clear_No_Call_Warning `(v  1 e 1 0 ]
+"1266 C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f26q84.h
+[v _PMD0 PMD0 `VEuc  1 e 1 @96 ]
+"1332
+[v _PMD1 PMD1 `VEuc  1 e 1 @97 ]
+"1394
+[v _PMD2 PMD2 `VEuc  1 e 1 @98 ]
+"1441
+[v _PMD3 PMD3 `VEuc  1 e 1 @99 ]
+"1492
+[v _PMD4 PMD4 `VEuc  1 e 1 @100 ]
+"1548
+[v _PMD5 PMD5 `VEuc  1 e 1 @101 ]
+"1605
+[v _PMD6 PMD6 `VEuc  1 e 1 @102 ]
+"1667
+[v _PMD7 PMD7 `VEuc  1 e 1 @103 ]
+"1729
+[v _PMD8 PMD8 `VEuc  1 e 1 @104 ]
+"5263
+[v _OSCCON1 OSCCON1 `VEuc  1 e 1 @173 ]
+"5403
+[v _OSCCON3 OSCCON3 `VEuc  1 e 1 @175 ]
+"5443
+[v _OSCTUNE OSCTUNE `VEuc  1 e 1 @176 ]
+"5501
+[v _OSCFRQ OSCFRQ `VEuc  1 e 1 @177 ]
+"5703
+[v _OSCEN OSCEN `VEuc  1 e 1 @179 ]
+"5760
+[v _PRLOCK PRLOCK `VEuc  1 e 1 @180 ]
+[s S934 . 1 `uc 1 PRLOCKED 1 0 :1:0 
+]
+"5770
+[u S936 . 1 `S934 1 . 1 0 ]
+[v _PRLOCKbits PRLOCKbits `VES936  1 e 1 @180 ]
+"5848
+[v _DMA1PR DMA1PR `VEuc  1 e 1 @182 ]
+"5916
+[v _DMA2PR DMA2PR `VEuc  1 e 1 @183 ]
+"7331
+[v _DMASELECT DMASELECT `VEuc  1 e 1 @232 ]
+"7564
+[v _DMAnDPTR DMAnDPTR `VEus  1 e 2 @236 ]
+"7711
+[v _DMAnDSZ DMAnDSZ `VEus  1 e 2 @238 ]
+"7834
+[v _DMAnDSA DMAnDSA `VEus  1 e 2 @240 ]
+"8105
+[v _DMAnSPTR DMAnSPTR `VEum  1 e 3 @244 ]
+"8311
+[v _DMAnSSZ DMAnSSZ `VEus  1 e 2 @247 ]
+"8435
+[v _DMAnSSA DMAnSSA `VEum  1 e 3 @249 ]
+"8641
+[v _DMAnCON0 DMAnCON0 `VEuc  1 e 1 @252 ]
+[s S695 . 1 `uc 1 XIP 1 0 :1:0 
+`uc 1 . 1 0 :1:1 
+`uc 1 AIRQEN 1 0 :1:2 
+`uc 1 . 1 0 :2:3 
+`uc 1 DGO 1 0 :1:5 
+`uc 1 SIRQEN 1 0 :1:6 
+`uc 1 EN 1 0 :1:7 
+]
+"8657
+[u S703 . 1 `S695 1 . 1 0 ]
+[v _DMAnCON0bits DMAnCON0bits `VES703  1 e 1 @252 ]
+"8687
+[v _DMAnCON1 DMAnCON1 `VEuc  1 e 1 @253 ]
+[s S1196 . 1 `uc 1 SSTP 1 0 :1:0 
+`uc 1 SMODE 1 0 :2:1 
+`uc 1 SMR 1 0 :2:3 
+`uc 1 DSTP 1 0 :1:5 
+`uc 1 DMODE 1 0 :2:6 
+]
+"8701
+[u S1202 . 1 `S1196 1 . 1 0 ]
+[v _DMAnCON1bits DMAnCON1bits `VES1202  1 e 1 @253 ]
+"8731
+[v _DMAnAIRQ DMAnAIRQ `VEuc  1 e 1 @254 ]
+"8801
+[v _DMAnSIRQ DMAnSIRQ `VEuc  1 e 1 @255 ]
+"24093
+[v _RB0PPS RB0PPS `VEuc  1 e 1 @521 ]
+"28836
+[v _U1RXPPS U1RXPPS `VEuc  1 e 1 @626 ]
+"31270
+[v _U1RXB U1RXB `VEuc  1 e 1 @673 ]
+"31328
+[v _U1TXB U1TXB `VEuc  1 e 1 @675 ]
+"31393
+[v _U1P1L U1P1L `VEuc  1 e 1 @677 ]
+"31413
+[v _U1P1H U1P1H `VEuc  1 e 1 @678 ]
+"31433
+[v _U1P2 U1P2 `VEus  1 e 2 @679 ]
+"31440
+[v _U1P2L U1P2L `VEuc  1 e 1 @679 ]
+"31460
+[v _U1P2H U1P2H `VEuc  1 e 1 @680 ]
+"31480
+[v _U1P3 U1P3 `VEus  1 e 2 @681 ]
+"31487
+[v _U1P3L U1P3L `VEuc  1 e 1 @681 ]
+"31507
+[v _U1P3H U1P3H `VEuc  1 e 1 @682 ]
+"31527
+[v _U1CON0 U1CON0 `VEuc  1 e 1 @683 ]
+[s S1834 . 1 `uc 1 MODE0 1 0 :1:0 
+`uc 1 MODE1 1 0 :1:1 
+`uc 1 MODE2 1 0 :1:2 
+`uc 1 MODE3 1 0 :1:3 
+]
+"31560
+[s S1839 . 1 `uc 1 U1MODE 1 0 :4:0 
+`uc 1 U1RXEN 1 0 :1:4 
+`uc 1 U1TXEN 1 0 :1:5 
+`uc 1 U1ABDEN 1 0 :1:6 
+`uc 1 U1BRGS 1 0 :1:7 
+]
+[s S1845 . 1 `uc 1 U1MODE0 1 0 :1:0 
+`uc 1 U1MODE1 1 0 :1:1 
+`uc 1 U1MODE2 1 0 :1:2 
+`uc 1 U1MODE3 1 0 :1:3 
+]
+[s S1850 . 1 `uc 1 MODE 1 0 :4:0 
+`uc 1 RXEN 1 0 :1:4 
+`uc 1 TXEN 1 0 :1:5 
+`uc 1 ABDEN 1 0 :1:6 
+`uc 1 BRGS 1 0 :1:7 
+]
+[u S1856 . 1 `S1834 1 . 1 0 `S1839 1 . 1 0 `S1845 1 . 1 0 `S1850 1 . 1 0 ]
+[v _U1CON0bits U1CON0bits `VES1856  1 e 1 @683 ]
+"31655
+[v _U1CON1 U1CON1 `VEuc  1 e 1 @684 ]
+[s S742 . 1 `uc 1 SENDB 1 0 :1:0 
+`uc 1 BRKOVR 1 0 :1:1 
+`uc 1 . 1 0 :1:2 
+`uc 1 RXBIMD 1 0 :1:3 
+`uc 1 WUE 1 0 :1:4 
+`uc 1 . 1 0 :2:5 
+`uc 1 ON 1 0 :1:7 
+]
+"31680
+[s S750 . 1 `uc 1 U1SENDB 1 0 :1:0 
+`uc 1 U1BRKOVR 1 0 :1:1 
+`uc 1 . 1 0 :1:2 
+`uc 1 U1RXBIMD 1 0 :1:3 
+`uc 1 U1WUE 1 0 :1:4 
+`uc 1 . 1 0 :2:5 
+`uc 1 U1ON 1 0 :1:7 
+]
+[u S758 . 1 `S742 1 . 1 0 `S750 1 . 1 0 ]
+[v _U1CON1bits U1CON1bits `VES758  1 e 1 @684 ]
+"31735
+[v _U1CON2 U1CON2 `VEuc  1 e 1 @685 ]
+[s S874 . 1 `uc 1 FLO 1 0 :2:0 
+`uc 1 TXPOL 1 0 :1:2 
+`uc 1 C0EN 1 0 :1:3 
+`uc 1 STP 1 0 :2:4 
+`uc 1 RXPOL 1 0 :1:6 
+`uc 1 RUNOVF 1 0 :1:7 
+]
+"31772
+[s S881 . 1 `uc 1 FLO0 1 0 :1:0 
+`uc 1 FLO1 1 0 :1:1 
+`uc 1 . 1 0 :2:2 
+`uc 1 STP0 1 0 :1:4 
+`uc 1 STP1 1 0 :1:5 
+]
+[s S887 . 1 `uc 1 U1FLO 1 0 :2:0 
+`uc 1 U1TXPOL 1 0 :1:2 
+`uc 1 U1C0EN 1 0 :1:3 
+`uc 1 U1STP 1 0 :2:4 
+`uc 1 U1RXPOL 1 0 :1:6 
+`uc 1 U1RUNOVF 1 0 :1:7 
+]
+[s S894 . 1 `uc 1 U1FLO0 1 0 :1:0 
+`uc 1 U1FLO1 1 0 :1:1 
+`uc 1 . 1 0 :2:2 
+`uc 1 U1STP0 1 0 :1:4 
+`uc 1 U1STP1 1 0 :1:5 
+]
+[u S900 . 1 `S874 1 . 1 0 `S881 1 . 1 0 `S887 1 . 1 0 `S894 1 . 1 0 ]
+[v _U1CON2bits U1CON2bits `VES900  1 e 1 @685 ]
+"31884
+[v _U1BRGL U1BRGL `VEuc  1 e 1 @686 ]
+"31904
+[v _U1BRGH U1BRGH `VEuc  1 e 1 @687 ]
+"31924
+[v _U1FIFO U1FIFO `VEuc  1 e 1 @688 ]
+[s S780 . 1 `uc 1 RXBF 1 0 :1:0 
+`uc 1 RXBE 1 0 :1:1 
+`uc 1 XON 1 0 :1:2 
+`uc 1 RXIDL 1 0 :1:3 
+`uc 1 TXBF 1 0 :1:4 
+`uc 1 TXBE 1 0 :1:5 
+`uc 1 STPMD 1 0 :1:6 
+`uc 1 TXWRE 1 0 :1:7 
+]
+"31959
+[s S789 . 1 `uc 1 U1RXBF 1 0 :1:0 
+`uc 1 U1RXBE 1 0 :1:1 
+`uc 1 U1XON 1 0 :1:2 
+`uc 1 U1RXIDL 1 0 :1:3 
+`uc 1 U1TXBF 1 0 :1:4 
+`uc 1 U1TXBE 1 0 :1:5 
+`uc 1 U1STPMD 1 0 :1:6 
+`uc 1 U1TXWRE 1 0 :1:7 
+]
+[s S798 . 1 `uc 1 . 1 0 :3:0 
+`uc 1 U1RCIDL 1 0 :1:3 
+]
+[s S801 . 1 `uc 1 . 1 0 :3:0 
+`uc 1 RCIDL 1 0 :1:3 
+]
+[u S804 . 1 `S780 1 . 1 0 `S789 1 . 1 0 `S798 1 . 1 0 `S801 1 . 1 0 ]
+[v _U1FIFObits U1FIFObits `VES804  1 e 1 @688 ]
+"32054
+[v _U1UIR U1UIR `VEuc  1 e 1 @689 ]
+"32110
+[v _U1ERRIR U1ERRIR `VEuc  1 e 1 @690 ]
+[s S834 . 1 `uc 1 TXCIF 1 0 :1:0 
+`uc 1 RXFOIF 1 0 :1:1 
+`uc 1 RXBKIF 1 0 :1:2 
+`uc 1 FERIF 1 0 :1:3 
+`uc 1 CERIF 1 0 :1:4 
+`uc 1 ABDOVF 1 0 :1:5 
+`uc 1 PERIF 1 0 :1:6 
+`uc 1 TXMTIF 1 0 :1:7 
+]
+"32137
+[s S843 . 1 `uc 1 U1TXCIF 1 0 :1:0 
+`uc 1 U1RXFOIF 1 0 :1:1 
+`uc 1 U1RXBKIF 1 0 :1:2 
+`uc 1 U1FERIF 1 0 :1:3 
+`uc 1 U1CERIF 1 0 :1:4 
+`uc 1 U1ABDOVF 1 0 :1:5 
+`uc 1 U1PERIF 1 0 :1:6 
+`uc 1 U1TXMTIF 1 0 :1:7 
+]
+[u S852 . 1 `S834 1 . 1 0 `S843 1 . 1 0 ]
+[v _U1ERRIRbits U1ERRIRbits `VES852  1 e 1 @690 ]
+"32222
+[v _U1ERRIE U1ERRIE `VEuc  1 e 1 @691 ]
+"38345
+[v _TMR0L TMR0L `VEuc  1 e 1 @792 ]
+"38483
+[v _TMR0H TMR0H `VEuc  1 e 1 @793 ]
+"38737
+[v _T0CON0 T0CON0 `VEuc  1 e 1 @794 ]
+[s S1662 . 1 `uc 1 OUTPS 1 0 :4:0 
+`uc 1 MD16 1 0 :1:4 
+`uc 1 OUT 1 0 :1:5 
+`uc 1 . 1 0 :1:6 
+`uc 1 EN 1 0 :1:7 
+]
+"38771
+[s S1668 . 1 `uc 1 T0OUTPS 1 0 :4:0 
+`uc 1 T0MD16 1 0 :1:4 
+`uc 1 T0OUT 1 0 :1:5 
+`uc 1 . 1 0 :1:6 
+`uc 1 T0EN 1 0 :1:7 
+]
+"38771
+[s S1674 . 1 `uc 1 OUTPS0 1 0 :1:0 
+`uc 1 OUTPS1 1 0 :1:1 
+`uc 1 OUTPS2 1 0 :1:2 
+`uc 1 OUTPS3 1 0 :1:3 
+`uc 1 T016BIT 1 0 :1:4 
+]
+"38771
+[s S1680 . 1 `uc 1 T0OUTPS0 1 0 :1:0 
+`uc 1 T0OUTPS1 1 0 :1:1 
+`uc 1 T0OUTPS2 1 0 :1:2 
+`uc 1 T0OUTPS3 1 0 :1:3 
+]
+"38771
+[u S1685 . 1 `S1662 1 . 1 0 `S1668 1 . 1 0 `S1674 1 . 1 0 `S1680 1 . 1 0 ]
+"38771
+"38771
+[v _T0CON0bits T0CON0bits `VES1685  1 e 1 @794 ]
+"38861
+[v _T0CON1 T0CON1 `VEuc  1 e 1 @795 ]
+[s S1455 . 1 `uc 1 ADTIP 1 0 :1:0 
+`uc 1 ADCH2IP 1 0 :1:1 
+`uc 1 ADCH3IP 1 0 :1:2 
+`uc 1 ADCH4IP 1 0 :1:3 
+`uc 1 DMA1SCNTIP 1 0 :1:4 
+`uc 1 DMA1DCNTIP 1 0 :1:5 
+`uc 1 DMA1ORIP 1 0 :1:6 
+`uc 1 DMA1AIP 1 0 :1:7 
+]
+"47731
+[s S1464 . 1 `uc 1 ADCH1IP 1 0 :1:0 
+]
+"47731
+[u S1466 . 1 `S1455 1 . 1 0 `S1464 1 . 1 0 ]
+"47731
+"47731
+[v _IPR2bits IPR2bits `VES1466  1 e 1 @868 ]
+[s S1481 . 1 `uc 1 SPI1RXIP 1 0 :1:0 
+`uc 1 SPI1TXIP 1 0 :1:1 
+`uc 1 SPI1IP 1 0 :1:2 
+`uc 1 TMR2IP 1 0 :1:3 
+`uc 1 TMR1IP 1 0 :1:4 
+`uc 1 TMR1GIP 1 0 :1:5 
+`uc 1 CCP1IP 1 0 :1:6 
+`uc 1 TMR0IP 1 0 :1:7 
+]
+"47798
+[u S1490 . 1 `S1481 1 . 1 0 ]
+"47798
+"47798
+[v _IPR3bits IPR3bits `VES1490  1 e 1 @869 ]
+[s S1434 . 1 `uc 1 INT1IP 1 0 :1:0 
+`uc 1 CLC2IP 1 0 :1:1 
+`uc 1 CWG1IP 1 0 :1:2 
+`uc 1 NCO1IP 1 0 :1:3 
+`uc 1 DMA2SCNTIP 1 0 :1:4 
+`uc 1 DMA2DCNTIP 1 0 :1:5 
+`uc 1 DMA2ORIP 1 0 :1:6 
+`uc 1 DMA2AIP 1 0 :1:7 
+]
+"47984
+[u S1443 . 1 `S1434 1 . 1 0 ]
+"47984
+"47984
+[v _IPR6bits IPR6bits `VES1443  1 e 1 @872 ]
+"59137
+[v _ANSELA ANSELA `VEuc  1 e 1 @1024 ]
+"59199
+[v _WPUA WPUA `VEuc  1 e 1 @1025 ]
+"59261
+[v _ODCONA ODCONA `VEuc  1 e 1 @1026 ]
+"59323
+[v _SLRCONA SLRCONA `VEuc  1 e 1 @1027 ]
+"59385
+[v _INLVLA INLVLA `VEuc  1 e 1 @1028 ]
+"59633
+[v _ANSELB ANSELB `VEuc  1 e 1 @1032 ]
+"59695
+[v _WPUB WPUB `VEuc  1 e 1 @1033 ]
+"59757
+[v _ODCONB ODCONB `VEuc  1 e 1 @1034 ]
+"59819
+[v _SLRCONB SLRCONB `VEuc  1 e 1 @1035 ]
+"59881
+[v _INLVLB INLVLB `VEuc  1 e 1 @1036 ]
+"60129
+[v _ANSELC ANSELC `VEuc  1 e 1 @1040 ]
+"60191
+[v _WPUC WPUC `VEuc  1 e 1 @1041 ]
+"60253
+[v _ODCONC ODCONC `VEuc  1 e 1 @1042 ]
+"60315
+[v _SLRCONC SLRCONC `VEuc  1 e 1 @1043 ]
+"60377
+[v _INLVLC INLVLC `VEuc  1 e 1 @1044 ]
+"60625
+[v _WPUE WPUE `VEuc  1 e 1 @1057 ]
+"60646
+[v _INLVLE INLVLE `VEuc  1 e 1 @1060 ]
+"63450
+[v _IVTLOCK IVTLOCK `VEuc  1 e 1 @1113 ]
+[s S1424 . 1 `uc 1 IVTLOCKED 1 0 :1:0 
+]
+"63460
+[u S1426 . 1 `S1424 1 . 1 0 ]
+"63460
+"63460
+[v _IVTLOCKbits IVTLOCKbits `VES1426  1 e 1 @1113 ]
+"63656
+[v _IVTBASEL IVTBASEL `VEuc  1 e 1 @1117 ]
+"63718
+[v _IVTBASEH IVTBASEH `VEuc  1 e 1 @1118 ]
+"63780
+[v _IVTBASEU IVTBASEU `VEuc  1 e 1 @1119 ]
+[s S1163 . 1 `uc 1 ADTIE 1 0 :1:0 
+`uc 1 ADCH2IE 1 0 :1:1 
+`uc 1 ADCH3IE 1 0 :1:2 
+`uc 1 ADCH4IE 1 0 :1:3 
+`uc 1 DMA1SCNTIE 1 0 :1:4 
+`uc 1 DMA1DCNTIE 1 0 :1:5 
+`uc 1 DMA1ORIE 1 0 :1:6 
+`uc 1 DMA1AIE 1 0 :1:7 
+]
+"66208
+[s S1172 . 1 `uc 1 ADCH1IE 1 0 :1:0 
+]
+"66208
+[u S1174 . 1 `S1163 1 . 1 0 `S1172 1 . 1 0 ]
+"66208
+"66208
+[v _PIE2bits PIE2bits `VES1174  1 e 1 @1184 ]
+[s S1634 . 1 `uc 1 SPI1RXIE 1 0 :1:0 
+`uc 1 SPI1TXIE 1 0 :1:1 
+`uc 1 SPI1IE 1 0 :1:2 
+`uc 1 TMR2IE 1 0 :1:3 
+`uc 1 TMR1IE 1 0 :1:4 
+`uc 1 TMR1GIE 1 0 :1:5 
+`uc 1 CCP1IE 1 0 :1:6 
+`uc 1 TMR0IE 1 0 :1:7 
+]
+"66275
+[u S1643 . 1 `S1634 1 . 1 0 ]
+"66275
+"66275
+[v _PIE3bits PIE3bits `VES1643  1 e 1 @1185 ]
+[s S1306 . 1 `uc 1 INT1IE 1 0 :1:0 
+`uc 1 CLC2IE 1 0 :1:1 
+`uc 1 CWG1IE 1 0 :1:2 
+`uc 1 NCO1IE 1 0 :1:3 
+`uc 1 DMA2SCNTIE 1 0 :1:4 
+`uc 1 DMA2DCNTIE 1 0 :1:5 
+`uc 1 DMA2ORIE 1 0 :1:6 
+`uc 1 DMA2AIE 1 0 :1:7 
+]
+"66461
+[u S1315 . 1 `S1306 1 . 1 0 ]
+"66461
+"66461
+[v _PIE6bits PIE6bits `VES1315  1 e 1 @1188 ]
+[s S715 . 1 `uc 1 ADTIF 1 0 :1:0 
+`uc 1 ADCH2IF 1 0 :1:1 
+`uc 1 ADCH3IF 1 0 :1:2 
+`uc 1 ADCH4IF 1 0 :1:3 
+`uc 1 DMA1SCNTIF 1 0 :1:4 
+`uc 1 DMA1DCNTIF 1 0 :1:5 
+`uc 1 DMA1ORIF 1 0 :1:6 
+`uc 1 DMA1AIF 1 0 :1:7 
+]
+"67193
+[s S724 . 1 `uc 1 ADCH1IF 1 0 :1:0 
+]
+"67193
+[u S726 . 1 `S715 1 . 1 0 `S724 1 . 1 0 ]
+"67193
+"67193
+[v _PIR2bits PIR2bits `VES726  1 e 1 @1200 ]
+[s S1613 . 1 `uc 1 SPI1RXIF 1 0 :1:0 
+`uc 1 SPI1TXIF 1 0 :1:1 
+`uc 1 SPI1IF 1 0 :1:2 
+`uc 1 TMR2IF 1 0 :1:3 
+`uc 1 TMR1IF 1 0 :1:4 
+`uc 1 TMR1GIF 1 0 :1:5 
+`uc 1 CCP1IF 1 0 :1:6 
+`uc 1 TMR0IF 1 0 :1:7 
+]
+"67260
+[u S1622 . 1 `S1613 1 . 1 0 ]
+"67260
+"67260
+[v _PIR3bits PIR3bits `VES1622  1 e 1 @1201 ]
+[s S1813 . 1 `uc 1 U1RXIF 1 0 :1:0 
+`uc 1 U1TXIF 1 0 :1:1 
+`uc 1 U1EIF 1 0 :1:2 
+`uc 1 U1IF 1 0 :1:3 
+`uc 1 CANRXIF 1 0 :1:4 
+`uc 1 CANTXIF 1 0 :1:5 
+`uc 1 PWM1PIF 1 0 :1:6 
+`uc 1 PWM1IF 1 0 :1:7 
+]
+"67322
+[u S1822 . 1 `S1813 1 . 1 0 ]
+"67322
+"67322
+[v _PIR4bits PIR4bits `VES1822  1 e 1 @1202 ]
+[s S674 . 1 `uc 1 INT1IF 1 0 :1:0 
+`uc 1 CLC2IF 1 0 :1:1 
+`uc 1 CWG1IF 1 0 :1:2 
+`uc 1 NCO1IF 1 0 :1:3 
+`uc 1 DMA2SCNTIF 1 0 :1:4 
+`uc 1 DMA2DCNTIF 1 0 :1:5 
+`uc 1 DMA2ORIF 1 0 :1:6 
+`uc 1 DMA2AIF 1 0 :1:7 
+]
+"67446
+[u S683 . 1 `S674 1 . 1 0 ]
+"67446
+"67446
+[v _PIR6bits PIR6bits `VES683  1 e 1 @1204 ]
+"68034
+[v _LATA LATA `VEuc  1 e 1 @1214 ]
+"68096
+[v _LATB LATB `VEuc  1 e 1 @1215 ]
+"68158
+[v _LATC LATC `VEuc  1 e 1 @1216 ]
+[s S280 . 1 `uc 1 LATC0 1 0 :1:0 
+`uc 1 LATC1 1 0 :1:1 
+`uc 1 LATC2 1 0 :1:2 
+`uc 1 LATC3 1 0 :1:3 
+`uc 1 LATC4 1 0 :1:4 
+`uc 1 LATC5 1 0 :1:5 
+`uc 1 LATC6 1 0 :1:6 
+`uc 1 LATC7 1 0 :1:7 
+]
+"68175
+[u S289 . 1 `S280 1 . 1 0 ]
+"68175
+"68175
+[v _LATCbits LATCbits `VES289  1 e 1 @1216 ]
+"68220
+[v _TRISA TRISA `VEuc  1 e 1 @1222 ]
+"68282
+[v _TRISB TRISB `VEuc  1 e 1 @1223 ]
+"68344
+[v _TRISC TRISC `VEuc  1 e 1 @1224 ]
+"68406
+[v _TRISE TRISE `VEuc  1 e 1 @1226 ]
+[s S368 . 1 `uc 1 RA0 1 0 :1:0 
+`uc 1 RA1 1 0 :1:1 
+`uc 1 RA2 1 0 :1:2 
+`uc 1 RA3 1 0 :1:3 
+`uc 1 RA4 1 0 :1:4 
+`uc 1 RA5 1 0 :1:5 
+`uc 1 RA6 1 0 :1:6 
+`uc 1 RA7 1 0 :1:7 
+]
+"68444
+[u S377 . 1 `S368 1 . 1 0 ]
+"68444
+"68444
+[v _PORTAbits PORTAbits `VES377  1 e 1 @1230 ]
+[s S33 . 1 `uc 1 INT0EDG 1 0 :1:0 
+`uc 1 INT1EDG 1 0 :1:1 
+`uc 1 INT2EDG 1 0 :1:2 
+`uc 1 . 1 0 :2:3 
+`uc 1 IPEN 1 0 :1:5 
+`uc 1 GIEL 1 0 :1:6 
+`uc 1 GIE 1 0 :1:7 
+]
+"68654
+[s S41 . 1 `uc 1 . 1 0 :7:0 
+`uc 1 GIEH 1 0 :1:7 
+]
+"68654
+[u S44 . 1 `S33 1 . 1 0 `S41 1 . 1 0 ]
+"68654
+"68654
+[v _INTCON0bits INTCON0bits `VES44  1 e 1 @1238 ]
+"75594
+[v _GIE GIE `VEb  1 e 0 @9911 ]
+"36 D:\yiming\00work\Q84LIN_TX_V05.X\BOARD.c
+[v _mode mode `uc  1 s 1 mode ]
+"37
+[v _controlMode controlMode `uc  1 s 1 controlMode ]
+"38
+[v _ledOff ledOff `uc  1 s 1 ledOff ]
+"39
+[v _hiBeam hiBeam `uc  1 s 1 hiBeam ]
+"40
+[v _linData linData `[8]uc  1 s 8 linData ]
+"45
+[v _ledOffData ledOffData `C[8]uc  1 s 8 ledOffData ]
+"49
+[v _linDataTable linDataTable `C[4][4][8]uc  1 s 128 linDataTable ]
+"76
+[v _tx_id00_buf tx_id00_buf `[8]uc  1 e 8 0 ]
+"77
+[v _tx_id01_buf tx_id01_buf `[8]uc  1 e 8 0 ]
+"78
+[v _rx_id10_buf rx_id10_buf `[8]uc  1 e 8 0 ]
+[s S27 . 7 `uc 1 id 1 0 `E92 1 dir 1 1 `*.39uc 1 data_ptr 2 2 `us 1 slot_delay_ms 2 4 `a 1 last_status 1 6 ]
+"81
+[v _lin_schedule lin_schedule `[3]S27  1 e 21 0 ]
+"8 D:\yiming\00work\Q84LIN_TX_V05.X\LED.c
+[v _led_states led_states `[8]uc  1 s 8 led_states ]
+[s S134 . 6 `C*.37(v 1 on 2 0 `C*.37(v 1 off 2 2 `C*.37(uc 1 is_on 2 4 ]
+"158
+[s S138 . 48 `S134 1 pos 6 0 `S134 1 drl 6 6 `S134 1 loBeam 6 12 `S134 1 hiBeam 6 18 `S134 1 turnLeft 6 24 `S134 1 turnRight 6 30 `S134 1 turnLeftResponse 6 36 `S134 1 turnRightResponse 6 42 ]
+[v _led led `CS138  1 e 48 0 ]
+"26 D:\yiming\00work\Q84LIN_TX_V05.X\lin_master_dma.c
+[v _bus_state bus_state `E22912  1 s 1 bus_state ]
+"27
+[v _tick_ms tick_ms `VEus  1 s 2 tick_ms ]
+"28
+[v _slot_started_ms slot_started_ms `us  1 s 2 slot_started_ms ]
+"29
+[v _slot_delay_ms slot_delay_ms `us  1 s 2 slot_delay_ms ]
+"30
+[v _frame_started_ms frame_started_ms `us  1 s 2 frame_started_ms ]
+"31
+[v _tx_started_ms tx_started_ms `us  1 s 2 tx_started_ms ]
+"33
+[v _sched_table sched_table `*.39S27  1 s 2 sched_table ]
+"34
+[v _sched_count sched_count `uc  1 s 1 sched_count ]
+"35
+[v _current_slot current_slot `uc  1 s 1 current_slot ]
+"37
+[v _tx_dma_done tx_dma_done `VEa  1 s 1 tx_dma_done ]
+"38
+[v _rx_dma_done rx_dma_done `VEa  1 s 1 rx_dma_done ]
+"39
+[v _dma_rx_pid dma_rx_pid `VEuc  1 s 1 dma_rx_pid ]
+"40
+[v _dma_rx_data dma_rx_data `VE[9]uc  1 s 9 dma_rx_data ]
+"41
+[v _dma_tx_data dma_tx_data `VE[8]uc  1 s 8 dma_tx_data ]
+"55 D:\yiming\00work\Q84LIN_TX_V05.X\mcc_generated_files/dma1.h
+[v _SrcVarName0 SrcVarName0 `[8]uc  1 e 8 0 ]
+"55 D:\yiming\00work\Q84LIN_TX_V05.X\mcc_generated_files/dma2.h
+[v _DstVarName1 DstVarName1 `[9]uc  1 e 9 0 ]
+"54 D:\yiming\00work\Q84LIN_TX_V05.X\mcc_generated_files\dma1.c
+[v _DMA1_SCNTI_InterruptHandler DMA1_SCNTI_InterruptHandler `*.37(v  1 e 2 0 ]
+"54 D:\yiming\00work\Q84LIN_TX_V05.X\mcc_generated_files\dma2.c
+[v _DMA2_DCNTI_InterruptHandler DMA2_DCNTI_InterruptHandler `*.37(v  1 e 2 0 ]
+"60 D:\yiming\00work\Q84LIN_TX_V05.X\mcc_generated_files\tmr0.c
+[v _TMR0_InterruptHandler TMR0_InterruptHandler `*.37(v  1 e 2 0 ]
+[s S476 . 1 `uc 1 perr 1 0 :1:0 
+`uc 1 ferr 1 0 :1:1 
+`uc 1 oerr 1 0 :1:2 
+`uc 1 reserved 1 0 :5:3 
+]
+"53 D:\yiming\00work\Q84LIN_TX_V05.X\mcc_generated_files\uart1.c
+[u S481 . 1 `S476 1 . 1 0 `uc 1 status 1 0 ]
+[v _uart1RxLastError uart1RxLastError `VES481  1 s 1 uart1RxLastError ]
+"58
+[v _UART1_FramingErrorHandler UART1_FramingErrorHandler `*.37(v  1 e 2 0 ]
+"59
+[v _UART1_OverrunErrorHandler UART1_OverrunErrorHandler `*.37(v  1 e 2 0 ]
+"60
+[v _UART1_ErrorHandler UART1_ErrorHandler `*.37(v  1 e 2 0 ]
+[s S361 . 6 `uc 1 pos 1 0 `uc 1 drl 1 1 `uc 1 loBeam 1 2 `uc 1 hiBeam 1 3 `uc 1 turnLeft 1 4 `uc 1 turnRight 1 5 ]
+"16 D:\yiming\00work\Q84LIN_TX_V05.X\SWITCH.c
+[v _sw_states sw_states `S361  1 s 6 sw_states ]
+[s S99 . 4 `C*.37(uc 1 get 2 0 `C*.37(uc 1 is_on 2 2 ]
+"75
+[s S102 . 24 `S99 1 pos 4 0 `S99 1 drl 4 4 `S99 1 loBeam 4 8 `S99 1 hiBeam 4 12 `S99 1 turnLeft 4 16 `S99 1 turnRight 4 20 ]
+[v _sw sw `CS102  1 e 24 0 ]
+"40 D:\yiming\00work\Q84LIN_TX_V05.X\main.c
+[v _main main `(i  1 e 2 0 ]
+{
+"56
+} 0
+"218 D:\yiming\00work\Q84LIN_TX_V05.X\BOARD.c
+[v _board_update board_update `(v  1 e 1 0 ]
+{
+"224
+} 0
+"118
+[v _swSetModeControl swSetModeControl `(v  1 e 1 0 ]
+{
+"140
+} 0
+"142
+[v _swSetLED swSetLED `(v  1 e 1 0 ]
+{
+"190
+} 0
+"85 D:\yiming\00work\Q84LIN_TX_V05.X\LED.c
+[v _TURN_LEFT_ON TURN_LEFT_ON `(v  1 s 1 TURN_LEFT_ON ]
+{
+"90
+} 0
+"67
+[v _HI_BEAM_ON HI_BEAM_ON `(v  1 s 1 HI_BEAM_ON ]
+{
+"72
+} 0
+"49
+[v _LO_BEAM_ON LO_BEAM_ON `(v  1 s 1 LO_BEAM_ON ]
+{
+"54
+} 0
+"31
+[v _DRL_ON DRL_ON `(v  1 s 1 DRL_ON ]
+{
+"36
+} 0
+"13
+[v _POS_ON POS_ON `(v  1 s 1 POS_ON ]
+{
+"18
+} 0
+"103
+[v _TURN_RIGHT_ON TURN_RIGHT_ON `(v  1 s 1 TURN_RIGHT_ON ]
+{
+"108
+} 0
+"66 D:\yiming\00work\Q84LIN_TX_V05.X\SWITCH.c
+[v _SW_TURN_LEFT_IS_ON SW_TURN_LEFT_IS_ON `(uc  1 s 1 SW_TURN_LEFT_IS_ON ]
+{
+"68
+} 0
+"62
+[v _SW_HI_BEAM_IS_ON SW_HI_BEAM_IS_ON `(uc  1 s 1 SW_HI_BEAM_IS_ON ]
+{
+"64
+} 0
+"58
+[v _SW_LO_BEAM_IS_ON SW_LO_BEAM_IS_ON `(uc  1 s 1 SW_LO_BEAM_IS_ON ]
+{
+"60
+} 0
+"54
+[v _SW_DRL_IS_ON SW_DRL_IS_ON `(uc  1 s 1 SW_DRL_IS_ON ]
+{
+"56
+} 0
+"50
+[v _SW_POS_IS_ON SW_POS_IS_ON `(uc  1 s 1 SW_POS_IS_ON ]
+{
+"52
+} 0
+"70
+[v _SW_TURN_RIGHT_IS_ON SW_TURN_RIGHT_IS_ON `(uc  1 s 1 SW_TURN_RIGHT_IS_ON ]
+{
+"72
+} 0
+"192 D:\yiming\00work\Q84LIN_TX_V05.X\BOARD.c
+[v _swSetDATA swSetDATA `(v  1 e 1 0 ]
+{
+"193
+[v swSetDATA@index index `uc  1 a 1 8 ]
+"194
+[v swSetDATA@selectedData selectedData `*.31Cuc  1 a 1 7 ]
+"216
+} 0
+"89
+[v _PublishLinData PublishLinData `(v  1 s 1 PublishLinData ]
+{
+"90
+[v PublishLinData@index index `uc  1 a 1 9 ]
+"91
+[v PublishLinData@globalInterruptWasEnabled globalInterruptWasEnabled `uc  1 a 1 8 ]
+"89
+[v PublishLinData@sourceData sourceData `*.39Cuc  1 p 2 6 ]
+"103
+} 0
+"105
+[v _board_init board_init `(v  1 e 1 0 ]
+{
+"116
+} 0
+"84 D:\yiming\00work\Q84LIN_TX_V05.X\SWITCH.c
+[v _swState_update swState_update `(v  1 e 1 0 ]
+{
+"91
+} 0
+"42
+[v _SW_TURN_LEFT_GET SW_TURN_LEFT_GET `(uc  1 s 1 SW_TURN_LEFT_GET ]
+{
+"44
+} 0
+"38
+[v _SW_HI_BEAM_GET SW_HI_BEAM_GET `(uc  1 s 1 SW_HI_BEAM_GET ]
+{
+"40
+} 0
+"34
+[v _SW_LO_BEAM_GET SW_LO_BEAM_GET `(uc  1 s 1 SW_LO_BEAM_GET ]
+{
+"36
+} 0
+"30
+[v _SW_DRL_GET SW_DRL_GET `(uc  1 s 1 SW_DRL_GET ]
+{
+"32
+} 0
+"26
+[v _SW_POS_GET SW_POS_GET `(uc  1 s 1 SW_POS_GET ]
+{
+"28
+} 0
+"46
+[v _SW_TURN_RIGHT_GET SW_TURN_RIGHT_GET `(uc  1 s 1 SW_TURN_RIGHT_GET ]
+{
+"48
+} 0
+"176 D:\yiming\00work\Q84LIN_TX_V05.X\lin_master_dma.c
+[v _LIN_DMA_SetSchedule LIN_DMA_SetSchedule `(v  1 e 1 0 ]
+{
+[s S27 . 7 `uc 1 id 1 0 `E92 1 dir 1 1 `*.39uc 1 data_ptr 2 2 `us 1 slot_delay_ms 2 4 `a 1 last_status 1 6 ]
+[v LIN_DMA_SetSchedule@table table `*.39S27  1 p 2 11 ]
+[v LIN_DMA_SetSchedule@count count `uc  1 p 1 13 ]
+"188
+} 0
+"168
+[v _LIN_DMA_Init LIN_DMA_Init `(v  1 e 1 0 ]
+{
+"174
+} 0
+"170 D:\yiming\00work\Q84LIN_TX_V05.X\LED.c
+[v _LED_Init LED_Init `(v  1 e 1 0 ]
+{
+"188
+} 0
+"92
+[v _TURN_LEFT_OFF TURN_LEFT_OFF `(v  1 s 1 TURN_LEFT_OFF ]
+{
+"97
+} 0
+"74
+[v _HI_BEAM_OFF HI_BEAM_OFF `(v  1 s 1 HI_BEAM_OFF ]
+{
+"79
+} 0
+"56
+[v _LO_BEAM_OFF LO_BEAM_OFF `(v  1 s 1 LO_BEAM_OFF ]
+{
+"61
+} 0
+"38
+[v _DRL_OFF DRL_OFF `(v  1 s 1 DRL_OFF ]
+{
+"43
+} 0
+"20
+[v _POS_OFF POS_OFF `(v  1 s 1 POS_OFF ]
+{
+"25
+} 0
+"110
+[v _TURN_RIGHT_OFF TURN_RIGHT_OFF `(v  1 s 1 TURN_RIGHT_OFF ]
+{
+"115
+} 0
+"117
+[v _LED_TURN_RIGHT_IS_ON LED_TURN_RIGHT_IS_ON `(uc  1 s 1 LED_TURN_RIGHT_IS_ON ]
+{
+"119
+} 0
+"99
+[v _LED_TURN_LEFT_IS_ON LED_TURN_LEFT_IS_ON `(uc  1 s 1 LED_TURN_LEFT_IS_ON ]
+{
+"101
+} 0
+"27
+[v _LED_POS_IS_ON LED_POS_IS_ON `(uc  1 s 1 LED_POS_IS_ON ]
+{
+"29
+} 0
+"63
+[v _LED_LO_BEAM_IS_ON LED_LO_BEAM_IS_ON `(uc  1 s 1 LED_LO_BEAM_IS_ON ]
+{
+"65
+} 0
+"81
+[v _LED_HI_BEAM_IS_ON LED_HI_BEAM_IS_ON `(uc  1 s 1 LED_HI_BEAM_IS_ON ]
+{
+"83
+} 0
+"45
+[v _LED_DRL_IS_ON LED_DRL_IS_ON `(uc  1 s 1 LED_DRL_IS_ON ]
+{
+"47
+} 0
+"156 D:\yiming\00work\Q84LIN_TX_V05.X\lin_master_dma.c
+[v _DMA_SetDMAPriority DMA_SetDMAPriority `(v  1 e 1 0 ]
+{
+"166
+} 0
+"21 D:\yiming\00work\Q84LIN_TX_V05.X\Warning_ignored.c
+[v _Clear_No_Call_Warning Clear_No_Call_Warning `(v  1 e 1 0 ]
+{
+"71
+} 0
+"131 D:\yiming\00work\Q84LIN_TX_V05.X\mcc_generated_files\uart1.c
+[v _UART1_is_tx_ready UART1_is_tx_ready `(a  1 e 1 0 ]
+{
+"134
+} 0
+"136
+[v _UART1_is_tx_done UART1_is_tx_done `(a  1 e 1 0 ]
+{
+"139
+} 0
+"126
+[v _UART1_is_rx_ready UART1_is_rx_ready `(a  1 e 1 0 ]
+{
+"129
+} 0
+"74 D:\yiming\00work\Q84LIN_TX_V05.X/mcc_generated_files/uart1.h
+"75
+[s S476 . 1 `uc 1 perr 1 0 :1:0 
+`uc 1 ferr 1 0 :1:1 
+`uc 1 oerr 1 0 :1:2 
+`uc 1 reserved 1 0 :5:3 
+]
+"141 D:\yiming\00work\Q84LIN_TX_V05.X\mcc_generated_files\uart1.c
+[u S481 . 1 `S476 1 . 1 0 `uc 1 status 1 0 ]
+[v _UART1_get_last_status UART1_get_last_status `(S481  1 e 1 0 ]
+{
+"143
+} 0
+"170
+[v _UART1_Write UART1_Write `(v  1 e 1 0 ]
+{
+[v UART1_Write@txData txData `uc  1 p 1 wreg ]
+[v UART1_Write@txData txData `uc  1 p 1 wreg ]
+[v UART1_Write@txData txData `uc  1 p 1 6 ]
+"177
+} 1
+"145
+[v _UART1_Read UART1_Read `(uc  1 e 1 0 ]
+{
+"168
+} 0
+"185
+[v _UART1_DefaultOverrunErrorHandler UART1_DefaultOverrunErrorHandler `(v  1 e 1 0 ]
+{
+} 0
+"183
+[v _UART1_DefaultFramingErrorHandler UART1_DefaultFramingErrorHandler `(v  1 e 1 0 ]
+{
+} 0
+"187
+[v _UART1_DefaultErrorHandler UART1_DefaultErrorHandler `(v  1 e 1 0 ]
+{
+"188
+} 0
+"110 D:\yiming\00work\Q84LIN_TX_V05.X\mcc_generated_files\tmr0.c
+[v _TMR0_WriteTimer TMR0_WriteTimer `(v  1 e 1 0 ]
+{
+[v TMR0_WriteTimer@timerVal timerVal `uc  1 p 1 wreg ]
+[v TMR0_WriteTimer@timerVal timerVal `uc  1 p 1 wreg ]
+"113
+[v TMR0_WriteTimer@timerVal timerVal `uc  1 p 1 6 ]
+"114
+} 1
+"94
+[v _TMR0_StopTimer TMR0_StopTimer `(v  1 e 1 0 ]
+{
+"98
+} 0
+"88
+[v _TMR0_StartTimer TMR0_StartTimer `(v  1 e 1 0 ]
+{
+"92
+} 0
+"116
+[v _TMR0_Reload TMR0_Reload `(v  1 e 1 0 ]
+{
+[v TMR0_Reload@periodVal periodVal `uc  1 p 1 wreg ]
+[v TMR0_Reload@periodVal periodVal `uc  1 p 1 wreg ]
+"119
+[v TMR0_Reload@periodVal periodVal `uc  1 p 1 6 ]
+"120
+} 1
+"100
+[v _TMR0_ReadTimer TMR0_ReadTimer `(uc  1 e 1 0 ]
+{
+"102
+[v TMR0_ReadTimer@readVal readVal `uc  1 a 1 6 ]
+"108
+} 0
+"120 D:\yiming\00work\Q84LIN_TX_V05.X\mcc_generated_files\pin_manager.c
+[v _PIN_MANAGER_IOC PIN_MANAGER_IOC `(v  1 e 1 0 ]
+{
+"122
+} 0
+"165 D:\yiming\00work\Q84LIN_TX_V05.X\mcc_generated_files\dma2.c
+[v _DMA2_StopTransfer DMA2_StopTransfer `(v  1 e 1 0 ]
+{
+"170
+} 0
+"159
+[v _DMA2_StartTransferWithTrigger DMA2_StartTransferWithTrigger `(v  1 e 1 0 ]
+{
+"163
+} 0
+"153
+[v _DMA2_StartTransfer DMA2_StartTransfer `(v  1 e 1 0 ]
+{
+"157
+} 0
+"141
+[v _DMA2_SetStartTrigger DMA2_SetStartTrigger `(v  1 e 1 0 ]
+{
+[v DMA2_SetStartTrigger@sirq sirq `uc  1 p 1 wreg ]
+[v DMA2_SetStartTrigger@sirq sirq `uc  1 p 1 wreg ]
+"143
+[v DMA2_SetStartTrigger@sirq sirq `uc  1 p 1 6 ]
+"145
+} 1
+"117
+[v _DMA2_SetSourceSize DMA2_SetSourceSize `(v  1 e 1 0 ]
+{
+[v DMA2_SetSourceSize@size size `us  1 p 2 6 ]
+"121
+} 0
+"105
+[v _DMA2_SetSourceAddress DMA2_SetSourceAddress `(v  1 e 1 0 ]
+{
+[v DMA2_SetSourceAddress@address address `um  1 p 3 6 ]
+"109
+} 0
+"123
+[v _DMA2_SetDestinationSize DMA2_SetDestinationSize `(v  1 e 1 0 ]
+{
+[v DMA2_SetDestinationSize@size size `us  1 p 2 6 ]
+"127
+} 0
+"111
+[v _DMA2_SetDestinationAddress DMA2_SetDestinationAddress `(v  1 e 1 0 ]
+{
+[v DMA2_SetDestinationAddress@address address `us  1 p 2 6 ]
+"115
+} 0
+"172
+[v _DMA2_SetDMAPriority DMA2_SetDMAPriority `(v  1 e 1 0 ]
+{
+[v DMA2_SetDMAPriority@priority priority `uc  1 p 1 wreg ]
+[v DMA2_SetDMAPriority@priority priority `uc  1 p 1 wreg ]
+"175
+[v DMA2_SetDMAPriority@priority priority `uc  1 p 1 6 ]
+"182
+} 1
+"147
+[v _DMA2_SetAbortTrigger DMA2_SetAbortTrigger `(v  1 e 1 0 ]
+{
+[v DMA2_SetAbortTrigger@airq airq `uc  1 p 1 wreg ]
+[v DMA2_SetAbortTrigger@airq airq `uc  1 p 1 wreg ]
+"149
+[v DMA2_SetAbortTrigger@airq airq `uc  1 p 1 6 ]
+"151
+} 1
+"99
+[v _DMA2_SelectSourceRegion DMA2_SelectSourceRegion `(v  1 e 1 0 ]
+{
+[v DMA2_SelectSourceRegion@region region `uc  1 p 1 wreg ]
+[v DMA2_SelectSourceRegion@region region `uc  1 p 1 wreg ]
+"101
+[v DMA2_SelectSourceRegion@region region `uc  1 p 1 7 ]
+"103
+} 1
+"129
+[v _DMA2_GetSourcePointer DMA2_GetSourcePointer `(um  1 e 3 0 ]
+{
+"133
+} 0
+"135
+[v _DMA2_GetDestinationPointer DMA2_GetDestinationPointer `(us  1 e 2 0 ]
+{
+"139
+} 0
+"165 D:\yiming\00work\Q84LIN_TX_V05.X\mcc_generated_files\dma1.c
+[v _DMA1_StopTransfer DMA1_StopTransfer `(v  1 e 1 0 ]
+{
+"170
+} 0
+"159
+[v _DMA1_StartTransferWithTrigger DMA1_StartTransferWithTrigger `(v  1 e 1 0 ]
+{
+"163
+} 0
+"153
+[v _DMA1_StartTransfer DMA1_StartTransfer `(v  1 e 1 0 ]
+{
+"157
+} 0
+"141
+[v _DMA1_SetStartTrigger DMA1_SetStartTrigger `(v  1 e 1 0 ]
+{
+[v DMA1_SetStartTrigger@sirq sirq `uc  1 p 1 wreg ]
+[v DMA1_SetStartTrigger@sirq sirq `uc  1 p 1 wreg ]
+"143
+[v DMA1_SetStartTrigger@sirq sirq `uc  1 p 1 6 ]
+"145
+} 1
+"117
+[v _DMA1_SetSourceSize DMA1_SetSourceSize `(v  1 e 1 0 ]
+{
+[v DMA1_SetSourceSize@size size `us  1 p 2 6 ]
+"121
+} 0
+"105
+[v _DMA1_SetSourceAddress DMA1_SetSourceAddress `(v  1 e 1 0 ]
+{
+[v DMA1_SetSourceAddress@address address `um  1 p 3 6 ]
+"109
+} 0
+"123
+[v _DMA1_SetDestinationSize DMA1_SetDestinationSize `(v  1 e 1 0 ]
+{
+[v DMA1_SetDestinationSize@size size `us  1 p 2 6 ]
+"127
+} 0
+"111
+[v _DMA1_SetDestinationAddress DMA1_SetDestinationAddress `(v  1 e 1 0 ]
+{
+[v DMA1_SetDestinationAddress@address address `us  1 p 2 6 ]
+"115
+} 0
+"172
+[v _DMA1_SetDMAPriority DMA1_SetDMAPriority `(v  1 e 1 0 ]
+{
+[v DMA1_SetDMAPriority@priority priority `uc  1 p 1 wreg ]
+[v DMA1_SetDMAPriority@priority priority `uc  1 p 1 wreg ]
+"175
+[v DMA1_SetDMAPriority@priority priority `uc  1 p 1 6 ]
+"182
+} 1
+"147
+[v _DMA1_SetAbortTrigger DMA1_SetAbortTrigger `(v  1 e 1 0 ]
+{
+[v DMA1_SetAbortTrigger@airq airq `uc  1 p 1 wreg ]
+[v DMA1_SetAbortTrigger@airq airq `uc  1 p 1 wreg ]
+"149
+[v DMA1_SetAbortTrigger@airq airq `uc  1 p 1 6 ]
+"151
+} 1
+"99
+[v _DMA1_SelectSourceRegion DMA1_SelectSourceRegion `(v  1 e 1 0 ]
+{
+[v DMA1_SelectSourceRegion@region region `uc  1 p 1 wreg ]
+[v DMA1_SelectSourceRegion@region region `uc  1 p 1 wreg ]
+"101
+[v DMA1_SelectSourceRegion@region region `uc  1 p 1 7 ]
+"103
+} 1
+"129
+[v _DMA1_GetSourcePointer DMA1_GetSourcePointer `(um  1 e 3 0 ]
+{
+"133
+} 0
+"135
+[v _DMA1_GetDestinationPointer DMA1_GetDestinationPointer `(us  1 e 2 0 ]
+{
+"139
+} 0
+"50 D:\yiming\00work\Q84LIN_TX_V05.X\mcc_generated_files\mcc.c
+[v _SYSTEM_Initialize SYSTEM_Initialize `(v  1 e 1 0 ]
+{
+"60
+} 0
+"66 D:\yiming\00work\Q84LIN_TX_V05.X\mcc_generated_files\uart1.c
+[v _UART1_Initialize UART1_Initialize `(v  1 e 1 0 ]
+{
+"124
+} 0
+"194
+[v _UART1_SetOverrunErrorHandler UART1_SetOverrunErrorHandler `(v  1 e 1 0 ]
+{
+[v UART1_SetOverrunErrorHandler@interruptHandler interruptHandler `*.37(v  1 p 2 6 ]
+"196
+} 0
+"190
+[v _UART1_SetFramingErrorHandler UART1_SetFramingErrorHandler `(v  1 e 1 0 ]
+{
+[v UART1_SetFramingErrorHandler@interruptHandler interruptHandler `*.37(v  1 p 2 6 ]
+"192
+} 0
+"198
+[v _UART1_SetErrorHandler UART1_SetErrorHandler `(v  1 e 1 0 ]
+{
+[v UART1_SetErrorHandler@interruptHandler interruptHandler `*.37(v  1 p 2 6 ]
+"200
+} 0
+"62 D:\yiming\00work\Q84LIN_TX_V05.X\mcc_generated_files\tmr0.c
+[v _TMR0_Initialize TMR0_Initialize `(v  1 e 1 0 ]
+{
+"86
+} 0
+"135
+[v _TMR0_SetInterruptHandler TMR0_SetInterruptHandler `(v  1 e 1 0 ]
+{
+[v TMR0_SetInterruptHandler@InterruptHandler InterruptHandler `*.37(v  1 p 2 6 ]
+"137
+} 0
+"76 D:\yiming\00work\Q84LIN_TX_V05.X\mcc_generated_files\mcc.c
+[v _PMD_Initialize PMD_Initialize `(v  1 e 1 0 ]
+{
+"96
+} 0
+"55 D:\yiming\00work\Q84LIN_TX_V05.X\mcc_generated_files\pin_manager.c
+[v _PIN_MANAGER_Initialize PIN_MANAGER_Initialize `(v  1 e 1 0 ]
+{
+"118
+} 0
+"62 D:\yiming\00work\Q84LIN_TX_V05.X\mcc_generated_files\mcc.c
+[v _OSCILLATOR_Initialize OSCILLATOR_Initialize `(v  1 e 1 0 ]
+{
+"74
+} 0
+"52 D:\yiming\00work\Q84LIN_TX_V05.X\mcc_generated_files\interrupt_manager.c
+[v _INTERRUPT_Initialize INTERRUPT_Initialize `(v  1 e 1 0 ]
+{
+"56
+[v INTERRUPT_Initialize@state state `a  1 a 1 6 ]
+"76
+} 0
+"60 D:\yiming\00work\Q84LIN_TX_V05.X\mcc_generated_files\dma2.c
+[v _DMA2_Initialize DMA2_Initialize `(v  1 e 1 0 ]
+{
+"97
+} 0
+"193
+[v _DMA2_SetDCNTIInterruptHandler DMA2_SetDCNTIInterruptHandler `(v  1 e 1 0 ]
+{
+[v DMA2_SetDCNTIInterruptHandler@InterruptHandler InterruptHandler `*.37(v  1 p 2 6 ]
+"196
+} 0
+"60 D:\yiming\00work\Q84LIN_TX_V05.X\mcc_generated_files\dma1.c
+[v _DMA1_Initialize DMA1_Initialize `(v  1 e 1 0 ]
+{
+"97
+} 0
+"193
+[v _DMA1_SetSCNTIInterruptHandler DMA1_SetSCNTIInterruptHandler `(v  1 e 1 0 ]
+{
+[v DMA1_SetSCNTIInterruptHandler@InterruptHandler InterruptHandler `*.37(v  1 p 2 6 ]
+"196
+} 0
+"194 D:\yiming\00work\Q84LIN_TX_V05.X\lin_master_dma.c
+[v _LIN_DMA_Task LIN_DMA_Task `(v  1 e 1 0 ]
+{
+"246
+[v LIN_DMA_Task@i i `uc  1 a 1 2 ]
+"244
+[v LIN_DMA_Task@valid valid `a  1 a 1 1 ]
+[s S27 . 7 `uc 1 id 1 0 `E92 1 dir 1 1 `*.39uc 1 data_ptr 2 2 `us 1 slot_delay_ms 2 4 `a 1 last_status 1 6 ]
+"198
+[v LIN_DMA_Task@slot slot `*.39S27  1 a 2 5 ]
+"197
+[v LIN_DMA_Task@now now `us  1 a 2 3 ]
+"261
+} 0
+"136
+[v _LIN_TxIdle LIN_TxIdle `(a  1 s 1 LIN_TxIdle ]
+{
+"139
+} 0
+"89
+[v _LIN_StartTxResponse LIN_StartTxResponse `(v  1 s 1 LIN_StartTxResponse ]
+{
+"90
+[v LIN_StartTxResponse@i i `uc  1 a 1 12 ]
+[s S27 . 7 `uc 1 id 1 0 `E92 1 dir 1 1 `*.39uc 1 data_ptr 2 2 `us 1 slot_delay_ms 2 4 `a 1 last_status 1 6 ]
+"89
+[v LIN_StartTxResponse@slot slot `*.39S27  1 p 2 6 ]
+[v LIN_StartTxResponse@now now `us  1 p 2 8 ]
+"106
+} 0
+"141
+[v _LIN_StartHeader LIN_StartHeader `(v  1 s 1 LIN_StartHeader ]
+{
+[v LIN_StartHeader@id id `uc  1 p 1 wreg ]
+[v LIN_StartHeader@id id `uc  1 p 1 wreg ]
+[v LIN_StartHeader@now now `us  1 p 2 10 ]
+"143
+[v LIN_StartHeader@id id `uc  1 p 1 13 ]
+"154
+} 1
+"77
+[v _LIN_ArmRxDma LIN_ArmRxDma `(v  1 s 1 LIN_ArmRxDma ]
+{
+[v LIN_ArmRxDma@destination destination `*.39VEuc  1 p 2 6 ]
+[v LIN_ArmRxDma@count count `us  1 p 2 8 ]
+"87
+} 0
+"63
+[v _LIN_ProtectedId LIN_ProtectedId `(uc  1 s 1 LIN_ProtectedId ]
+{
+[v LIN_ProtectedId@id id `uc  1 p 1 wreg ]
+"64
+[v LIN_ProtectedId@protected_id protected_id `uc  1 a 1 13 ]
+"66
+[v LIN_ProtectedId@parity1 parity1 `uc  1 a 1 12 ]
+"65
+[v LIN_ProtectedId@parity0 parity0 `uc  1 a 1 11 ]
+"63
+[v LIN_ProtectedId@id id `uc  1 p 1 wreg ]
+[v LIN_ProtectedId@id id `uc  1 p 1 10 ]
+"68
+} 1
+"51
+[v _LIN_Now LIN_Now `(us  1 s 2 LIN_Now ]
+{
+"54
+[v LIN_Now@now now `us  1 a 2 8 ]
+"52
+[v LIN_Now@gie_high gie_high `a  1 a 1 10 ]
+"57
+} 0
+"116
+[v _LIN_FinishSlot LIN_FinishSlot `(v  1 s 1 LIN_FinishSlot ]
+{
+[s S27 . 7 `uc 1 id 1 0 `E92 1 dir 1 1 `*.39uc 1 data_ptr 2 2 `us 1 slot_delay_ms 2 4 `a 1 last_status 1 6 ]
+[v LIN_FinishSlot@slot slot `*.39S27  1 p 2 6 ]
+[v LIN_FinishSlot@success success `a  1 p 1 8 ]
+[v LIN_FinishSlot@now now `us  1 p 2 9 ]
+"134
+} 0
+"70
+[v _LIN_StopDma LIN_StopDma `(v  1 s 1 LIN_StopDma ]
+{
+"75
+} 0
+"108
+[v _LIN_ResetFrame LIN_ResetFrame `(v  1 s 1 LIN_ResetFrame ]
+{
+"114
+} 0
+"59
+[v _LIN_Elapsed LIN_Elapsed `(a  1 s 1 LIN_Elapsed ]
+{
+[v LIN_Elapsed@now now `us  1 p 2 6 ]
+[v LIN_Elapsed@start start `us  1 p 2 8 ]
+[v LIN_Elapsed@delay delay `us  1 p 2 10 ]
+"61
+} 0
+"184 D:\yiming\00work\Q84LIN_TX_V05.X\mcc_generated_files\dma1.c
+[v _DMA1_DMASCNTI_ISR DMA1_DMASCNTI_ISR `IIH(v  1 e 1 0 ]
+{
+"191
+} 0
+"198
+[v _DMA1_DefaultInterruptHandler DMA1_DefaultInterruptHandler `(v  1 e 1 0 ]
+{
+"201
+} 0
+"43 D:\yiming\00work\Q84LIN_TX_V05.X\lin_master_dma.c
+[v _LIN_DMA1_TxComplete_ISR LIN_DMA1_TxComplete_ISR `(v  1 s 1 LIN_DMA1_TxComplete_ISR ]
+{
+"45
+} 0
+"184 D:\yiming\00work\Q84LIN_TX_V05.X\mcc_generated_files\dma2.c
+[v _DMA2_DMADCNTI_ISR DMA2_DMADCNTI_ISR `IIH(v  1 e 1 0 ]
+{
+"191
+} 0
+"198
+[v _DMA2_DefaultInterruptHandler DMA2_DefaultInterruptHandler `(v  1 e 1 0 ]
+{
+"201
+} 0
+"47 D:\yiming\00work\Q84LIN_TX_V05.X\lin_master_dma.c
+[v _LIN_DMA2_RxComplete_ISR LIN_DMA2_RxComplete_ISR `(v  1 s 1 LIN_DMA2_RxComplete_ISR ]
+{
+"49
+} 0
+"78 D:\yiming\00work\Q84LIN_TX_V05.X\mcc_generated_files\interrupt_manager.c
+[v _Default_ISR Default_ISR `IIH(v  1 e 1 0 ]
+{
+"80
+} 0
+"122 D:\yiming\00work\Q84LIN_TX_V05.X\mcc_generated_files\tmr0.c
+[v _TMR0_ISR TMR0_ISR `IIH(v  1 e 1 0 ]
+{
+"132
+} 0
+"190 D:\yiming\00work\Q84LIN_TX_V05.X\lin_master_dma.c
+[v _LIN_DMA_Tick1ms LIN_DMA_Tick1ms `(v  1 e 1 0 ]
+{
+"192
+} 0
+"139 D:\yiming\00work\Q84LIN_TX_V05.X\mcc_generated_files\tmr0.c
+[v _TMR0_DefaultInterruptHandler TMR0_DefaultInterruptHandler `(v  1 e 1 0 ]
+{
+"142
+} 0
