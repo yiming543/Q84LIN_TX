@@ -20,6 +20,7 @@
 
 // 20261207 Q84LIN_TX_V03 CRC:70292C99
 // DEMO-CAN_bridge
+// LIN DMA TX
 // MISRA C:2012 Compliance Check (Cppcheck) failed with 26 issue(s)
 
 #include "BOARD.h"
