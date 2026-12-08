@@ -1,0 +1,8 @@
+
+18F26Q84 Memory Summary:
+    Program space        used  19DFh (  6623) of 10000h bytes   ( 10.1%)
+    Data space           used    C0h (   192) of  2000h bytes   (  2.3%)
+    Configuration bits   used    11h (    17) of    12h words   ( 94.4%)
+    EEPROM space         used     0h (     0) of   400h bytes   (  0.0%)
+    ID Location space    used    40h (    64) of    40h bytes   (100.0%)
+

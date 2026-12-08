@@ -24,7 +24,7 @@ rule C_COMPILER__Q84LIN_TX_V01_default_default_XC8_compile_unscanned_
 #############################################
 # Rule for linking C executable.
 
-rule C_EXECUTABLE_LINKER__Q84LIN_TX_V01_default_image_kjs5lYaC_
+rule C_EXECUTABLE_LINKER__Q84LIN_TX_V01_default_image_e41bE_QP_
   command = cmd.exe /C "$PRE_LINK && c:\PROGRA~1\MICROC~1\xc8\v3.10\bin\xc8-cc.exe $FLAGS $LINK_FLAGS $in -o $TARGET_FILE $LINK_PATH $LINK_LIBRARIES && $POST_BUILD"
   description = Linking C executable $TARGET_FILE
   restat = $RESTAT
@@ -42,7 +42,7 @@ rule CUSTOM_COMMAND
 # Rule for re-running cmake.
 
 rule RERUN_CMAKE
-  command = C:\Users\t00904\.mplab\app-finder\apps\cmake\v4.2.3\cmake-4.2.3-windows-x86_64\bin\cmake.exe --regenerate-during-build -SD:\yiming\00work\Q84LIN_TX_V01.X\cmake\Q84LIN_TX_V01\default -BD:\yiming\00work\Q84LIN_TX_V01.X\_build\Q84LIN_TX_V01\default
+  command = C:\Users\t00904\.mplab\app-finder\apps\cmake\v4.2.3\cmake-4.2.3-windows-x86_64\bin\cmake.exe --regenerate-during-build -SD:\yiming\04github\Q84LIN_TX\Q84LIN_TX_V01.X\cmake\Q84LIN_TX_V01\default -BD:\yiming\04github\Q84LIN_TX\Q84LIN_TX_V01.X\_build\Q84LIN_TX_V01\default
   description = Re-running CMake...
   generator = 1
 
@@ -59,7 +59,7 @@ rule CLEAN_ADDITIONAL
 # Rule for cleaning all built files.
 
 rule CLEAN
-  command = C:\PROGRA~1\MICROS~4\2022\COMMUN~1\Common7\IDE\COMMON~1\MICROS~1\CMake\Ninja\ninja.exe $FILE_ARG -t clean $TARGETS
+  command = C:\Users\t00904\.mplab\app-finder\apps\ninja\v1.13.2\ninja.exe $FILE_ARG -t clean $TARGETS
   description = Cleaning all built files...
 
 
@@ -67,6 +67,6 @@ rule CLEAN
 # Rule for printing all primary targets available.
 
 rule HELP
-  command = C:\PROGRA~1\MICROS~4\2022\COMMUN~1\Common7\IDE\COMMON~1\MICROS~1\CMake\Ninja\ninja.exe -t targets
+  command = C:\Users\t00904\.mplab\app-finder\apps\ninja\v1.13.2\ninja.exe -t targets
   description = All primary targets available:
 

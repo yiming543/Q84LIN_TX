@@ -3658,21 +3658,21 @@ Version 4.0 HI-TECH Software Intermediate Code
 :U ..
 -> -> 36 `ui `uc
 -> -> 9 `ui `uc
--> -> 41 `ui `uc
--> -> 0 `ui `uc
--> -> 4 `ui `uc
--> -> 176 `ui `uc
--> -> 163 `ui `uc
--> -> 190 `ui `uc
-..
-:U ..
--> -> 36 `ui `uc
--> -> 10 `ui `uc
 -> -> 113 `ui `uc
 -> -> 0 `ui `uc
 -> -> 7 `ui `uc
 -> -> 176 `ui `uc
 -> -> 136 `ui `uc
+-> -> 190 `ui `uc
+..
+:U ..
+-> -> 36 `ui `uc
+-> -> 10 `ui `uc
+-> -> 41 `ui `uc
+-> -> 0 `ui `uc
+-> -> 4 `ui `uc
+-> -> 176 `ui `uc
+-> -> 163 `ui `uc
 -> -> 190 `ui `uc
 ..
 :U ..
@@ -3700,22 +3700,22 @@ Version 4.0 HI-TECH Software Intermediate Code
 :U ..
 -> -> 36 `ui `uc
 -> -> 8 `ui `uc
--> -> 42 `ui `uc
--> -> 0 `ui `uc
--> -> 7 `ui `uc
--> -> 176 `ui `uc
--> -> 162 `ui `uc
--> -> 190 `ui `uc
-..
-:U ..
--> -> 36 `ui `uc
--> -> 8 `ui `uc
 -> -> 114 `ui `uc
 -> -> 0 `ui `uc
 -> -> 7 `ui `uc
 -> -> 176 `ui `uc
 -> -> 136 `ui `uc
 -> -> 191 `ui `uc
+..
+:U ..
+-> -> 36 `ui `uc
+-> -> 8 `ui `uc
+-> -> 42 `ui `uc
+-> -> 0 `ui `uc
+-> -> 7 `ui `uc
+-> -> 176 `ui `uc
+-> -> 162 `ui `uc
+-> -> 190 `ui `uc
 ..
 :U ..
 -> -> 36 `ui `uc
@@ -3742,21 +3742,21 @@ Version 4.0 HI-TECH Software Intermediate Code
 :U ..
 -> -> 36 `ui `uc
 -> -> 8 `ui `uc
--> -> 44 `ui `uc
--> -> 0 `ui `uc
--> -> 4 `ui `uc
--> -> 176 `ui `uc
--> -> 140 `ui `uc
--> -> 190 `ui `uc
-..
-:U ..
--> -> 36 `ui `uc
--> -> 8 `ui `uc
 -> -> 180 `ui `uc
 -> -> 0 `ui `uc
 -> -> 15 `ui `uc
 -> -> 176 `ui `uc
 -> -> 116 `ui `uc
+-> -> 190 `ui `uc
+..
+:U ..
+-> -> 36 `ui `uc
+-> -> 8 `ui `uc
+-> -> 44 `ui `uc
+-> -> 0 `ui `uc
+-> -> 4 `ui `uc
+-> -> 176 `ui `uc
+-> -> 140 `ui `uc
 -> -> 190 `ui `uc
 ..
 :U ..
@@ -3784,21 +3784,21 @@ Version 4.0 HI-TECH Software Intermediate Code
 :U ..
 -> -> 36 `ui `uc
 -> -> 8 `ui `uc
--> -> 43 `ui `uc
--> -> 0 `ui `uc
--> -> 15 `ui `uc
--> -> 176 `ui `uc
--> -> 153 `ui `uc
--> -> 190 `ui `uc
-..
-:U ..
--> -> 36 `ui `uc
--> -> 8 `ui `uc
 -> -> 51 `ui `uc
 -> -> 0 `ui `uc
 -> -> 15 `ui `uc
 -> -> 176 `ui `uc
 -> -> 136 `ui `uc
+-> -> 190 `ui `uc
+..
+:U ..
+-> -> 36 `ui `uc
+-> -> 8 `ui `uc
+-> -> 43 `ui `uc
+-> -> 0 `ui `uc
+-> -> 15 `ui `uc
+-> -> 176 `ui `uc
+-> -> 153 `ui `uc
 -> -> 190 `ui `uc
 ..
 :U ..
@@ -3925,8 +3925,8 @@ Version 4.0 HI-TECH Software Intermediate Code
 [e $ ! == -> ( *U . . _sw 2 1 ..  `ui -> 1 `ui 3311  ]
 {
 "109
-[; ;BOARD.c: 109:     controlMode |= ((uint8_t)0x01U);
-[e =| _controlMode -> -> -> 1 `ui `uc `uc ]
+[; ;BOARD.c: 109:     controlMode |= ((uint8_t)0x02U);
+[e =| _controlMode -> -> -> 2 `ui `uc `uc ]
 "110
 [; ;BOARD.c: 110:   }
 }
@@ -3936,8 +3936,8 @@ Version 4.0 HI-TECH Software Intermediate Code
 [e $ ! == -> ( *U . . _sw 3 1 ..  `ui -> 1 `ui 3312  ]
 {
 "113
-[; ;BOARD.c: 113:     controlMode |= ((uint8_t)0x02U);
-[e =| _controlMode -> -> -> 2 `ui `uc `uc ]
+[; ;BOARD.c: 113:     controlMode |= ((uint8_t)0x01U);
+[e =| _controlMode -> -> -> 1 `ui `uc `uc ]
 "114
 [; ;BOARD.c: 114:   }
 }

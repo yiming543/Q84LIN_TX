@@ -1,0 +1,80 @@
+[
+{
+  "directory": "D:/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/_build/Q84LIN_TX_V01/default",
+  "command": "c:\\PROGRA~1\\MICROC~1\\xc8\\v3.10\\bin\\xc8-cc.exe -DXPRJ_default=default -D__18F26Q84__ -D__DEBUG=1 -ID:\\yiming\\04github\\Q84LIN_TX\\Q84LIN_TX_V01.X\\cmake\\Q84LIN_TX_V01\\default\\..\\..\\.. -c -mcpu=18F26Q84 -mdfp=C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8 -fno-short-double -fno-short-float -memi=wordwrite -O0 -fasmfile -maddrqual=ignore -mwarn=-3 -Wa,-a -msummary=-psect,-class,+mem,-hex,-file -ginhx32 -Wl,--data-init -mno-keep-startup -mno-download -mdefault-config-bits -std=c99 -gdwarf-3 -mstack=compiled:auto:auto:auto -o CMakeFiles\\Q84LIN_TX_V01_default_default_XC8_compile.dir\\D_\\yiming\\04github\\Q84LIN_TX\\Q84LIN_TX_V01.X\\BOARD.c.p1 -c D:\\yiming\\04github\\Q84LIN_TX\\Q84LIN_TX_V01.X\\BOARD.c",
+  "file": "D:/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/BOARD.c",
+  "output": "D:/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/_build/Q84LIN_TX_V01/default/CMakeFiles/Q84LIN_TX_V01_default_default_XC8_compile.dir/D_/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/BOARD.c.p1"
+},
+{
+  "directory": "D:/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/_build/Q84LIN_TX_V01/default",
+  "command": "c:\\PROGRA~1\\MICROC~1\\xc8\\v3.10\\bin\\xc8-cc.exe -DXPRJ_default=default -D__18F26Q84__ -D__DEBUG=1 -ID:\\yiming\\04github\\Q84LIN_TX\\Q84LIN_TX_V01.X\\cmake\\Q84LIN_TX_V01\\default\\..\\..\\.. -c -mcpu=18F26Q84 -mdfp=C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8 -fno-short-double -fno-short-float -memi=wordwrite -O0 -fasmfile -maddrqual=ignore -mwarn=-3 -Wa,-a -msummary=-psect,-class,+mem,-hex,-file -ginhx32 -Wl,--data-init -mno-keep-startup -mno-download -mdefault-config-bits -std=c99 -gdwarf-3 -mstack=compiled:auto:auto:auto -o CMakeFiles\\Q84LIN_TX_V01_default_default_XC8_compile.dir\\D_\\yiming\\04github\\Q84LIN_TX\\Q84LIN_TX_V01.X\\LED.c.p1 -c D:\\yiming\\04github\\Q84LIN_TX\\Q84LIN_TX_V01.X\\LED.c",
+  "file": "D:/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/LED.c",
+  "output": "D:/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/_build/Q84LIN_TX_V01/default/CMakeFiles/Q84LIN_TX_V01_default_default_XC8_compile.dir/D_/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/LED.c.p1"
+},
+{
+  "directory": "D:/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/_build/Q84LIN_TX_V01/default",
+  "command": "c:\\PROGRA~1\\MICROC~1\\xc8\\v3.10\\bin\\xc8-cc.exe -DXPRJ_default=default -D__18F26Q84__ -D__DEBUG=1 -ID:\\yiming\\04github\\Q84LIN_TX\\Q84LIN_TX_V01.X\\cmake\\Q84LIN_TX_V01\\default\\..\\..\\.. -c -mcpu=18F26Q84 -mdfp=C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8 -fno-short-double -fno-short-float -memi=wordwrite -O0 -fasmfile -maddrqual=ignore -mwarn=-3 -Wa,-a -msummary=-psect,-class,+mem,-hex,-file -ginhx32 -Wl,--data-init -mno-keep-startup -mno-download -mdefault-config-bits -std=c99 -gdwarf-3 -mstack=compiled:auto:auto:auto -o CMakeFiles\\Q84LIN_TX_V01_default_default_XC8_compile.dir\\D_\\yiming\\04github\\Q84LIN_TX\\Q84LIN_TX_V01.X\\SWITCH.c.p1 -c D:\\yiming\\04github\\Q84LIN_TX\\Q84LIN_TX_V01.X\\SWITCH.c",
+  "file": "D:/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/SWITCH.c",
+  "output": "D:/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/_build/Q84LIN_TX_V01/default/CMakeFiles/Q84LIN_TX_V01_default_default_XC8_compile.dir/D_/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/SWITCH.c.p1"
+},
+{
+  "directory": "D:/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/_build/Q84LIN_TX_V01/default",
+  "command": "c:\\PROGRA~1\\MICROC~1\\xc8\\v3.10\\bin\\xc8-cc.exe -DXPRJ_default=default -D__18F26Q84__ -D__DEBUG=1 -ID:\\yiming\\04github\\Q84LIN_TX\\Q84LIN_TX_V01.X\\cmake\\Q84LIN_TX_V01\\default\\..\\..\\.. -c -mcpu=18F26Q84 -mdfp=C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8 -fno-short-double -fno-short-float -memi=wordwrite -O0 -fasmfile -maddrqual=ignore -mwarn=-3 -Wa,-a -msummary=-psect,-class,+mem,-hex,-file -ginhx32 -Wl,--data-init -mno-keep-startup -mno-download -mdefault-config-bits -std=c99 -gdwarf-3 -mstack=compiled:auto:auto:auto -o CMakeFiles\\Q84LIN_TX_V01_default_default_XC8_compile.dir\\D_\\yiming\\04github\\Q84LIN_TX\\Q84LIN_TX_V01.X\\Warning_ignored.c.p1 -c D:\\yiming\\04github\\Q84LIN_TX\\Q84LIN_TX_V01.X\\Warning_ignored.c",
+  "file": "D:/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/Warning_ignored.c",
+  "output": "D:/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/_build/Q84LIN_TX_V01/default/CMakeFiles/Q84LIN_TX_V01_default_default_XC8_compile.dir/D_/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/Warning_ignored.c.p1"
+},
+{
+  "directory": "D:/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/_build/Q84LIN_TX_V01/default",
+  "command": "c:\\PROGRA~1\\MICROC~1\\xc8\\v3.10\\bin\\xc8-cc.exe -DXPRJ_default=default -D__18F26Q84__ -D__DEBUG=1 -ID:\\yiming\\04github\\Q84LIN_TX\\Q84LIN_TX_V01.X\\cmake\\Q84LIN_TX_V01\\default\\..\\..\\.. -c -mcpu=18F26Q84 -mdfp=C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8 -fno-short-double -fno-short-float -memi=wordwrite -O0 -fasmfile -maddrqual=ignore -mwarn=-3 -Wa,-a -msummary=-psect,-class,+mem,-hex,-file -ginhx32 -Wl,--data-init -mno-keep-startup -mno-download -mdefault-config-bits -std=c99 -gdwarf-3 -mstack=compiled:auto:auto:auto -o CMakeFiles\\Q84LIN_TX_V01_default_default_XC8_compile.dir\\D_\\yiming\\04github\\Q84LIN_TX\\Q84LIN_TX_V01.X\\main.c.p1 -c D:\\yiming\\04github\\Q84LIN_TX\\Q84LIN_TX_V01.X\\main.c",
+  "file": "D:/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/main.c",
+  "output": "D:/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/_build/Q84LIN_TX_V01/default/CMakeFiles/Q84LIN_TX_V01_default_default_XC8_compile.dir/D_/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/main.c.p1"
+},
+{
+  "directory": "D:/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/_build/Q84LIN_TX_V01/default",
+  "command": "c:\\PROGRA~1\\MICROC~1\\xc8\\v3.10\\bin\\xc8-cc.exe -DXPRJ_default=default -D__18F26Q84__ -D__DEBUG=1 -ID:\\yiming\\04github\\Q84LIN_TX\\Q84LIN_TX_V01.X\\cmake\\Q84LIN_TX_V01\\default\\..\\..\\.. -c -mcpu=18F26Q84 -mdfp=C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8 -fno-short-double -fno-short-float -memi=wordwrite -O0 -fasmfile -maddrqual=ignore -mwarn=-3 -Wa,-a -msummary=-psect,-class,+mem,-hex,-file -ginhx32 -Wl,--data-init -mno-keep-startup -mno-download -mdefault-config-bits -std=c99 -gdwarf-3 -mstack=compiled:auto:auto:auto -o CMakeFiles\\Q84LIN_TX_V01_default_default_XC8_compile.dir\\D_\\yiming\\04github\\Q84LIN_TX\\Q84LIN_TX_V01.X\\mcc_generated_files\\LINDrivers\\lin_app.c.p1 -c D:\\yiming\\04github\\Q84LIN_TX\\Q84LIN_TX_V01.X\\mcc_generated_files\\LINDrivers\\lin_app.c",
+  "file": "D:/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/mcc_generated_files/LINDrivers/lin_app.c",
+  "output": "D:/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/_build/Q84LIN_TX_V01/default/CMakeFiles/Q84LIN_TX_V01_default_default_XC8_compile.dir/D_/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/mcc_generated_files/LINDrivers/lin_app.c.p1"
+},
+{
+  "directory": "D:/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/_build/Q84LIN_TX_V01/default",
+  "command": "c:\\PROGRA~1\\MICROC~1\\xc8\\v3.10\\bin\\xc8-cc.exe -DXPRJ_default=default -D__18F26Q84__ -D__DEBUG=1 -ID:\\yiming\\04github\\Q84LIN_TX\\Q84LIN_TX_V01.X\\cmake\\Q84LIN_TX_V01\\default\\..\\..\\.. -c -mcpu=18F26Q84 -mdfp=C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8 -fno-short-double -fno-short-float -memi=wordwrite -O0 -fasmfile -maddrqual=ignore -mwarn=-3 -Wa,-a -msummary=-psect,-class,+mem,-hex,-file -ginhx32 -Wl,--data-init -mno-keep-startup -mno-download -mdefault-config-bits -std=c99 -gdwarf-3 -mstack=compiled:auto:auto:auto -o CMakeFiles\\Q84LIN_TX_V01_default_default_XC8_compile.dir\\D_\\yiming\\04github\\Q84LIN_TX\\Q84LIN_TX_V01.X\\mcc_generated_files\\LINDrivers\\lin_master.c.p1 -c D:\\yiming\\04github\\Q84LIN_TX\\Q84LIN_TX_V01.X\\mcc_generated_files\\LINDrivers\\lin_master.c",
+  "file": "D:/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/mcc_generated_files/LINDrivers/lin_master.c",
+  "output": "D:/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/_build/Q84LIN_TX_V01/default/CMakeFiles/Q84LIN_TX_V01_default_default_XC8_compile.dir/D_/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/mcc_generated_files/LINDrivers/lin_master.c.p1"
+},
+{
+  "directory": "D:/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/_build/Q84LIN_TX_V01/default",
+  "command": "c:\\PROGRA~1\\MICROC~1\\xc8\\v3.10\\bin\\xc8-cc.exe -DXPRJ_default=default -D__18F26Q84__ -D__DEBUG=1 -ID:\\yiming\\04github\\Q84LIN_TX\\Q84LIN_TX_V01.X\\cmake\\Q84LIN_TX_V01\\default\\..\\..\\.. -c -mcpu=18F26Q84 -mdfp=C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8 -fno-short-double -fno-short-float -memi=wordwrite -O0 -fasmfile -maddrqual=ignore -mwarn=-3 -Wa,-a -msummary=-psect,-class,+mem,-hex,-file -ginhx32 -Wl,--data-init -mno-keep-startup -mno-download -mdefault-config-bits -std=c99 -gdwarf-3 -mstack=compiled:auto:auto:auto -o CMakeFiles\\Q84LIN_TX_V01_default_default_XC8_compile.dir\\D_\\yiming\\04github\\Q84LIN_TX\\Q84LIN_TX_V01.X\\mcc_generated_files\\device_config.c.p1 -c D:\\yiming\\04github\\Q84LIN_TX\\Q84LIN_TX_V01.X\\mcc_generated_files\\device_config.c",
+  "file": "D:/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/mcc_generated_files/device_config.c",
+  "output": "D:/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/_build/Q84LIN_TX_V01/default/CMakeFiles/Q84LIN_TX_V01_default_default_XC8_compile.dir/D_/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/mcc_generated_files/device_config.c.p1"
+},
+{
+  "directory": "D:/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/_build/Q84LIN_TX_V01/default",
+  "command": "c:\\PROGRA~1\\MICROC~1\\xc8\\v3.10\\bin\\xc8-cc.exe -DXPRJ_default=default -D__18F26Q84__ -D__DEBUG=1 -ID:\\yiming\\04github\\Q84LIN_TX\\Q84LIN_TX_V01.X\\cmake\\Q84LIN_TX_V01\\default\\..\\..\\.. -c -mcpu=18F26Q84 -mdfp=C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8 -fno-short-double -fno-short-float -memi=wordwrite -O0 -fasmfile -maddrqual=ignore -mwarn=-3 -Wa,-a -msummary=-psect,-class,+mem,-hex,-file -ginhx32 -Wl,--data-init -mno-keep-startup -mno-download -mdefault-config-bits -std=c99 -gdwarf-3 -mstack=compiled:auto:auto:auto -o CMakeFiles\\Q84LIN_TX_V01_default_default_XC8_compile.dir\\D_\\yiming\\04github\\Q84LIN_TX\\Q84LIN_TX_V01.X\\mcc_generated_files\\interrupt_manager.c.p1 -c D:\\yiming\\04github\\Q84LIN_TX\\Q84LIN_TX_V01.X\\mcc_generated_files\\interrupt_manager.c",
+  "file": "D:/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/mcc_generated_files/interrupt_manager.c",
+  "output": "D:/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/_build/Q84LIN_TX_V01/default/CMakeFiles/Q84LIN_TX_V01_default_default_XC8_compile.dir/D_/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/mcc_generated_files/interrupt_manager.c.p1"
+},
+{
+  "directory": "D:/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/_build/Q84LIN_TX_V01/default",
+  "command": "c:\\PROGRA~1\\MICROC~1\\xc8\\v3.10\\bin\\xc8-cc.exe -DXPRJ_default=default -D__18F26Q84__ -D__DEBUG=1 -ID:\\yiming\\04github\\Q84LIN_TX\\Q84LIN_TX_V01.X\\cmake\\Q84LIN_TX_V01\\default\\..\\..\\.. -c -mcpu=18F26Q84 -mdfp=C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8 -fno-short-double -fno-short-float -memi=wordwrite -O0 -fasmfile -maddrqual=ignore -mwarn=-3 -Wa,-a -msummary=-psect,-class,+mem,-hex,-file -ginhx32 -Wl,--data-init -mno-keep-startup -mno-download -mdefault-config-bits -std=c99 -gdwarf-3 -mstack=compiled:auto:auto:auto -o CMakeFiles\\Q84LIN_TX_V01_default_default_XC8_compile.dir\\D_\\yiming\\04github\\Q84LIN_TX\\Q84LIN_TX_V01.X\\mcc_generated_files\\mcc.c.p1 -c D:\\yiming\\04github\\Q84LIN_TX\\Q84LIN_TX_V01.X\\mcc_generated_files\\mcc.c",
+  "file": "D:/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/mcc_generated_files/mcc.c",
+  "output": "D:/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/_build/Q84LIN_TX_V01/default/CMakeFiles/Q84LIN_TX_V01_default_default_XC8_compile.dir/D_/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/mcc_generated_files/mcc.c.p1"
+},
+{
+  "directory": "D:/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/_build/Q84LIN_TX_V01/default",
+  "command": "c:\\PROGRA~1\\MICROC~1\\xc8\\v3.10\\bin\\xc8-cc.exe -DXPRJ_default=default -D__18F26Q84__ -D__DEBUG=1 -ID:\\yiming\\04github\\Q84LIN_TX\\Q84LIN_TX_V01.X\\cmake\\Q84LIN_TX_V01\\default\\..\\..\\.. -c -mcpu=18F26Q84 -mdfp=C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8 -fno-short-double -fno-short-float -memi=wordwrite -O0 -fasmfile -maddrqual=ignore -mwarn=-3 -Wa,-a -msummary=-psect,-class,+mem,-hex,-file -ginhx32 -Wl,--data-init -mno-keep-startup -mno-download -mdefault-config-bits -std=c99 -gdwarf-3 -mstack=compiled:auto:auto:auto -o CMakeFiles\\Q84LIN_TX_V01_default_default_XC8_compile.dir\\D_\\yiming\\04github\\Q84LIN_TX\\Q84LIN_TX_V01.X\\mcc_generated_files\\pin_manager.c.p1 -c D:\\yiming\\04github\\Q84LIN_TX\\Q84LIN_TX_V01.X\\mcc_generated_files\\pin_manager.c",
+  "file": "D:/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/mcc_generated_files/pin_manager.c",
+  "output": "D:/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/_build/Q84LIN_TX_V01/default/CMakeFiles/Q84LIN_TX_V01_default_default_XC8_compile.dir/D_/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/mcc_generated_files/pin_manager.c.p1"
+},
+{
+  "directory": "D:/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/_build/Q84LIN_TX_V01/default",
+  "command": "c:\\PROGRA~1\\MICROC~1\\xc8\\v3.10\\bin\\xc8-cc.exe -DXPRJ_default=default -D__18F26Q84__ -D__DEBUG=1 -ID:\\yiming\\04github\\Q84LIN_TX\\Q84LIN_TX_V01.X\\cmake\\Q84LIN_TX_V01\\default\\..\\..\\.. -c -mcpu=18F26Q84 -mdfp=C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8 -fno-short-double -fno-short-float -memi=wordwrite -O0 -fasmfile -maddrqual=ignore -mwarn=-3 -Wa,-a -msummary=-psect,-class,+mem,-hex,-file -ginhx32 -Wl,--data-init -mno-keep-startup -mno-download -mdefault-config-bits -std=c99 -gdwarf-3 -mstack=compiled:auto:auto:auto -o CMakeFiles\\Q84LIN_TX_V01_default_default_XC8_compile.dir\\D_\\yiming\\04github\\Q84LIN_TX\\Q84LIN_TX_V01.X\\mcc_generated_files\\tmr0.c.p1 -c D:\\yiming\\04github\\Q84LIN_TX\\Q84LIN_TX_V01.X\\mcc_generated_files\\tmr0.c",
+  "file": "D:/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/mcc_generated_files/tmr0.c",
+  "output": "D:/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/_build/Q84LIN_TX_V01/default/CMakeFiles/Q84LIN_TX_V01_default_default_XC8_compile.dir/D_/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/mcc_generated_files/tmr0.c.p1"
+},
+{
+  "directory": "D:/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/_build/Q84LIN_TX_V01/default",
+  "command": "c:\\PROGRA~1\\MICROC~1\\xc8\\v3.10\\bin\\xc8-cc.exe -DXPRJ_default=default -D__18F26Q84__ -D__DEBUG=1 -ID:\\yiming\\04github\\Q84LIN_TX\\Q84LIN_TX_V01.X\\cmake\\Q84LIN_TX_V01\\default\\..\\..\\.. -c -mcpu=18F26Q84 -mdfp=C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8 -fno-short-double -fno-short-float -memi=wordwrite -O0 -fasmfile -maddrqual=ignore -mwarn=-3 -Wa,-a -msummary=-psect,-class,+mem,-hex,-file -ginhx32 -Wl,--data-init -mno-keep-startup -mno-download -mdefault-config-bits -std=c99 -gdwarf-3 -mstack=compiled:auto:auto:auto -o CMakeFiles\\Q84LIN_TX_V01_default_default_XC8_compile.dir\\D_\\yiming\\04github\\Q84LIN_TX\\Q84LIN_TX_V01.X\\mcc_generated_files\\uart1.c.p1 -c D:\\yiming\\04github\\Q84LIN_TX\\Q84LIN_TX_V01.X\\mcc_generated_files\\uart1.c",
+  "file": "D:/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/mcc_generated_files/uart1.c",
+  "output": "D:/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/_build/Q84LIN_TX_V01/default/CMakeFiles/Q84LIN_TX_V01_default_default_XC8_compile.dir/D_/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/mcc_generated_files/uart1.c.p1"
+}
+]

@@ -1,7 +1,7 @@
 
 
 Microchip MPLAB XC8 Assembler V3.10 build 20250813170317 
-                                                                                               Mon Nov 30 14:11:15 2026
+                                                                                               Tue Dec  8 09:41:55 2026
 
 Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1 
      1                           	processor	18F26Q84
@@ -13241,19 +13241,19 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
  13235   002E50  BE                 	db	190
  13236   002E51  24                 	db	36
  13237   002E52  09                 	db	9
- 13238   002E53  29                 	db	41
+ 13238   002E53  71                 	db	113
  13239   002E54  00                 	db	0
- 13240   002E55  04                 	db	4
+ 13240   002E55  07                 	db	7
  13241   002E56  B0                 	db	176
- 13242   002E57  A3                 	db	163
+ 13242   002E57  88                 	db	136
  13243   002E58  BE                 	db	190
  13244   002E59  24                 	db	36
  13245   002E5A  0A                 	db	10
- 13246   002E5B  71                 	db	113
+ 13246   002E5B  29                 	db	41
  13247   002E5C  00                 	db	0
- 13248   002E5D  07                 	db	7
+ 13248   002E5D  04                 	db	4
  13249   002E5E  B0                 	db	176
- 13250   002E5F  88                 	db	136
+ 13250   002E5F  A3                 	db	163
  13251   002E60  BE                 	db	190
  13252   002E61  24                 	db	36
  13253   002E62  0B                 	db	11
@@ -13273,20 +13273,20 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
  13267   002E70  BE                 	db	190
  13268   002E71  24                 	db	36
  13269   002E72  08                 	db	8
- 13270   002E73  2A                 	db	42
+ 13270   002E73  72                 	db	114
  13271   002E74  00                 	db	0
  13272   002E75  07                 	db	7
  13273   002E76  B0                 	db	176
- 13274   002E77  A2                 	db	162
- 13275   002E78  BE                 	db	190
+ 13274   002E77  88                 	db	136
+ 13275   002E78  BF                 	db	191
  13276   002E79  24                 	db	36
  13277   002E7A  08                 	db	8
- 13278   002E7B  72                 	db	114
+ 13278   002E7B  2A                 	db	42
  13279   002E7C  00                 	db	0
  13280   002E7D  07                 	db	7
  13281   002E7E  B0                 	db	176
- 13282   002E7F  88                 	db	136
- 13283   002E80  BF                 	db	191
+ 13282   002E7F  A2                 	db	162
+ 13283   002E80  BE                 	db	190
  13284   002E81  24                 	db	36
  13285   002E82  08                 	db	8
  13286   002E83  6A                 	db	106
@@ -13305,19 +13305,19 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
  13299   002E90  BE                 	db	190
  13300   002E91  24                 	db	36
  13301   002E92  08                 	db	8
- 13302   002E93  2C                 	db	44
+ 13302   002E93  B4                 	db	180
  13303   002E94  00                 	db	0
- 13304   002E95  04                 	db	4
+ 13304   002E95  0F                 	db	15
  13305   002E96  B0                 	db	176
- 13306   002E97  8C                 	db	140
+ 13306   002E97  74                 	db	116
  13307   002E98  BE                 	db	190
  13308   002E99  24                 	db	36
  13309   002E9A  08                 	db	8
- 13310   002E9B  B4                 	db	180
+ 13310   002E9B  2C                 	db	44
  13311   002E9C  00                 	db	0
- 13312   002E9D  0F                 	db	15
+ 13312   002E9D  04                 	db	4
  13313   002E9E  B0                 	db	176
- 13314   002E9F  74                 	db	116
+ 13314   002E9F  8C                 	db	140
  13315   002EA0  BE                 	db	190
  13316   002EA1  24                 	db	36
  13317   002EA2  08                 	db	8
@@ -13337,19 +13337,19 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
  13331   002EB0  BE                 	db	190
  13332   002EB1  24                 	db	36
  13333   002EB2  08                 	db	8
- 13334   002EB3  2B                 	db	43
+ 13334   002EB3  33                 	db	51
  13335   002EB4  00                 	db	0
  13336   002EB5  0F                 	db	15
  13337   002EB6  B0                 	db	176
- 13338   002EB7  99                 	db	153
+ 13338   002EB7  88                 	db	136
  13339   002EB8  BE                 	db	190
  13340   002EB9  24                 	db	36
  13341   002EBA  08                 	db	8
- 13342   002EBB  33                 	db	51
+ 13342   002EBB  2B                 	db	43
  13343   002EBC  00                 	db	0
  13344   002EBD  0F                 	db	15
  13345   002EBE  B0                 	db	176
- 13346   002EBF  88                 	db	136
+ 13346   002EBF  99                 	db	153
  13347   002EC0  BE                 	db	190
  13348   002EC1  24                 	db	36
  13349   002EC2  08                 	db	8
@@ -13959,7 +13959,7 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
  13953 ;;
  13954 ;; *************** function _main *****************
  13955 ;; Defined at:
- 13956 ;;		line 34 in file "main.c"
+ 13956 ;;		line 37 in file "main.c"
  13957 ;; Parameters:    Size  Location     Type
  13958 ;;		None
  13959 ;; Auto vars:     Size  Location     Type
@@ -14006,19 +14006,19 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
  13989   004484                     _main:
  13990                           	callstack 116
  13991   004484                     
- 13992                           ;main.c: 37:     SYSTEM_Initialize();
+ 13992                           ;main.c: 40:     SYSTEM_Initialize();
  13993   004484  EC33  F022         	call	_SYSTEM_Initialize	;wreg free
  13994   004488                     
- 13995                           ;main.c: 38:     board_init();
+ 13995                           ;main.c: 41:     board_init();
  13996   004488  EC69  F023         	call	_board_init	;wreg free
  13997   00448C                     
- 13998                           ;main.c: 45:     (INTCON0bits.GIE = 1);
+ 13998                           ;main.c: 48:     (INTCON0bits.GIE = 1);
  13999   00448C  8ED6               	bsf	214,7,c	;volatile
  14000   00448E                     l610:
  14001   00448E  0004               	clrwdt		;# 
  14002   004490  ECD2  F01C         	call	_LIN_handler	;wreg free
  14003   004494                     
- 14004                           ;main.c: 56:     board_update();
+ 14004                           ;main.c: 59:     board_update();
  14005   004494  EC23  F022         	call	_board_update	;wreg free
  14006   004498  EF47  F022         	goto	l610
  14007   00449C  EF0D  F000         	goto	start
@@ -14278,8 +14278,8 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
  14240   00368C  EF49  F01B         	goto	l3675
  14241   003690                     u3680:
  14242   003690                     
- 14243                           ;BOARD.c: 109:     controlMode |= ((uint8_t)0x01U);
- 14244   003690  8015               	bsf	_controlMode^(0+1280),0,c
+ 14243                           ;BOARD.c: 109:     controlMode |= ((uint8_t)0x02U);
+ 14244   003690  8215               	bsf	_controlMode^(0+1280),1,c
  14245   003692                     l3675:
  14246                           
  14247                           ;BOARD.c: 112:   if (sw.hiBeam.is_on() == (1U)) {
@@ -14320,8 +14320,8 @@ Microchip MPLAB XC8 C Compiler v3.10 (Free license) build 20250813170317 Og1
  14282   0036CE  EF6A  F01B         	goto	l3679
  14283   0036D2                     u3700:
  14284   0036D2                     
- 14285                           ;BOARD.c: 113:     controlMode |= ((uint8_t)0x02U);
- 14286   0036D2  8215               	bsf	_controlMode^(0+1280),1,c
+ 14285                           ;BOARD.c: 113:     controlMode |= ((uint8_t)0x01U);
+ 14286   0036D2  8015               	bsf	_controlMode^(0+1280),0,c
  14287   0036D4                     l3679:
  14288                           
  14289                           ;BOARD.c: 116:   ledOff = sw.turnLeft.is_on();
@@ -25048,7 +25048,7 @@ DATA                 0      0     192      0.0%
 
 
 Microchip Technology PIC18 Macro Assembler V3.10 build 20250813170317 
-Symbol Table                                                                                   Mon Nov 30 14:11:15 2026
+Symbol Table                                                                                   Tue Dec  8 09:41:55 2026
 
                        __end_of_LIN_getPacket 42BC                         ??_LIN_setTimerHandler 053F  
                              ?_swState_update 0526                                   ?_HI_BEAM_ON 0526  

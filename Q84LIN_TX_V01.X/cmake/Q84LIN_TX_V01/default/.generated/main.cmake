@@ -38,18 +38,18 @@ endif()
 
 
 # Main target for this project
-add_executable(Q84LIN_TX_V01_default_image_kjs5lYaC ${Q84LIN_TX_V01_default_library_list})
+add_executable(Q84LIN_TX_V01_default_image_e41bE_QP ${Q84LIN_TX_V01_default_library_list})
 
-set_target_properties(Q84LIN_TX_V01_default_image_kjs5lYaC PROPERTIES
+set_target_properties(Q84LIN_TX_V01_default_image_e41bE_QP PROPERTIES
     OUTPUT_NAME "default"
     SUFFIX ".elf"
     ADDITIONAL_CLEAN_FILES "${output_extensions}"
     RUNTIME_OUTPUT_DIRECTORY "${Q84LIN_TX_V01_default_output_dir}")
-target_link_libraries(Q84LIN_TX_V01_default_image_kjs5lYaC PRIVATE ${Q84LIN_TX_V01_default_default_XC8_FILE_TYPE_link})
+target_link_libraries(Q84LIN_TX_V01_default_image_e41bE_QP PRIVATE ${Q84LIN_TX_V01_default_default_XC8_FILE_TYPE_link})
 # Add the link options from the rule file.
-Q84LIN_TX_V01_default_link_rule( Q84LIN_TX_V01_default_image_kjs5lYaC)
+Q84LIN_TX_V01_default_link_rule( Q84LIN_TX_V01_default_image_e41bE_QP)
 
 
 #Add objcopy steps
-Q84LIN_TX_V01_default_objcopy_lss_rule(Q84LIN_TX_V01_default_image_kjs5lYaC)
+Q84LIN_TX_V01_default_objcopy_lss_rule(Q84LIN_TX_V01_default_image_e41bE_QP)
 

@@ -1,0 +1,70 @@
+{
+	"configurations" : 
+	[
+		{
+			"abstractTargets" : [],
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-f6f22219c74102c3da70.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.24.0"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Q84LIN_TX_V01_default_project",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "Q84LIN_TX_V01_default_default_XC8_compile::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Q84LIN_TX_V01_default_default_XC8_compile-2b799b689fca34633742.json",
+					"name" : "Q84LIN_TX_V01_default_default_XC8_compile",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Q84LIN_TX_V01_default_image_e41bE_QP::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Q84LIN_TX_V01_default_image_e41bE_QP-36d334be1234c04dc2a6.json",
+					"name" : "Q84LIN_TX_V01_default_image_e41bE_QP",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/_build/Q84LIN_TX_V01/default",
+		"source" : "D:/yiming/04github/Q84LIN_TX/Q84LIN_TX_V01.X/cmake/Q84LIN_TX_V01/default"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	}
+}

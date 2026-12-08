@@ -24,6 +24,9 @@
 // UART1_Write(0x00); 這行要刪除
 // MISRA C:2012 Compliance Check (Cppcheck) failed with 56 issue(s)
 
+//20261208 PIC18F26Q84_TX_V02 CRC32:70C2CB31
+//修正信號順序依mode,day/night,P/N
+
 #include "mcc_generated_files/mcc.h"
 #include "BOARD.h"
 
