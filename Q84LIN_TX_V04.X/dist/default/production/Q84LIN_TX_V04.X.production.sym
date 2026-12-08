@@ -1,5 +1,5 @@
 __end_of_DMA2_DMADCNTI_ISR 406E 0 CODE 0
-_slot_delay_ms 519 0 COMRAM 1
+_slot_delay_ms 515 0 COMRAM 1
 _UART1_is_rx_ready 44E4 0 CODE 0
 _DMA1_StartTransferWithTrigger 4696 0 CODE 0
 _DMA2_StartTransferWithTrigger 461C 0 CODE 0
@@ -19,7 +19,7 @@ _GIE 26B7 0 ABS 0
 _UART1_Write 442A 0 CODE 0
 __end_of_DMA2_SelectSourceRegion 428C 0 CODE 0
 _LIN_DMA_Task 2ED2 0 CODE 0
-_LIN_StartHeader$1345 546 0 COMRAM 1
+_LIN_StartHeader$1845 546 0 COMRAM 1
 _led 2E01 0 SMALLCONST 0
 __end_of_TURN_LEFT_ON 4318 0 CODE 0
 _DMA1_StopTransfer 4630 0 CODE 0
@@ -57,7 +57,7 @@ __HidataBANK5 0 0 ABS 0
 __LidataBANK5 0 0 ABS 0
 _PublishLinData 3E32 0 CODE 0
 __pidataBANK5 42AA 0 CODE 0
-_mode 522 0 COMRAM 1
+_mode 527 0 COMRAM 1
 __end_of_LIN_StartTxResponse 3D02 0 CODE 0
 _main 42C8 0 CODE 0
 ___sp 0 0 STACK 2
@@ -137,7 +137,6 @@ _UART1_SetFramingErrorHandler 4644 0 CODE 0
 _DMA1_GetSourcePointer 4532 0 CODE 0
 _DMA2_GetSourcePointer 450C 0 CODE 0
 __end_of_DMA1_Initialize 3ED6 0 CODE 0
-_LIN_DMA_Task$1375 59F 0 BANK5 1
 _T0CON0 31A 0 ABS 0
 _U1CON0 2AB 0 ABS 0
 _T0CON1 31B 0 ABS 0
@@ -230,7 +229,7 @@ __Ltext102 0 0 ABS 0
 __ptext102 3D02 0 CODE 0
 __Htext112 0 0 ABS 0
 __Ltext112 0 0 ABS 0
-_frame_started_ms 517 0 COMRAM 1
+_frame_started_ms 513 0 COMRAM 1
 __ptext112 4706 0 CODE 0
 __Htext103 0 0 ABS 0
 __Ltext103 0 0 ABS 0
@@ -253,7 +252,7 @@ __ptext114 3FF0 0 CODE 0
 __Htext105 0 0 ABS 0
 __Ltext105 0 0 ABS 0
 __end_of_TMR0_StopTimer 46AC 0 CODE 0
-_ledOff 520 0 COMRAM 1
+_ledOff 525 0 COMRAM 1
 __end_of_DMA1_StartTransferWithTrigger 469E 0 CODE 0
 _HI_BEAM_OFF 43A6 0 CODE 0
 __ptext105 40DC 0 CODE 0
@@ -263,8 +262,8 @@ __Ltext115 0 0 ABS 0
 __Hdata 0 0 ABS 0
 __Ldata 0 0 ABS 0
 __ptext115 46B8 0 CODE 0
-_bus_state 527 0 COMRAM 1
-_hiBeam 51F 0 COMRAM 1
+_bus_state 523 0 COMRAM 1
+_hiBeam 524 0 COMRAM 1
 __Htext106 0 0 ABS 0
 isa$std 1 0 ABS 0
 __Ltext106 0 0 ABS 0
@@ -310,8 +309,8 @@ _ledOffData 2EC9 0 SMALLCONST 0
 __end_of_SW_POS_GET 44D0 0 CODE 0
 INTERRUPT_Initialize@state 540 0 COMRAM 1
 LIN_ProtectedId@protected_id 547 0 COMRAM 1
-_Lcount 50F 0 COMRAM 1
-_Rcount 511 0 COMRAM 1
+_Lcount 51B 0 COMRAM 1
+_Rcount 51D 0 COMRAM 1
 __end_of_DMA1_SetSCNTIInterruptHandler 4676 0 CODE 0
 __Htext 0 0 ABS 0
 __Ltext 0 0 ABS 0
@@ -383,7 +382,7 @@ __end_of_DRL_ON 4360 0 CODE 0
 _TMR0_SetInterruptHandler 4658 0 CODE 0
 _SrcVarName0 57A 0 BANK5 1
 __end_of_SW_DRL_IS_ON 46D4 0 CODE 0
-_current_slot 525 0 COMRAM 1
+_current_slot 521 0 COMRAM 1
 __Hbank5 0 0 ABS 0
 __Lbank5 0 0 ABS 0
 IVTBASEU 45F 0 ABS 0
@@ -486,7 +485,7 @@ LIN_StartHeader@id 547 0 COMRAM 1
 LIN_ArmRxDma@destination 540 0 COMRAM 1
 _DMA1_Initialize 3E84 0 CODE 0
 _DMA2_Initialize 3DDE 0 CODE 0
-_linData 529 0 COMRAM 1
+_linData 531 0 COMRAM 1
 _TMR0_Initialize 41AA 0 CODE 0
 LIN_StartHeader@now 544 0 COMRAM 1
 __Hidata 0 0 CODE 0
@@ -531,7 +530,7 @@ _UART1_FramingErrorHandler 5AA 0 BANK5 1
 _LIN_ResetFrame 4456 0 CODE 0
 __Hspace_2 0 0 ABS 0
 __Lspace_2 0 0 ABS 0
-_tick_ms 51D 0 COMRAM 1
+_tick_ms 519 0 COMRAM 1
 __Hnvbit 0 0 COMRAM 1
 __Lnvbit 0 0 COMRAM 1
 __Hcinit 0 0 ABS 0
@@ -545,6 +544,7 @@ __mediumconst 2E00 0 SMALLCONST 0
 __end_of_TMR0_ReadTimer 4696 0 CODE 0
 LIN_ArmRxDma@count 542 0 COMRAM 1
 __end_of_LED_POS_IS_ON 46E8 0 CODE 0
+_LIN_DMA_Task$1875 59F 0 BANK5 1
 __Hconst 0 0 CONST 0
 __end_of_UART1_Initialize 3F26 0 CODE 0
 __Lconst 0 0 CONST 0
@@ -593,7 +593,7 @@ __end_of_swSetLED 367C 0 CODE 0
 __Hbank22 0 0 ABS 0
 __Lbank22 0 0 ABS 0
 _DMAnCON1 FD 0 ABS 0
-_tx_started_ms 515 0 COMRAM 1
+_tx_started_ms 511 0 COMRAM 1
 __Hbank32 0 0 ABS 0
 __Hbank13 0 0 ABS 0
 __Lbank32 0 0 ABS 0
@@ -601,7 +601,7 @@ __Lbank13 0 0 ABS 0
 __Hbank23 0 0 ABS 0
 _INTERRUPT_Initialize 3F70 0 CODE 0
 __Lbank23 0 0 ABS 0
-_controlMode 521 0 COMRAM 1
+_controlMode 526 0 COMRAM 1
 __Hbank33 0 0 ABS 0
 __Hbank14 0 0 ABS 0
 __Lbank33 0 0 ABS 0
@@ -806,7 +806,7 @@ __ptext36 46E0 0 CODE 0
 __ptext55 4686 0 CODE 0
 __ptext74 4604 0 CODE 0
 __ptext93 4544 0 CODE 0
-_sched_count 526 0 COMRAM 1
+_sched_count 522 0 COMRAM 1
 __Htext94 0 0 ABS 0
 __Htext75 0 0 ABS 0
 __Htext56 0 0 ABS 0
@@ -838,7 +838,7 @@ PublishLinData@sourceData 540 0 COMRAM 1
 _led_states 501 0 COMRAM 1
 __Htext95 0 0 ABS 0
 __Htext76 0 0 ABS 0
-_slot_started_ms 51B 0 COMRAM 1
+_slot_started_ms 517 0 COMRAM 1
 __Htext57 0 0 ABS 0
 __Htext38 0 0 ABS 0
 __Htext19 0 0 ABS 0
@@ -847,6 +847,7 @@ __Ltext76 0 0 ABS 0
 __Ltext57 0 0 ABS 0
 __Ltext38 0 0 ABS 0
 __Ltext19 0 0 ABS 0
+_LIN_TxIdle$1835 540 0 COMRAM 1
 __ptext28 37E2 0 CODE 0
 __ptext47 442A 0 CODE 0
 __ptext66 4250 0 CODE 0
@@ -957,10 +958,10 @@ LIN_Elapsed@start 542 0 COMRAM 1
 _dma_rx_data 560 0 BANK5 1
 _SW_HI_BEAM_IS_ON 46C8 0 CODE 0
 LIN_Now@now 542 0 COMRAM 1
-_dma_tx_data 531 0 COMRAM 1
+_dma_tx_data 529 0 COMRAM 1
 _SW_LO_BEAM_IS_ON 46CC 0 CODE 0
 _LED_POS_IS_ON 46E4 0 CODE 0
-_sched_table 513 0 COMRAM 1
+_sched_table 50F 0 COMRAM 1
 LIN_DMA_Task@slot 5A4 0 BANK5 1
 _DMA1_SetStartTrigger 4604 0 CODE 0
 PublishLinData@index 543 0 COMRAM 1
@@ -1000,7 +1001,6 @@ _DMAnSIRQ FF 0 ABS 0
 _DMAnCON1bits FD 0 ABS 0
 __end_of_LIN_DMA_SetSchedule 40AA 0 CODE 0
 _DMAnDPTR EC 0 ABS 0
-_LIN_TxIdle$1335 540 0 COMRAM 1
 ___inthi_stack_lo 0 0 STACK 2
 _LED_TURN_LEFT_IS_ON 46E0 0 CODE 0
 __HdataCOMRAM 0 0 ABS 0
@@ -1036,8 +1036,8 @@ __end_of_LIN_DMA_Init 41AA 0 CODE 0
 __initialization 3D72 0 CODE 0
 __end_of_SW_HI_BEAM_GET 4494 0 CODE 0
 _DMA2_DMADCNTI_ISR 4030 0 CODE 0
-_rx_dma_done 523 0 COMRAM 1
-_tx_dma_done 524 0 COMRAM 1
+_rx_dma_done 51F 0 COMRAM 1
+_tx_dma_done 520 0 COMRAM 1
 __activetblptr 3 0 ABS 0
 __end_of_UART1_DefaultOverrunErrorHandler 46FC 0 CODE 0
 _UART1_OverrunErrorHandler 5A8 0 BANK5 1
@@ -1062,7 +1062,7 @@ text0 42C8 4701 CODE 42C8 0
 text110 4704 470B CODE 4704 0
 %locals
 dist/default/production\Q84LIN_TX_V04.X.production.o
-C:\Users\t00904\AppData\Local\Temp\xcAsb88.0\driver_tmp_1.s
+C:\Users\t00904\AppData\Local\Temp\xcAs108g.0\driver_tmp_1.s
 31536 3D72 0 CODE 0
 31538 3D72 0 CODE 0
 31541 3D72 0 CODE 0
@@ -1311,7 +1311,7 @@ SWITCH.c
 46 44D0 0 CODE 0
 47 44D0 0 CODE 0
 48 44E2 0 CODE 0
-lin_host_dma.c
+lin_master_dma.c
 173 406E 0 CODE 0
 174 406E 0 CODE 0
 175 4072 0 CODE 0
@@ -1323,7 +1323,7 @@ lin_host_dma.c
 183 40A0 0 CODE 0
 184 40A6 0 CODE 0
 185 40A8 0 CODE 0
-lin_host_dma.c
+lin_master_dma.c
 165 4186 0 CODE 0
 166 4186 0 CODE 0
 167 418A 0 CODE 0
@@ -1406,7 +1406,7 @@ LED.c
 45 46F0 0 CODE 0
 46 46F0 0 CODE 0
 47 46F2 0 CODE 0
-lin_host_dma.c
+lin_master_dma.c
 153 4212 0 CODE 0
 155 4212 0 CODE 0
 156 4218 0 CODE 0
@@ -1810,7 +1810,7 @@ mcc_generated_files/dma1.c
 193 466C 0 CODE 0
 195 466C 0 CODE 0
 196 4674 0 CODE 0
-lin_host_dma.c
+lin_master_dma.c
 191 2ED2 0 CODE 0
 192 2ED2 0 CODE 0
 194 2EF4 0 CODE 0
@@ -1853,11 +1853,11 @@ lin_host_dma.c
 256 32B0 0 CODE 0
 256 32B8 0 CODE 0
 258 32C2 0 CODE 0
-lin_host_dma.c
+lin_master_dma.c
 133 4136 0 CODE 0
 134 4136 0 CODE 0
 136 415C 0 CODE 0
-lin_host_dma.c
+lin_master_dma.c
 86 3C8E 0 CODE 0
 87 3C8E 0 CODE 0
 88 3C90 0 CODE 0
@@ -1873,7 +1873,7 @@ lin_host_dma.c
 101 3CF6 0 CODE 0
 102 3CF8 0 CODE 0
 103 3D00 0 CODE 0
-lin_host_dma.c
+lin_master_dma.c
 138 3D02 0 CODE 0
 140 3D04 0 CODE 0
 141 3D08 0 CODE 0
@@ -1886,7 +1886,7 @@ lin_host_dma.c
 149 3D5A 0 CODE 0
 150 3D6C 0 CODE 0
 151 3D70 0 CODE 0
-lin_host_dma.c
+lin_master_dma.c
 74 41F0 0 CODE 0
 75 41F0 0 CODE 0
 76 41F6 0 CODE 0
@@ -1897,14 +1897,14 @@ lin_host_dma.c
 82 420C 0 CODE 0
 83 420E 0 CODE 0
 84 4210 0 CODE 0
-lin_host_dma.c
+lin_master_dma.c
 60 3C12 0 CODE 0
 61 3C14 0 CODE 0
 62 3C1A 0 CODE 0
 63 3C3E 0 CODE 0
 64 3C7A 0 CODE 0
 65 3C8C 0 CODE 0
-lin_host_dma.c
+lin_master_dma.c
 48 40DC 0 CODE 0
 49 40DC 0 CODE 0
 50 40F0 0 CODE 0
@@ -1912,7 +1912,7 @@ lin_host_dma.c
 52 40FA 0 CODE 0
 53 4104 0 CODE 0
 54 410C 0 CODE 0
-lin_host_dma.c
+lin_master_dma.c
 113 3B88 0 CODE 0
 114 3B88 0 CODE 0
 115 3B8C 0 CODE 0
@@ -1928,14 +1928,14 @@ lin_host_dma.c
 129 3C0E 0 CODE 0
 130 3C0E 0 CODE 0
 131 3C10 0 CODE 0
-lin_host_dma.c
+lin_master_dma.c
 67 45EA 0 CODE 0
 68 45EA 0 CODE 0
 69 45EE 0 CODE 0
 70 45F0 0 CODE 0
 71 45F4 0 CODE 0
 72 45F6 0 CODE 0
-lin_host_dma.c
+lin_master_dma.c
 105 4456 0 CODE 0
 106 4456 0 CODE 0
 107 445A 0 CODE 0
@@ -1943,11 +1943,11 @@ lin_host_dma.c
 109 4466 0 CODE 0
 110 4468 0 CODE 0
 111 446A 0 CODE 0
-lin_host_dma.c
+lin_master_dma.c
 56 415E 0 CODE 0
 57 415E 0 CODE 0
 58 4184 0 CODE 0
-lin_host_dma.c
+lin_master_dma.c
 58 4704 0 CODE 0
 mcc_generated_files/interrupt_manager.c
 78 4704 0 CODE 0
@@ -1963,11 +1963,11 @@ mcc_generated_files/dma1.c
 mcc_generated_files/dma1.c
 198 4706 0 CODE 0
 201 4706 0 CODE 0
-lin_host_dma.c
+lin_master_dma.c
 40 46B2 0 CODE 0
 41 46B2 0 CODE 0
 42 46B6 0 CODE 0
-lin_host_dma.c
+lin_master_dma.c
 42 3FF0 0 CODE 0
 mcc_generated_files/tmr0.c
 122 3FF0 0 CODE 0
@@ -1975,7 +1975,7 @@ mcc_generated_files/tmr0.c
 126 3FFA 0 CODE 0
 128 400C 0 CODE 0
 132 4024 0 CODE 0
-lin_host_dma.c
+lin_master_dma.c
 187 46B8 0 CODE 0
 188 46B8 0 CODE 0
 189 46BC 0 CODE 0
@@ -1993,7 +1993,7 @@ mcc_generated_files/dma2.c
 mcc_generated_files/dma2.c
 198 470A 0 CODE 0
 201 470A 0 CODE 0
-lin_host_dma.c
+lin_master_dma.c
 44 46BE 0 CODE 0
 45 46BE 0 CODE 0
 46 46C2 0 CODE 0

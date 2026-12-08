@@ -1,0 +1,319 @@
+{
+	"artifacts" : 
+	[
+		{
+			"path" : "D:/yiming/00work/Q84LIN_TX_V04.X/out/Q84LIN_TX_V04/default.elf"
+		}
+	],
+	"backtrace" : 3,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_executable",
+			"include",
+			"target_link_options",
+			"Q84LIN_TX_V04_default_link_rule",
+			"target_compile_definitions",
+			"target_include_directories"
+		],
+		"files" : 
+		[
+			".generated/main.cmake",
+			"CMakeLists.txt",
+			".generated/rule.cmake"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 15,
+				"parent" : 0
+			},
+			{
+				"file" : 0,
+				"parent" : 1
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 41,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 50,
+				"parent" : 2
+			},
+			{
+				"command" : 2,
+				"file" : 2,
+				"line" : 129,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 2,
+				"line" : 130,
+				"parent" : 4
+			},
+			{
+				"command" : 5,
+				"file" : 2,
+				"line" : 133,
+				"parent" : 4
+			}
+		]
+	},
+	"dependencies" : 
+	[
+		{
+			"id" : "Q84LIN_TX_V04_default_default_XC8_compile::@6890427a1f51a3e7e1df"
+		}
+	],
+	"id" : "Q84LIN_TX_V04_default_image_NMe2qpes::@6890427a1f51a3e7e1df",
+	"link" : 
+	{
+		"commandFragments" : 
+		[
+			{
+				"fragment" : "",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,-Map=mem.map",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-mcpu=18F26Q84",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--defsym=__MPLAB_BUILD=1",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-mdfp=C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-fno-short-double",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-fno-short-float",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-memi=wordwrite",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-O0",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-fasmfile",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-maddrqual=ignore",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-mwarn=-3",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wa,-a",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-msummary=-psect,-class,+mem,-hex,-file",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-ginhx32",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--data-init",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-mno-keep-startup",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-mno-download",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-mdefault-config-bits",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-std=c99",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-gdwarf-3",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-mstack=compiled:auto:auto:auto",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--memorysummary,memoryfile.xml",
+				"role" : "flags"
+			}
+		],
+		"language" : "C"
+	},
+	"name" : "Q84LIN_TX_V04_default_image_NMe2qpes",
+	"nameOnDisk" : "default.elf",
+	"paths" : 
+	{
+		"build" : ".",
+		"source" : "."
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Object Libraries",
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 3,
+			"isGenerated" : true,
+			"path" : "D:/yiming/00work/Q84LIN_TX_V04.X/_build/Q84LIN_TX_V04/default/CMakeFiles/Q84LIN_TX_V04_default_default_XC8_compile.dir/D_/yiming/00work/Q84LIN_TX_V04.X/BOARD.c.p1",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 3,
+			"isGenerated" : true,
+			"path" : "D:/yiming/00work/Q84LIN_TX_V04.X/_build/Q84LIN_TX_V04/default/CMakeFiles/Q84LIN_TX_V04_default_default_XC8_compile.dir/D_/yiming/00work/Q84LIN_TX_V04.X/LED.c.p1",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 3,
+			"isGenerated" : true,
+			"path" : "D:/yiming/00work/Q84LIN_TX_V04.X/_build/Q84LIN_TX_V04/default/CMakeFiles/Q84LIN_TX_V04_default_default_XC8_compile.dir/D_/yiming/00work/Q84LIN_TX_V04.X/SWITCH.c.p1",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 3,
+			"isGenerated" : true,
+			"path" : "D:/yiming/00work/Q84LIN_TX_V04.X/_build/Q84LIN_TX_V04/default/CMakeFiles/Q84LIN_TX_V04_default_default_XC8_compile.dir/D_/yiming/00work/Q84LIN_TX_V04.X/Warning_ignored.c.p1",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 3,
+			"isGenerated" : true,
+			"path" : "D:/yiming/00work/Q84LIN_TX_V04.X/_build/Q84LIN_TX_V04/default/CMakeFiles/Q84LIN_TX_V04_default_default_XC8_compile.dir/D_/yiming/00work/Q84LIN_TX_V04.X/lin_master_dma.c.p1",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 3,
+			"isGenerated" : true,
+			"path" : "D:/yiming/00work/Q84LIN_TX_V04.X/_build/Q84LIN_TX_V04/default/CMakeFiles/Q84LIN_TX_V04_default_default_XC8_compile.dir/D_/yiming/00work/Q84LIN_TX_V04.X/main.c.p1",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 3,
+			"isGenerated" : true,
+			"path" : "D:/yiming/00work/Q84LIN_TX_V04.X/_build/Q84LIN_TX_V04/default/CMakeFiles/Q84LIN_TX_V04_default_default_XC8_compile.dir/D_/yiming/00work/Q84LIN_TX_V04.X/mcc_generated_files/device_config.c.p1",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 3,
+			"isGenerated" : true,
+			"path" : "D:/yiming/00work/Q84LIN_TX_V04.X/_build/Q84LIN_TX_V04/default/CMakeFiles/Q84LIN_TX_V04_default_default_XC8_compile.dir/D_/yiming/00work/Q84LIN_TX_V04.X/mcc_generated_files/dma1.c.p1",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 3,
+			"isGenerated" : true,
+			"path" : "D:/yiming/00work/Q84LIN_TX_V04.X/_build/Q84LIN_TX_V04/default/CMakeFiles/Q84LIN_TX_V04_default_default_XC8_compile.dir/D_/yiming/00work/Q84LIN_TX_V04.X/mcc_generated_files/dma2.c.p1",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 3,
+			"isGenerated" : true,
+			"path" : "D:/yiming/00work/Q84LIN_TX_V04.X/_build/Q84LIN_TX_V04/default/CMakeFiles/Q84LIN_TX_V04_default_default_XC8_compile.dir/D_/yiming/00work/Q84LIN_TX_V04.X/mcc_generated_files/interrupt_manager.c.p1",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 3,
+			"isGenerated" : true,
+			"path" : "D:/yiming/00work/Q84LIN_TX_V04.X/_build/Q84LIN_TX_V04/default/CMakeFiles/Q84LIN_TX_V04_default_default_XC8_compile.dir/D_/yiming/00work/Q84LIN_TX_V04.X/mcc_generated_files/mcc.c.p1",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 3,
+			"isGenerated" : true,
+			"path" : "D:/yiming/00work/Q84LIN_TX_V04.X/_build/Q84LIN_TX_V04/default/CMakeFiles/Q84LIN_TX_V04_default_default_XC8_compile.dir/D_/yiming/00work/Q84LIN_TX_V04.X/mcc_generated_files/pin_manager.c.p1",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 3,
+			"isGenerated" : true,
+			"path" : "D:/yiming/00work/Q84LIN_TX_V04.X/_build/Q84LIN_TX_V04/default/CMakeFiles/Q84LIN_TX_V04_default_default_XC8_compile.dir/D_/yiming/00work/Q84LIN_TX_V04.X/mcc_generated_files/tmr0.c.p1",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 3,
+			"isGenerated" : true,
+			"path" : "D:/yiming/00work/Q84LIN_TX_V04.X/_build/Q84LIN_TX_V04/default/CMakeFiles/Q84LIN_TX_V04_default_default_XC8_compile.dir/D_/yiming/00work/Q84LIN_TX_V04.X/mcc_generated_files/uart1.c.p1",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"type" : "EXECUTABLE"
+}

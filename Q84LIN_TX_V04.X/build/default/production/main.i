@@ -20,8 +20,8 @@ extern void board_init(void);
 extern void board_update(void);
 extern void DMA_SetDMAPriority(void);
 # 30 "main.c" 2
-# 1 "./lin_host_dma.h" 1
-# 11 "./lin_host_dma.h"
+# 1 "./lin_master_dma.h" 1
+# 11 "./lin_master_dma.h"
 # 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/stdint.h" 1 3
 
 
@@ -127,9 +127,9 @@ typedef int32_t int_fast32_t;
 typedef uint16_t uint_fast16_t;
 typedef uint32_t uint_fast32_t;
 # 149 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/stdint.h" 2 3
-# 12 "./lin_host_dma.h" 2
+# 12 "./lin_master_dma.h" 2
 # 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/stdbool.h" 1 3
-# 13 "./lin_host_dma.h" 2
+# 13 "./lin_master_dma.h" 2
 
 
 

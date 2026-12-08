@@ -4,7 +4,7 @@
 // #include "Warning_ignored.h"
 #include "Warning_ignored.h"
 // #include "timer.h"
-#include "lin_host_dma.h"
+#include "lin_master_dma.h"
 #include "mcc_generated_files/tmr0.h"
 #include <xc.h>
 

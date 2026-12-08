@@ -22,12 +22,12 @@
 // DEMO-CAN_bridge
 // MISRA C:2012 Compliance Check (Cppcheck) failed with 26 issue(s)
 
-//20261208 Q84LIN_TX_V04 CRC:C45AC774
+//20261208 Q84LIN_TX_V04 CRC:43EF82FC
 //修正控制信號順序，依mode,day/night,P/N
 //MISRA C:2012 Compliance Check (Cppcheck) failed with 26 issue(s)
 
 #include "BOARD.h"
-#include "lin_host_dma.h"
+#include "lin_master_dma.h"
 #include "mcc_generated_files/mcc.h"
 
 /*

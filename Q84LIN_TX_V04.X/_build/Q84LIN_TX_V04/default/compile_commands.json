@@ -25,9 +25,9 @@
 },
 {
   "directory": "D:/yiming/00work/Q84LIN_TX_V04.X/_build/Q84LIN_TX_V04/default",
-  "command": "c:\\PROGRA~1\\MICROC~1\\xc8\\v3.10\\bin\\xc8-cc.exe -DXPRJ_default=default -D__18F26Q84__ -D__DEBUG=1 -ID:\\yiming\\00work\\Q84LIN_TX_V04.X\\cmake\\Q84LIN_TX_V04\\default\\..\\..\\.. -c -mcpu=18F26Q84 -mdfp=C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8 -fno-short-double -fno-short-float -memi=wordwrite -O0 -fasmfile -maddrqual=ignore -mwarn=-3 -Wa,-a -msummary=-psect,-class,+mem,-hex,-file -ginhx32 -Wl,--data-init -mno-keep-startup -mno-download -mdefault-config-bits -std=c99 -gdwarf-3 -mstack=compiled:auto:auto:auto -o CMakeFiles\\Q84LIN_TX_V04_default_default_XC8_compile.dir\\D_\\yiming\\00work\\Q84LIN_TX_V04.X\\lin_host_dma.c.p1 -c D:\\yiming\\00work\\Q84LIN_TX_V04.X\\lin_host_dma.c",
-  "file": "D:\\yiming\\00work\\Q84LIN_TX_V04.X\\lin_host_dma.c",
-  "output": "CMakeFiles\\Q84LIN_TX_V04_default_default_XC8_compile.dir\\D_\\yiming\\00work\\Q84LIN_TX_V04.X\\lin_host_dma.c.p1"
+  "command": "c:\\PROGRA~1\\MICROC~1\\xc8\\v3.10\\bin\\xc8-cc.exe -DXPRJ_default=default -D__18F26Q84__ -D__DEBUG=1 -ID:\\yiming\\00work\\Q84LIN_TX_V04.X\\cmake\\Q84LIN_TX_V04\\default\\..\\..\\.. -c -mcpu=18F26Q84 -mdfp=C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8 -fno-short-double -fno-short-float -memi=wordwrite -O0 -fasmfile -maddrqual=ignore -mwarn=-3 -Wa,-a -msummary=-psect,-class,+mem,-hex,-file -ginhx32 -Wl,--data-init -mno-keep-startup -mno-download -mdefault-config-bits -std=c99 -gdwarf-3 -mstack=compiled:auto:auto:auto -o CMakeFiles\\Q84LIN_TX_V04_default_default_XC8_compile.dir\\D_\\yiming\\00work\\Q84LIN_TX_V04.X\\lin_master_dma.c.p1 -c D:\\yiming\\00work\\Q84LIN_TX_V04.X\\lin_master_dma.c",
+  "file": "D:\\yiming\\00work\\Q84LIN_TX_V04.X\\lin_master_dma.c",
+  "output": "CMakeFiles\\Q84LIN_TX_V04_default_default_XC8_compile.dir\\D_\\yiming\\00work\\Q84LIN_TX_V04.X\\lin_master_dma.c.p1"
 },
 {
   "directory": "D:/yiming/00work/Q84LIN_TX_V04.X/_build/Q84LIN_TX_V04/default",

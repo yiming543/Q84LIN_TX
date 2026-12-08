@@ -7,10 +7,10 @@ Linker command line:
   -pivt0x8=08h -cn \
   -h+dist/default/production\Q84LIN_TX_V04.X.production.sym \
   --cmf=dist/default/production\Q84LIN_TX_V04.X.production.cmf -z \
-  -Q18F26Q84 -oC:\Users\t00904\AppData\Local\Temp\xcAsb88.0\driver_tmp_3.o \
+  -Q18F26Q84 -oC:\Users\t00904\AppData\Local\Temp\xcAs108g.0\driver_tmp_3.o \
   --defsym=__MPLAB_BUILD=1 --fixupoverflow=error \
   -Mdist/default/production/Q84LIN_TX_V04.X.production.map \
-  --md=C:\Users\t00904\AppData\Local\Temp\xcAsb88.0\driver_tmp_0.dat -E1 \
+  --md=C:\Users\t00904\AppData\Local\Temp\xcAs108g.0\driver_tmp_0.dat -E1 \
   -ver=XC8 Compiler -ACODE=00h-0FFFFh -ACONST=00h-0FFFFh \
   -ASMALLCONST=02E00h-02EFFhx210 -AMEDIUMCONST=02E00h-0FFFFh \
   -ACOMRAM=0501h-055Fh -AABS1=0500h-024FFh -ABIGRAM=0501h-024FFh \
@@ -35,7 +35,7 @@ Linker command line:
   -pfarbss=FARRAM,fardata=FARRAM,nvFARRAM=FARRAM \
   -pintsave_regs=BIGRAM,bigbss=BIGRAM,bigdata=BIGRAM -pbss=RAM \
   -pidata=CODE,irdata=CODE,ibigdata=CODE,ifardata=CODE -prparam=COMRAM \
-  C:\Users\t00904\AppData\Local\Temp\xcAsb88.0\driver_tmp_9.o \
+  C:\Users\t00904\AppData\Local\Temp\xcAs108g.0\driver_tmp_9.o \
   dist/default/production\Q84LIN_TX_V04.X.production.o 
 
 Object code version is 3.11
@@ -45,7 +45,7 @@ Machine type is 18F26Q84
 
 
                 Name                               Link     Load   Length Selector   Space Scale
-C:\Users\t00904\AppData\Local\Temp\xcAsb88.0\driver_tmp_9.o
+C:\Users\t00904\AppData\Local\Temp\xcAs108g.0\driver_tmp_9.o
                 idloc                            200000   200000       40        0       5
                 config                           300000   300000       23        0       4
                 init                                10A      10A        4        4       0
@@ -671,7 +671,7 @@ _LIN_DMA2_RxComplete_ISR                       text119      0046BE
 _LIN_DMA_Init                                  text27       004186
 _LIN_DMA_SetSchedule                           text26       00406E
 _LIN_DMA_Task                                  text99       002ED2
-_LIN_DMA_Task$1375                             cstackBANK5  00059F
+_LIN_DMA_Task$1875                             cstackBANK5  00059F
 _LIN_DMA_Tick1ms                               text115      0046B8
 _LIN_Elapsed                                   text109      00415E
 _LIN_FinishSlot                                text106      003B88
@@ -679,14 +679,14 @@ _LIN_Now                                       text105      0040DC
 _LIN_ProtectedId                               text104      003C12
 _LIN_ResetFrame                                text108      004456
 _LIN_StartHeader                               text102      003D02
-_LIN_StartHeader$1345                          cstackCOMRAM 000546
+_LIN_StartHeader$1845                          cstackCOMRAM 000546
 _LIN_StartTxResponse                           text101      003C8E
 _LIN_StopDma                                   text107      0045EA
 _LIN_TxIdle                                    text100      004136
-_LIN_TxIdle$1335                               cstackCOMRAM 000540
+_LIN_TxIdle$1835                               cstackCOMRAM 000540
 _LO_BEAM_OFF                                   text31       0043BC
 _LO_BEAM_ON                                    text6        004330
-_Lcount                                        bssCOMRAM    00050F
+_Lcount                                        bssCOMRAM    00051B
 _ODCONA                                        (abs)        000402
 _ODCONB                                        (abs)        00040A
 _ODCONC                                        (abs)        000412
@@ -722,7 +722,7 @@ _PRLOCK                                        (abs)        0000B4
 _PRLOCKbits                                    (abs)        0000B4
 _PublishLinData                                text17       003E32
 _RB0PPS                                        (abs)        000209
-_Rcount                                        bssCOMRAM    000511
+_Rcount                                        bssCOMRAM    00051D
 _SLRCONA                                       (abs)        000403
 _SLRCONB                                       (abs)        00040B
 _SLRCONC                                       (abs)        000413
@@ -1514,40 +1514,40 @@ __ramtop                                       ramtop       002E00
 __smallconst                                   smallconst   002E00
 _board_init                                    text18       0040AA
 _board_update                                  text1        004232
-_bus_state                                     bssCOMRAM    000527
-_controlMode                                   bssCOMRAM    000521
-_current_slot                                  bssCOMRAM    000525
+_bus_state                                     bssCOMRAM    000523
+_controlMode                                   bssCOMRAM    000526
+_current_slot                                  bssCOMRAM    000521
 _dma_rx_data                                   bssBANK5     000560
 _dma_rx_pid                                    bssCOMRAM    000539
-_dma_tx_data                                   bssCOMRAM    000531
-_frame_started_ms                              bssCOMRAM    000517
-_hiBeam                                        bssCOMRAM    00051F
+_dma_tx_data                                   bssCOMRAM    000529
+_frame_started_ms                              bssCOMRAM    000513
+_hiBeam                                        bssCOMRAM    000524
 _led                                           smallconst   002E01
-_ledOff                                        bssCOMRAM    000520
+_ledOff                                        bssCOMRAM    000525
 _ledOffData                                    smallconst   002EC9
 _led_states                                    bssCOMRAM    000501
-_linData                                       bssCOMRAM    000529
+_linData                                       bssCOMRAM    000531
 _linDataTable                                  smallconst   002E49
 _lin_schedule                                  dataBANK5    000582
 _main                                          text0        0042C8
-_mode                                          bssCOMRAM    000522
-_rx_dma_done                                   bssCOMRAM    000523
+_mode                                          bssCOMRAM    000527
+_rx_dma_done                                   bssCOMRAM    00051F
 _rx_id10_buf                                   bssBANK5     000572
-_sched_count                                   bssCOMRAM    000526
-_sched_table                                   bssCOMRAM    000513
-_slot_delay_ms                                 bssCOMRAM    000519
-_slot_started_ms                               bssCOMRAM    00051B
+_sched_count                                   bssCOMRAM    000522
+_sched_table                                   bssCOMRAM    00050F
+_slot_delay_ms                                 bssCOMRAM    000515
+_slot_started_ms                               bssCOMRAM    000517
 _sw                                            smallconst   002E31
 _swSetDATA                                     text16       003A34
 _swSetLED                                      text3        0032C4
 _swSetModeControl                              text2        00367C
 _swState_update                                text19       003910
 _sw_states                                     bssCOMRAM    000509
-_tick_ms                                       bssCOMRAM    00051D
-_tx_dma_done                                   bssCOMRAM    000524
+_tick_ms                                       bssCOMRAM    000519
+_tx_dma_done                                   bssCOMRAM    000520
 _tx_id00_buf                                   dataBANK5    000597
 _tx_id01_buf                                   dataCOMRAM   00054A
-_tx_started_ms                                 bssCOMRAM    000515
+_tx_started_ms                                 bssCOMRAM    000511
 _uart1RxLastError                              bssCOMRAM    000528
 end_of_initialization                          cinit        003DD8
 intlevel0                                      text         000000
@@ -1616,6 +1616,27 @@ mcc_generated_files/pin_manager.c
 		_PIN_MANAGER_IOC		CODE           	4700	0000	2
 
 mcc_generated_files/pin_manager.c estimated size: 76
+
+lin_master_dma.c
+		_LIN_StartTxResponse		CODE           	3C8E	0000	116
+		_LIN_FinishSlot		CODE           	3B88	0000	138
+		_LIN_ResetFrame		CODE           	4456	0000	22
+		_DMA_SetDMAPriority		CODE           	4212	0000	32
+		_LIN_ArmRxDma  		CODE           	41F0	0000	34
+		_LIN_DMA_Tick1ms		CODE           	46B8	0000	6
+		_LIN_Now       		CODE           	40DC	0000	50
+		_LIN_StartHeader		CODE           	3D02	0000	112
+		_LIN_StopDma   		CODE           	45EA	0000	14
+		_LIN_DMA2_RxComplete_ISR		CODE           	46BE	0000	6
+		_LIN_DMA1_TxComplete_ISR		CODE           	46B2	0000	6
+		_LIN_Elapsed   		CODE           	415E	0000	40
+		_LIN_ProtectedId		CODE           	3C12	0000	124
+		_LIN_DMA_SetSchedule		CODE           	406E	0000	60
+		_LIN_TxIdle    		CODE           	4136	0000	40
+		_LIN_DMA_Task  		CODE           	2ED2	0000	1010
+		_LIN_DMA_Init  		CODE           	4186	0000	36
+
+lin_master_dma.c estimated size: 1846
 
 mcc_generated_files/dma1.c
 		_DMA1_Initialize		CODE           	3E84	0000	82
@@ -1702,27 +1723,6 @@ BOARD.c
 		_board_update  		CODE           	4232	0000	30
 
 BOARD.c estimated size: 1660
-
-lin_host_dma.c
-		_LIN_StartTxResponse		CODE           	3C8E	0000	116
-		_LIN_FinishSlot		CODE           	3B88	0000	138
-		_LIN_ResetFrame		CODE           	4456	0000	22
-		_DMA_SetDMAPriority		CODE           	4212	0000	32
-		_LIN_ArmRxDma  		CODE           	41F0	0000	34
-		_LIN_DMA_Tick1ms		CODE           	46B8	0000	6
-		_LIN_Now       		CODE           	40DC	0000	50
-		_LIN_StartHeader		CODE           	3D02	0000	112
-		_LIN_StopDma   		CODE           	45EA	0000	14
-		_LIN_DMA2_RxComplete_ISR		CODE           	46BE	0000	6
-		_LIN_DMA1_TxComplete_ISR		CODE           	46B2	0000	6
-		_LIN_Elapsed   		CODE           	415E	0000	40
-		_LIN_ProtectedId		CODE           	3C12	0000	124
-		_LIN_DMA_SetSchedule		CODE           	406E	0000	60
-		_LIN_TxIdle    		CODE           	4136	0000	40
-		_LIN_DMA_Task  		CODE           	2ED2	0000	1010
-		_LIN_DMA_Init  		CODE           	4186	0000	36
-
-lin_host_dma.c estimated size: 1846
 
 main.c
 		_main          		CODE           	42C8	0000	28

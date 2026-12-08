@@ -37,8 +37,6 @@
         <itemPath>mcc_generated_files/dma2.c</itemPath>
       </logicalFolder>
       <itemPath>main.c</itemPath>
-      <itemPath>lin_host_dma.c</itemPath>
-      <itemPath>lin_host_dma.h</itemPath>
       <itemPath>BOARD.c</itemPath>
       <itemPath>BOARD.h</itemPath>
       <itemPath>LED.c</itemPath>
@@ -47,6 +45,8 @@
       <itemPath>SWITCH.h</itemPath>
       <itemPath>Warning_ignored.c</itemPath>
       <itemPath>Warning_ignored.h</itemPath>
+      <itemPath>lin_master_dma.c</itemPath>
+      <itemPath>lin_master_dma.h</itemPath>
     </logicalFolder>
     <logicalFolder name="ExternalFiles"
                    displayName="Important Files"

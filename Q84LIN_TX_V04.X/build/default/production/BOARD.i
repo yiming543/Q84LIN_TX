@@ -206,10 +206,10 @@ extern void swState_update(void);
 extern void Clear_No_Call_Warning(void) ;
 # 6 "BOARD.c" 2
 
-# 1 "./lin_host_dma.h" 1
-# 12 "./lin_host_dma.h"
+# 1 "./lin_master_dma.h" 1
+# 12 "./lin_master_dma.h"
 # 1 "C:\\Program Files\\Microchip\\xc8\\v3.10\\pic\\include\\c99/stdbool.h" 1 3
-# 13 "./lin_host_dma.h" 2
+# 13 "./lin_master_dma.h" 2
 
 
 

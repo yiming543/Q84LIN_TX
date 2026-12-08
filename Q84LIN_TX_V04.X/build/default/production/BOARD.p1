@@ -3,8 +3,8 @@ Version 4.0 HI-TECH Software Intermediate Code
 [; ;BOARD.c: 81: lin_schedule_entry_t lin_schedule[] = {
 [c E92 0 1 .. ]
 [n E92 . LIN_DIR_TX LIN_DIR_RX  ]
-"21 ./lin_host_dma.h
-[; ;./lin_host_dma.h: 21: typedef struct {
+"21 ./lin_master_dma.h
+[; ;./lin_master_dma.h: 21: typedef struct {
 [s S5 `uc 1 `E92 1 `*uc 1 `us 1 `a 1 ]
 [n S5 . id dir data_ptr slot_delay_ms last_status ]
 "68640 C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f26q84.h
@@ -29,14 +29,14 @@ Version 4.0 HI-TECH Software Intermediate Code
 "293 ./mcc_generated_files/tmr0.h
 [; ;./mcc_generated_files/tmr0.h: 293:  void TMR0_SetInterruptHandler(void (* InterruptHandler)(void));
 [v _TMR0_SetInterruptHandler `(v ~T0 @X0 0 ef1`*F118 ]
-"32 ./lin_host_dma.h
-[; ;./lin_host_dma.h: 32: void LIN_DMA_Tick1ms(void);
+"32 ./lin_master_dma.h
+[; ;./lin_master_dma.h: 32: void LIN_DMA_Tick1ms(void);
 [v _LIN_DMA_Tick1ms `(v ~T0 @X0 0 ef ]
 "29
-[; ;./lin_host_dma.h: 29: void LIN_DMA_Init(void);
+[; ;./lin_master_dma.h: 29: void LIN_DMA_Init(void);
 [v _LIN_DMA_Init `(v ~T0 @X0 0 ef ]
 "30
-[; ;./lin_host_dma.h: 30: void LIN_DMA_SetSchedule(lin_schedule_entry_t *table, uint8_t count);
+[; ;./lin_master_dma.h: 30: void LIN_DMA_SetSchedule(lin_schedule_entry_t *table, uint8_t count);
 [v _LIN_DMA_SetSchedule `(v ~T0 @X0 0 ef2`*S5`uc ]
 "46 ./LED.h
 [; ;./LED.h: 46: void LED_Init(void);

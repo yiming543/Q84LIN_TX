@@ -21,8 +21,8 @@ Version 4.0 HI-TECH Software Intermediate Code
 "68654
 [; ;C:/Users/t00904/.mchp_packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8\pic\include\proc/pic18f26q84.h: 68654: extern volatile INTCON0bits_t INTCON0bits __attribute__((address(0x4D6)));
 [v _INTCON0bits `VS3136 ~T0 @X0 0 e@1238 ]
-"31 ./lin_host_dma.h
-[; ;./lin_host_dma.h: 31: void LIN_DMA_Task(void);
+"31 ./lin_master_dma.h
+[; ;./lin_master_dma.h: 31: void LIN_DMA_Task(void);
 [v _LIN_DMA_Task `(v ~T0 @X0 0 ef ]
 "9 ./BOARD.h
 [; ;./BOARD.h: 9: extern void board_update(void);

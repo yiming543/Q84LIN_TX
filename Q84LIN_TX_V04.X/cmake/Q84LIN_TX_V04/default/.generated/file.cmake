@@ -20,7 +20,7 @@ set(Q84LIN_TX_V04_default_default_XC8_FILE_TYPE_compile
     "${CMAKE_CURRENT_SOURCE_DIR}/../../../LED.c"
     "${CMAKE_CURRENT_SOURCE_DIR}/../../../SWITCH.c"
     "${CMAKE_CURRENT_SOURCE_DIR}/../../../Warning_ignored.c"
-    "${CMAKE_CURRENT_SOURCE_DIR}/../../../lin_host_dma.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/../../../lin_master_dma.c"
     "${CMAKE_CURRENT_SOURCE_DIR}/../../../main.c"
     "${CMAKE_CURRENT_SOURCE_DIR}/../../../mcc_generated_files/device_config.c"
     "${CMAKE_CURRENT_SOURCE_DIR}/../../../mcc_generated_files/dma1.c"
