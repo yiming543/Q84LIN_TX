@@ -1,0 +1,51 @@
+/**
+  Generated Main Source File
+
+  Company:
+    Microchip Technology Inc.
+
+  File Name:
+    main.c
+
+  Summary:
+    This is the main file generated using PIC10 / PIC12 / PIC16 / PIC18 MCUs
+
+  Description:
+    This header file provides implementations for driver APIs for all modules selected in the GUI.
+    Generation Information :
+        Product Revision  :  PIC10 / PIC12 / PIC16 / PIC18 MCUs - 1.81.8
+        Device            :  PIC18F26Q84
+        Driver Version    :  2.00
+ */
+
+// 20261207 Q84LIN_TX_V03 CRC:70292C99
+// DEMO-CAN_bridge
+// MISRA C:2012 Compliance Check (Cppcheck) failed with 26 issue(s)
+
+#include "BOARD.h"
+#include "lin_host_dma.h"
+#include "mcc_generated_files/mcc.h"
+
+/*
+                         Main application
+ */
+int main(void) {
+    // Initialize the device
+    SYSTEM_Initialize();
+    board_init();
+
+    // Enable high priority global interrupts
+    INTERRUPT_GlobalInterruptHighEnable();
+    // Enable low priority global interrupts.
+    INTERRUPT_GlobalInterruptLowEnable();
+
+    while (1) {
+        // Add your application code
+        LIN_DMA_Task();
+        board_update();
+    }
+    return 0;
+}
+/**
+ End of File
+ */

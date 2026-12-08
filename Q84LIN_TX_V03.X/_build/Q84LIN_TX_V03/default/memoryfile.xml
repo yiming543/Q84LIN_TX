@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project>
+  <executable name="D:\yiming\00work\Q84LIN_TX_V03.X\out\Q84LIN_TX_V03\default.hex">
+    <memory name="program">
+      <units>bytes</units>
+      <length>65536</length>
+      <used>6660</used>
+      <free>58876</free>
+    </memory>
+    <memory name="data">
+      <units>bytes</units>
+      <length>8192</length>
+      <used>156</used>
+      <free>8036</free>
+    </memory>
+  </executable>
+</project>
