@@ -1,0 +1,141 @@
+Version 4.0 HI-TECH Software Intermediate Code
+"30 mcc_generated_files/device_config.c
+[p x FEXTOSC  =  OFF     ]
+"31
+[p x RSTOSC  =  HFINTOSC_64MHZ ]
+"34
+[p x CLKOUTEN  =  OFF    ]
+"35
+[p x PR1WAY  =  ON       ]
+"36
+[p x CSWEN  =  ON        ]
+"37
+[p x JTAGEN  =  OFF      ]
+"38
+[p x FCMEN  =  ON        ]
+"39
+[p x FCMENP  =  ON       ]
+"40
+[p x FCMENS  =  ON       ]
+"43
+[p x MCLRE  =  EXTMCLR   ]
+"44
+[p x PWRTS  =  PWRT_OFF  ]
+"45
+[p x MVECEN  =  ON       ]
+"46
+[p x IVT1WAY  =  ON      ]
+"47
+[p x LPBOREN  =  OFF     ]
+"48
+[p x BOREN  =  SBORDIS   ]
+"51
+[p x BORV  =  VBOR_1P9   ]
+"52
+[p x ZCD  =  OFF         ]
+"53
+[p x PPS1WAY  =  ON      ]
+"54
+[p x STVREN  =  ON       ]
+"55
+[p x LVP  =  OFF         ]
+"56
+[p x XINST  =  OFF       ]
+"59
+[p x WDTCPS  =  WDTCPS_31 ]
+"60
+[p x WDTE  =  OFF        ]
+"63
+[p x WDTCWS  =  WDTCWS_7 ]
+"64
+[p x WDTCCS  =  SC       ]
+"67
+[p x BBSIZE  =  BBSIZE_512 ]
+"68
+[p x BBEN  =  OFF        ]
+"69
+[p x SAFEN  =  OFF       ]
+"70
+[p x DEBUG  =  OFF       ]
+"73
+[p x WRTB  =  OFF        ]
+"74
+[p x WRTC  =  OFF        ]
+"75
+[p x WRTD  =  OFF        ]
+"76
+[p x WRTSAF  =  OFF      ]
+"77
+[p x WRTAPP  =  OFF      ]
+"80
+[p x BOOTPINSEL  =  RC5  ]
+"81
+[p x BPEN  =  OFF        ]
+"82
+[p x ODCON  =  OFF       ]
+"85
+[p x CP  =  OFF          ]
+"88
+[p x BOOTSCEN  =  OFF    ]
+"89
+[p x BOOTCOE  =  HALT    ]
+"90
+[p x APPSCEN  =  OFF     ]
+"91
+[p x SAFSCEN  =  OFF     ]
+"92
+[p x DATASCEN  =  OFF    ]
+"93
+[p x CFGSCEN  =  OFF     ]
+"94
+[p x COE  =  HALT        ]
+"95
+[p x BOOTPOR  =  OFF     ]
+"98
+[p x BCRCPOLT  =  hFF    ]
+"101
+[p x BCRCPOLU  =  hFF    ]
+"104
+[p x BCRCPOLH  =  hFF    ]
+"107
+[p x BCRCPOLL  =  hFF    ]
+"110
+[p x BCRCSEEDT  =  hFF   ]
+"113
+[p x BCRCSEEDU  =  hFF   ]
+"116
+[p x BCRCSEEDH  =  hFF   ]
+"119
+[p x BCRCSEEDL  =  hFF   ]
+"122
+[p x BCRCEREST  =  hFF   ]
+"125
+[p x BCRCERESU  =  hFF   ]
+"128
+[p x BCRCERESH  =  hFF   ]
+"131
+[p x BCRCERESL  =  hFF   ]
+"134
+[p x CRCPOLT  =  hFF     ]
+"137
+[p x CRCPOLU  =  hFF     ]
+"140
+[p x CRCPOLH  =  hFF     ]
+"143
+[p x CRCPOLL  =  hFF     ]
+"146
+[p x CRCSEEDT  =  hFF    ]
+"149
+[p x CRCSEEDU  =  hFF    ]
+"152
+[p x CRCSEEDH  =  hFF    ]
+"155
+[p x CRCSEEDL  =  hFF    ]
+"158
+[p x CRCEREST  =  hFF    ]
+"161
+[p x CRCERESU  =  hFF    ]
+"164
+[p x CRCERESH  =  hFF    ]
+"167
+[p x CRCERESL  =  hFF    ]

@@ -1,0 +1,4116 @@
+
+default.elf:	file format elf32-pic
+
+Sections:
+Idx Name                       Size     VMA      Type
+  0                            00000000 00000000 
+  1 ivt0x8                     00000106 00000008 DATA
+  2 text0                      000003ae 000042c4 TEXT
+  3 idataCOMRAM                00000008 00004672 DATA
+  4 text52                     00000088 0000467a TEXT
+  5 text99                     00001118 00002ed2 TEXT
+  6 reset_vec                  00000004 00000000 DATA
+  7 bssBANK5                   0000004c 00000560 BSS
+  8 smallconst                 000000d2 00002e00 DATA
+  9 text113                    0000003e 00003fec TEXT
+ 10 text116                    00000004 00004704 TEXT
+ 11 text117                    0000027a 0000402c TEXT
+ 12 idataBANK5                 0000001d 000042a6 DATA
+ 13 bssCOMRAM                  00000057 00000501 BSS
+ 14 _stray_data_0_             00000040 00200000 DATA
+ 15 _stray_data_1_             00000023 00300000 DATA
+ 16 .strtab                    000029b5 00000000 
+ 17 .symtab                    000027f0 00000000 
+ 18 .debug_abbrev              000001b0 00000000 DEBUG
+ 19 .debug_info                000052b4 00000000 DEBUG
+ 20 .debug_line                000016c9 00000000 DEBUG
+ 21 .debug_ranges              000002a8 00000000 DEBUG
+ 22 .debug_pubnames            00000e29 00000000 DEBUG
+ 23 .debug_aranges             00000828 00000000 DEBUG
+ 24 .note.microchip.deviceinfo 00000024 00000000 
+ 25 .shstrtab                  00000119 00000000 
+
+Disassembly of section text0:
+
+000042c4 <_main>:
+; __ptext0():
+; D:\yiming\00work\Q84LIN_TX_V06.X/main.c:42
+;     SYSTEM_Initialize();
+    42c4: e5 ec 20 f0  	call	0x41ca
+; D:\yiming\00work\Q84LIN_TX_V06.X/main.c:43
+;     board_init();
+    42c8: 53 ec 20 f0  	call	0x40a6
+; D:\yiming\00work\Q84LIN_TX_V06.X/main.c:46
+;     INTERRUPT_GlobalInterruptHighEnable();
+    42cc: d6 8e        	bsf	0xd6, 0x7, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/main.c:48
+;     INTERRUPT_GlobalInterruptLowEnable();
+    42ce: d6 8c        	bsf	0xd6, 0x6, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/main.c:52
+;         LIN_DMA_Task();
+    42d0: 69 ec 17 f0  	call	0x2ed2
+; D:\yiming\00work\Q84LIN_TX_V06.X/main.c:53
+;         board_update();
+    42d4: 17 ec 21 f0  	call	0x422e
+    42d8: 68 ef 21 f0  	goto	0x42d0
+    42dc: 85 ef 00 f0  	goto	0x10a
+
+000042e0 <__ptext81>:
+; __end_of_main():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:99
+; void DMA1_SelectSourceRegion(uint8_t region)
+    42e0: 41 6e        	movwf	0x41, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:101
+;     DMASELECT = 0x00;
+    42e2: 00 01        	movlb	0x0
+    42e4: e8 6b        	clrf	0xe8, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:102
+; 	DMAnCON1bits.SMR  = region;
+    42e6: 41 c5 40 f5  	movff	0x541, 0x540
+    42ea: 40 46        	rlncf	0x40, f, a
+    42ec: 40 46        	rlncf	0x40, f, a
+    42ee: 40 46        	rlncf	0x40, f, a
+    42f0: fd 51        	movf	0xfd, w, b
+    42f2: 40 18        	xorwf	0x40, w, a
+    42f4: e7 0b        	andlw	0xe7
+    42f6: 40 18        	xorwf	0x40, w, a
+    42f8: fd 6f        	movwf	0xfd, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:103
+; }
+    42fa: 12 00        	return
+
+000042fc <__ptext4>:
+; __ptext4():
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:86
+;   if (led_states[TURN_LEFT] == LED_OFF) {
+    42fc: 05 50        	movf	0x5, w, a
+    42fe: d8 a4        	btfss	0xd8, 0x2, a
+    4300: 84 ef 21 f0  	goto	0x4308
+    4304: 86 ef 21 f0  	goto	0x430c
+    4308: 89 ef 21 f0  	goto	0x4312
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:87
+;     LED2_SetHigh();
+    430c: c0 82        	bsf	0xc0, 0x1, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:88
+;     led_states[TURN_LEFT] = LED_ON;
+    430e: 01 0e        	movlw	0x1
+    4310: 05 6e        	movwf	0x5, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:90
+; }
+    4312: 12 00        	return
+
+00004314 <__ptext5>:
+; _HI_BEAM_ON():
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:68
+;   if (led_states[HI_BEAM] == LED_OFF) {
+    4314: 04 50        	movf	0x4, w, a
+    4316: d8 a4        	btfss	0xd8, 0x2, a
+    4318: 90 ef 21 f0  	goto	0x4320
+    431c: 92 ef 21 f0  	goto	0x4324
+    4320: 95 ef 21 f0  	goto	0x432a
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:69
+;     LED3_SetHigh();
+    4324: c0 84        	bsf	0xc0, 0x2, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:70
+;     led_states[HI_BEAM] = LED_ON;
+    4326: 01 0e        	movlw	0x1
+    4328: 04 6e        	movwf	0x4, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:72
+; }
+    432a: 12 00        	return
+
+0000432c <__ptext6>:
+; __ptext6():
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:50
+;   if (led_states[LO_BEAM] == LED_OFF) {
+    432c: 03 50        	movf	0x3, w, a
+    432e: d8 a4        	btfss	0xd8, 0x2, a
+    4330: 9c ef 21 f0  	goto	0x4338
+    4334: 9e ef 21 f0  	goto	0x433c
+    4338: a1 ef 21 f0  	goto	0x4342
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:51
+;     LED4_SetHigh();
+    433c: c0 86        	bsf	0xc0, 0x3, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:52
+;     led_states[LO_BEAM] = LED_ON;
+    433e: 01 0e        	movlw	0x1
+    4340: 03 6e        	movwf	0x3, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:54
+; }
+    4342: 12 00        	return
+
+00004344 <__ptext7>:
+; __end_of_LO_BEAM_ON():
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:32
+;   if (led_states[DRL] == LED_OFF) {
+    4344: 02 50        	movf	0x2, w, a
+    4346: d8 a4        	btfss	0xd8, 0x2, a
+    4348: a8 ef 21 f0  	goto	0x4350
+    434c: aa ef 21 f0  	goto	0x4354
+    4350: ad ef 21 f0  	goto	0x435a
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:33
+;     LED5_SetHigh();
+    4354: c0 88        	bsf	0xc0, 0x4, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:34
+;     led_states[DRL] = LED_ON;
+    4356: 01 0e        	movlw	0x1
+    4358: 02 6e        	movwf	0x2, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:36
+; }
+    435a: 12 00        	return
+
+0000435c <__ptext8>:
+; __end_of_DRL_ON():
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:14
+;   if (led_states[POS] == LED_OFF) {
+    435c: 01 50        	movf	0x1, w, a
+    435e: d8 a4        	btfss	0xd8, 0x2, a
+    4360: b4 ef 21 f0  	goto	0x4368
+    4364: b6 ef 21 f0  	goto	0x436c
+    4368: b9 ef 21 f0  	goto	0x4372
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:15
+;     LED6_SetHigh();
+    436c: c0 8a        	bsf	0xc0, 0x5, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:16
+;     led_states[POS] = LED_ON;
+    436e: 01 0e        	movlw	0x1
+    4370: 01 6e        	movwf	0x1, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:18
+; }
+    4372: 12 00        	return
+
+00004374 <__ptext9>:
+; _TURN_RIGHT_ON():
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:104
+;   if (led_states[TURN_RIGHT] == LED_OFF) {
+    4374: 06 50        	movf	0x6, w, a
+    4376: d8 a4        	btfss	0xd8, 0x2, a
+    4378: c0 ef 21 f0  	goto	0x4380
+    437c: c2 ef 21 f0  	goto	0x4384
+    4380: c5 ef 21 f0  	goto	0x438a
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:105
+;     LED1_SetHigh();
+    4384: c0 80        	bsf	0xc0, 0x0, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:106
+;     led_states[TURN_RIGHT] = LED_ON;
+    4386: 01 0e        	movlw	0x1
+    4388: 06 6e        	movwf	0x6, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:108
+; }
+    438a: 12 00        	return
+
+0000438c <__ptext29>:
+; __ptext29():
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:93
+;   if (led_states[TURN_LEFT] != LED_OFF) {
+    438c: 05 50        	movf	0x5, w, a
+    438e: d8 b4        	btfsc	0xd8, 0x2, a
+    4390: cc ef 21 f0  	goto	0x4398
+    4394: ce ef 21 f0  	goto	0x439c
+    4398: d0 ef 21 f0  	goto	0x43a0
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:94
+;     LED2_SetLow();
+    439c: c0 92        	bcf	0xc0, 0x1, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:95
+;     led_states[TURN_LEFT] = LED_OFF;
+    439e: 05 6a        	clrf	0x5, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:97
+; }
+    43a0: 12 00        	return
+
+000043a2 <__ptext30>:
+; _HI_BEAM_OFF():
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:75
+;   if (led_states[HI_BEAM] != LED_OFF) {
+    43a2: 04 50        	movf	0x4, w, a
+    43a4: d8 b4        	btfsc	0xd8, 0x2, a
+    43a6: d7 ef 21 f0  	goto	0x43ae
+    43aa: d9 ef 21 f0  	goto	0x43b2
+    43ae: db ef 21 f0  	goto	0x43b6
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:76
+;     LED3_SetLow();
+    43b2: c0 94        	bcf	0xc0, 0x2, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:77
+;     led_states[HI_BEAM] = LED_OFF;
+    43b4: 04 6a        	clrf	0x4, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:79
+; }
+    43b6: 12 00        	return
+
+000043b8 <__ptext31>:
+; _LO_BEAM_OFF():
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:57
+;   if (led_states[LO_BEAM] != LED_OFF) {
+    43b8: 03 50        	movf	0x3, w, a
+    43ba: d8 b4        	btfsc	0xd8, 0x2, a
+    43bc: e2 ef 21 f0  	goto	0x43c4
+    43c0: e4 ef 21 f0  	goto	0x43c8
+    43c4: e6 ef 21 f0  	goto	0x43cc
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:58
+;     LED4_SetLow();
+    43c8: c0 96        	bcf	0xc0, 0x3, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:59
+;     led_states[LO_BEAM] = LED_OFF;
+    43ca: 03 6a        	clrf	0x3, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:61
+; }
+    43cc: 12 00        	return
+
+000043ce <__ptext32>:
+; __ptext32():
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:39
+;   if (led_states[DRL] != LED_OFF) {
+    43ce: 02 50        	movf	0x2, w, a
+    43d0: d8 b4        	btfsc	0xd8, 0x2, a
+    43d2: ed ef 21 f0  	goto	0x43da
+    43d6: ef ef 21 f0  	goto	0x43de
+    43da: f1 ef 21 f0  	goto	0x43e2
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:40
+;     LED5_SetLow();
+    43de: c0 98        	bcf	0xc0, 0x4, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:41
+;     led_states[DRL] = LED_OFF;
+    43e0: 02 6a        	clrf	0x2, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:43
+; }
+    43e2: 12 00        	return
+
+000043e4 <__ptext33>:
+; _POS_OFF():
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:21
+;   if (led_states[POS] != LED_OFF) {
+    43e4: 01 50        	movf	0x1, w, a
+    43e6: d8 b4        	btfsc	0xd8, 0x2, a
+    43e8: f8 ef 21 f0  	goto	0x43f0
+    43ec: fa ef 21 f0  	goto	0x43f4
+    43f0: fc ef 21 f0  	goto	0x43f8
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:22
+;     LED6_SetLow();
+    43f4: c0 9a        	bcf	0xc0, 0x5, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:23
+;     led_states[POS] = LED_OFF;
+    43f6: 01 6a        	clrf	0x1, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:25
+; }
+    43f8: 12 00        	return
+
+000043fa <__ptext34>:
+; __ptext34():
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:111
+;   if (led_states[TURN_RIGHT] != LED_OFF) {
+    43fa: 06 50        	movf	0x6, w, a
+    43fc: d8 b4        	btfsc	0xd8, 0x2, a
+    43fe: 03 ef 22 f0  	goto	0x4406
+    4402: 05 ef 22 f0  	goto	0x440a
+    4406: 07 ef 22 f0  	goto	0x440e
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:112
+;     LED1_SetLow();
+    440a: c0 90        	bcf	0xc0, 0x0, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:113
+;     led_states[TURN_RIGHT] = LED_OFF;
+    440c: 06 6a        	clrf	0x6, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:115
+; }
+    440e: 12 00        	return
+
+00004410 <__ptext44>:
+; __end_of_TURN_RIGHT_OFF():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:138
+;     return U1ERRIRbits.TXMTIF;
+    4410: 02 01        	movlb	0x2
+    4412: b2 bf        	btfsc	0xb2, 0x7, b
+    4414: 0e ef 22 f0  	goto	0x441c
+    4418: 11 ef 22 f0  	goto	0x4422
+    441c: 01 0e        	movlw	0x1
+    441e: 12 ef 22 f0  	goto	0x4424
+    4422: 00 0e        	movlw	0x0
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:139
+; }
+    4424: 12 00        	return
+
+00004426 <__ptext47>:
+; __ptext47():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:170
+; void UART1_Write(uint8_t txData)
+    4426: 40 6e        	movwf	0x40, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:174
+;     }
+    4428: b2 a2        	btfss	0xb2, 0x1, a
+    442a: 19 ef 22 f0  	goto	0x4432
+    442e: 1b ef 22 f0  	goto	0x4436
+    4432: 14 ef 22 f0  	goto	0x4428
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:176
+;     U1TXB = txData;    // Write the data byte to the USART.
+    4436: 40 c5 a3 f2  	movff	0x540, 0x2a3
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:177
+; }
+    443a: 12 00        	return
+
+0000443c <__ptext91>:
+; __end_of_UART1_Write():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/mcc.c:79
+;     PMD0 = 0x00;
+    443c: 00 01        	movlb	0x0
+    443e: 60 6b        	clrf	0x60, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/mcc.c:81
+;     PMD1 = 0x00;
+    4440: 61 6b        	clrf	0x61, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/mcc.c:83
+;     PMD2 = 0x00;
+    4442: 62 6b        	clrf	0x62, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/mcc.c:85
+;     PMD3 = 0x00;
+    4444: 63 6b        	clrf	0x63, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/mcc.c:87
+;     PMD4 = 0x00;
+    4446: 64 6b        	clrf	0x64, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/mcc.c:89
+;     PMD5 = 0x00;
+    4448: 65 6b        	clrf	0x65, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/mcc.c:91
+;     PMD6 = 0x00;
+    444a: 66 6b        	clrf	0x66, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/mcc.c:93
+;     PMD7 = 0x00;
+    444c: 67 6b        	clrf	0x67, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/mcc.c:95
+;     PMD8 = 0x00;
+    444e: 68 6b        	clrf	0x68, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/mcc.c:96
+; }
+    4450: 12 00        	return
+
+00004452 <__ptext108>:
+; _LIN_ResetFrame():
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:109
+;     U1CON1bits.ON = 0;
+    4452: 02 01        	movlb	0x2
+    4454: ac 9f        	bcf	0xac, 0x7, b
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:110
+;     U1P2 = 0;
+    4456: a8 6b        	clrf	0xa8, b
+    4458: 00 0e        	movlw	0x0
+    445a: a7 6f        	movwf	0xa7, b
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:111
+;     U1P3 = 0;
+    445c: aa 6b        	clrf	0xaa, b
+    445e: 00 0e        	movlw	0x0
+    4460: a9 6f        	movwf	0xa9, b
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:112
+;     U1ERRIR = 0;
+    4462: b2 6b        	clrf	0xb2, b
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:113
+;     U1CON1bits.ON = 1;
+    4464: ac 8f        	bsf	0xac, 0x7, b
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:114
+; }
+    4466: 12 00        	return
+
+00004468 <__ptext20>:
+; __end_of_LIN_ResetFrame():
+; D:\yiming\00work\Q84LIN_TX_V06.X/SWITCH.c:43
+;   return (uint8_t)(!!(SW5_GetValue() == OFF));
+    4468: ce a8        	btfss	0xce, 0x4, a
+    446a: 39 ef 22 f0  	goto	0x4472
+    446e: 3c ef 22 f0  	goto	0x4478
+    4472: 01 0e        	movlw	0x1
+    4474: 3d ef 22 f0  	goto	0x447a
+    4478: 00 0e        	movlw	0x0
+; D:\yiming\00work\Q84LIN_TX_V06.X/SWITCH.c:44
+; }
+    447a: 12 00        	return
+
+0000447c <__ptext21>:
+; _SW_HI_BEAM_GET():
+; D:\yiming\00work\Q84LIN_TX_V06.X/SWITCH.c:39
+;   return (uint8_t)(!!(SW4_GetValue() == OFF));
+    447c: ce a6        	btfss	0xce, 0x3, a
+    447e: 43 ef 22 f0  	goto	0x4486
+    4482: 46 ef 22 f0  	goto	0x448c
+    4486: 01 0e        	movlw	0x1
+    4488: 47 ef 22 f0  	goto	0x448e
+    448c: 00 0e        	movlw	0x0
+; D:\yiming\00work\Q84LIN_TX_V06.X/SWITCH.c:40
+; }
+    448e: 12 00        	return
+
+00004490 <__ptext22>:
+; _SW_LO_BEAM_GET():
+; D:\yiming\00work\Q84LIN_TX_V06.X/SWITCH.c:35
+;   return (uint8_t)(!!(SW3_GetValue() == OFF));
+    4490: ce a4        	btfss	0xce, 0x2, a
+    4492: 4d ef 22 f0  	goto	0x449a
+    4496: 50 ef 22 f0  	goto	0x44a0
+    449a: 01 0e        	movlw	0x1
+    449c: 51 ef 22 f0  	goto	0x44a2
+    44a0: 00 0e        	movlw	0x0
+; D:\yiming\00work\Q84LIN_TX_V06.X/SWITCH.c:36
+; }
+    44a2: 12 00        	return
+
+000044a4 <__ptext23>:
+; __end_of_SW_LO_BEAM_GET():
+; D:\yiming\00work\Q84LIN_TX_V06.X/SWITCH.c:31
+;   return (uint8_t)(!!(SW2_GetValue() == OFF));
+    44a4: ce a2        	btfss	0xce, 0x1, a
+    44a6: 57 ef 22 f0  	goto	0x44ae
+    44aa: 5a ef 22 f0  	goto	0x44b4
+    44ae: 01 0e        	movlw	0x1
+    44b0: 5b ef 22 f0  	goto	0x44b6
+    44b4: 00 0e        	movlw	0x0
+; D:\yiming\00work\Q84LIN_TX_V06.X/SWITCH.c:32
+; }
+    44b6: 12 00        	return
+
+000044b8 <__ptext24>:
+; _SW_POS_GET():
+; D:\yiming\00work\Q84LIN_TX_V06.X/SWITCH.c:27
+;   return (uint8_t)(!!(SW1_GetValue() == OFF));
+    44b8: ce a0        	btfss	0xce, 0x0, a
+    44ba: 61 ef 22 f0  	goto	0x44c2
+    44be: 64 ef 22 f0  	goto	0x44c8
+    44c2: 01 0e        	movlw	0x1
+    44c4: 65 ef 22 f0  	goto	0x44ca
+    44c8: 00 0e        	movlw	0x0
+; D:\yiming\00work\Q84LIN_TX_V06.X/SWITCH.c:28
+; }
+    44ca: 12 00        	return
+
+000044cc <__ptext25>:
+; __end_of_SW_POS_GET():
+; D:\yiming\00work\Q84LIN_TX_V06.X/SWITCH.c:47
+;   return (uint8_t)(!!(SW6_GetValue() == OFF));
+    44cc: ce aa        	btfss	0xce, 0x5, a
+    44ce: 6b ef 22 f0  	goto	0x44d6
+    44d2: 6e ef 22 f0  	goto	0x44dc
+    44d6: 01 0e        	movlw	0x1
+    44d8: 6f ef 22 f0  	goto	0x44de
+    44dc: 00 0e        	movlw	0x0
+; D:\yiming\00work\Q84LIN_TX_V06.X/SWITCH.c:48
+; }
+    44de: 12 00        	return
+
+000044e0 <__ptext45>:
+; _UART1_is_rx_ready():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:128
+;     return (bool)(PIR4bits.U1RXIF);
+    44e0: b2 b0        	btfsc	0xb2, 0x0, a
+    44e2: 75 ef 22 f0  	goto	0x44ea
+    44e6: 78 ef 22 f0  	goto	0x44f0
+    44ea: 01 0e        	movlw	0x1
+    44ec: 79 ef 22 f0  	goto	0x44f2
+    44f0: 00 0e        	movlw	0x0
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:129
+; }
+    44f2: 12 00        	return
+
+000044f4 <__ptext63>:
+; __ptext63():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:107
+;     DMASELECT = 0x01;
+    44f4: 01 0e        	movlw	0x1
+    44f6: 00 01        	movlb	0x0
+    44f8: e8 6f        	movwf	0xe8, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:108
+; 	DMAnSSA = address;
+    44fa: 40 c5 f9 f0  	movff	0x540, 0xf9
+    44fe: 41 c5 fa f0  	movff	0x541, 0xfa
+    4502: 42 c5 fb f0  	movff	0x542, 0xfb
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:109
+; }
+    4506: 12 00        	return
+
+00004508 <__ptext69>:
+; __ptext69():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:131
+;     DMASELECT = 0x01;
+    4508: 01 0e        	movlw	0x1
+    450a: 00 01        	movlb	0x0
+    450c: e8 6f        	movwf	0xe8, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:132
+; 	return DMAnSPTR;
+    450e: f4 c0 40 f5  	movff	0xf4, 0x540
+    4512: f5 c0 41 f5  	movff	0xf5, 0x541
+    4516: f6 c0 42 f5  	movff	0xf6, 0x542
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:133
+; }
+    451a: 12 00        	return
+
+0000451c <__ptext76>:
+; __ptext76():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:107
+;     DMASELECT = 0x00;
+    451c: 00 01        	movlb	0x0
+    451e: e8 6b        	clrf	0xe8, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:108
+; 	DMAnSSA = address;
+    4520: 40 c5 f9 f0  	movff	0x540, 0xf9
+    4524: 41 c5 fa f0  	movff	0x541, 0xfa
+    4528: 42 c5 fb f0  	movff	0x542, 0xfb
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:109
+; }
+    452c: 12 00        	return
+
+0000452e <__ptext82>:
+; __ptext82():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:131
+;     DMASELECT = 0x00;
+    452e: 00 01        	movlb	0x0
+    4530: e8 6b        	clrf	0xe8, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:132
+; 	return DMAnSPTR;
+    4532: f4 c0 40 f5  	movff	0xf4, 0x540
+    4536: f5 c0 41 f5  	movff	0xf5, 0x541
+    453a: f6 c0 42 f5  	movff	0xf6, 0x542
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:133
+; }
+    453e: 12 00        	return
+
+00004540 <__ptext93>:
+; _OSCILLATOR_Initialize():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/mcc.c:65
+;     OSCCON1 = 0x60;
+    4540: 60 0e        	movlw	0x60
+    4542: 00 01        	movlb	0x0
+    4544: ad 6f        	movwf	0xad, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/mcc.c:67
+;     OSCCON3 = 0x00;
+    4546: af 6b        	clrf	0xaf, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/mcc.c:69
+;     OSCEN = 0x00;
+    4548: b3 6b        	clrf	0xb3, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/mcc.c:71
+;     OSCFRQ = 0x08;
+    454a: 08 0e        	movlw	0x8
+    454c: b1 6f        	movwf	0xb1, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/mcc.c:73
+;     OSCTUNE = 0x00;
+    454e: b0 6b        	clrf	0xb0, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/mcc.c:74
+; }
+    4550: 12 00        	return
+
+00004552 <__ptext62>:
+; __end_of_OSCILLATOR_Initialize():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:119
+;     DMASELECT = 0x01;
+    4552: 01 0e        	movlw	0x1
+    4554: 00 01        	movlb	0x0
+    4556: e8 6f        	movwf	0xe8, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:120
+; 	DMAnSSZ= size;
+    4558: 40 c5 f7 f0  	movff	0x540, 0xf7
+    455c: 41 c5 f8 f0  	movff	0x541, 0xf8
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:121
+; }
+    4560: 12 00        	return
+
+00004562 <__ptext64>:
+; __end_of_DMA2_SetSourceSize():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:125
+;     DMASELECT = 0x01;
+    4562: 01 0e        	movlw	0x1
+    4564: 00 01        	movlb	0x0
+    4566: e8 6f        	movwf	0xe8, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:126
+; 	DMAnDSZ= size;
+    4568: 40 c5 ee f0  	movff	0x540, 0xee
+    456c: 41 c5 ef f0  	movff	0x541, 0xef
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:127
+; }
+    4570: 12 00        	return
+
+00004572 <__ptext65>:
+; __ptext65():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:113
+;     DMASELECT = 0x01;
+    4572: 01 0e        	movlw	0x1
+    4574: 00 01        	movlb	0x0
+    4576: e8 6f        	movwf	0xe8, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:114
+; 	DMAnDSA = address;
+    4578: 40 c5 f0 f0  	movff	0x540, 0xf0
+    457c: 41 c5 f1 f0  	movff	0x541, 0xf1
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:115
+; }
+    4580: 12 00        	return
+
+00004582 <__ptext70>:
+; __end_of_DMA2_SetDestinationAddress():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:137
+;     DMASELECT = 0x01;
+    4582: 01 0e        	movlw	0x1
+    4584: 00 01        	movlb	0x0
+    4586: e8 6f        	movwf	0xe8, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:138
+; 	return DMAnDPTR;
+    4588: ec c0 40 f5  	movff	0xec, 0x540
+    458c: ed c0 41 f5  	movff	0xed, 0x541
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:139
+; }
+    4590: 12 00        	return
+
+00004592 <__ptext61>:
+; _DMA2_SetStartTrigger():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:141
+; void DMA2_SetStartTrigger(uint8_t sirq)
+    4592: 40 6e        	movwf	0x40, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:143
+;     DMASELECT = 0x01;
+    4594: 01 0e        	movlw	0x1
+    4596: 00 01        	movlb	0x0
+    4598: e8 6f        	movwf	0xe8, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:144
+; 	DMAnSIRQ = sirq;
+    459a: 40 c5 ff f0  	movff	0x540, 0xff
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:145
+; }
+    459e: 12 00        	return
+
+000045a0 <__ptext67>:
+; __ptext67():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:147
+; void DMA2_SetAbortTrigger(uint8_t airq)
+    45a0: 40 6e        	movwf	0x40, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:149
+;     DMASELECT = 0x01;
+    45a2: 01 0e        	movlw	0x1
+    45a4: 00 01        	movlb	0x0
+    45a6: e8 6f        	movwf	0xe8, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:150
+; 	DMAnAIRQ = airq;
+    45a8: 40 c5 fe f0  	movff	0x540, 0xfe
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:151
+; }
+    45ac: 12 00        	return
+
+000045ae <__ptext75>:
+; __end_of_DMA2_SetAbortTrigger():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:119
+;     DMASELECT = 0x00;
+    45ae: 00 01        	movlb	0x0
+    45b0: e8 6b        	clrf	0xe8, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:120
+; 	DMAnSSZ= size;
+    45b2: 40 c5 f7 f0  	movff	0x540, 0xf7
+    45b6: 41 c5 f8 f0  	movff	0x541, 0xf8
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:121
+; }
+    45ba: 12 00        	return
+
+000045bc <__ptext77>:
+; __end_of_DMA1_SetSourceSize():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:125
+;     DMASELECT = 0x00;
+    45bc: 00 01        	movlb	0x0
+    45be: e8 6b        	clrf	0xe8, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:126
+; 	DMAnDSZ= size;
+    45c0: 40 c5 ee f0  	movff	0x540, 0xee
+    45c4: 41 c5 ef f0  	movff	0x541, 0xef
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:127
+; }
+    45c8: 12 00        	return
+
+000045ca <__ptext78>:
+; __ptext78():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:113
+;     DMASELECT = 0x00;
+    45ca: 00 01        	movlb	0x0
+    45cc: e8 6b        	clrf	0xe8, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:114
+; 	DMAnDSA = address;
+    45ce: 40 c5 f0 f0  	movff	0x540, 0xf0
+    45d2: 41 c5 f1 f0  	movff	0x541, 0xf1
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:115
+; }
+    45d6: 12 00        	return
+
+000045d8 <__ptext83>:
+; __ptext83():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:137
+;     DMASELECT = 0x00;
+    45d8: 00 01        	movlb	0x0
+    45da: e8 6b        	clrf	0xe8, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:138
+; 	return DMAnDPTR;
+    45dc: ec c0 40 f5  	movff	0xec, 0x540
+    45e0: ed c0 41 f5  	movff	0xed, 0x541
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:139
+; }
+    45e4: 12 00        	return
+
+000045e6 <__ptext107>:
+; __end_of_DMA1_GetDestinationPointer():
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:71
+;     DMASELECT = LIN_DMA_TX_CHANNEL;
+    45e6: 00 01        	movlb	0x0
+    45e8: e8 6b        	clrf	0xe8, b
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:72
+;     DMAnCON0 = 0;
+    45ea: fc 6b        	clrf	0xfc, b
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:73
+;     DMASELECT = LIN_DMA_RX_CHANNEL;
+    45ec: 01 0e        	movlw	0x1
+    45ee: e8 6f        	movwf	0xe8, b
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:74
+;     DMAnCON0 = 0;
+    45f0: fc 6b        	clrf	0xfc, b
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:75
+; }
+    45f2: 12 00        	return
+
+000045f4 <__ptext58>:
+; __end_of_LIN_StopDma():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:167
+;     DMASELECT = 0x01;
+    45f4: 01 0e        	movlw	0x1
+    45f6: 00 01        	movlb	0x0
+    45f8: e8 6f        	movwf	0xe8, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:168
+; 	DMAnCON0bits.SIRQEN = 0; 
+    45fa: fc 9d        	bcf	0xfc, 0x6, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:169
+; 	DMAnCON0bits.DGO = 0;
+    45fc: fc 9b        	bcf	0xfc, 0x5, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:170
+; }
+    45fe: 12 00        	return
+
+00004600 <__ptext74>:
+; __ptext74():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:141
+; void DMA1_SetStartTrigger(uint8_t sirq)
+    4600: 40 6e        	movwf	0x40, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:143
+;     DMASELECT = 0x00;
+    4602: 00 01        	movlb	0x0
+    4604: e8 6b        	clrf	0xe8, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:144
+; 	DMAnSIRQ = sirq;
+    4606: 40 c5 ff f0  	movff	0x540, 0xff
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:145
+; }
+    460a: 12 00        	return
+
+0000460c <__ptext80>:
+; __end_of_DMA1_SetStartTrigger():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:147
+; void DMA1_SetAbortTrigger(uint8_t airq)
+    460c: 40 6e        	movwf	0x40, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:149
+;     DMASELECT = 0x00;
+    460e: 00 01        	movlb	0x0
+    4610: e8 6b        	clrf	0xe8, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:150
+; 	DMAnAIRQ = airq;
+    4612: 40 c5 fe f0  	movff	0x540, 0xfe
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:151
+; }
+    4616: 12 00        	return
+
+00004618 <__ptext59>:
+; __ptext59():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:161
+;     DMASELECT = 0x01;
+    4618: 01 0e        	movlw	0x1
+    461a: 00 01        	movlb	0x0
+    461c: e8 6f        	movwf	0xe8, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:162
+; 	DMAnCON0bits.SIRQEN = 1;
+    461e: fc 8d        	bsf	0xfc, 0x6, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:163
+; }
+    4620: 12 00        	return
+
+00004622 <__ptext60>:
+; _DMA2_StartTransfer():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:155
+;     DMASELECT = 0x01;
+    4622: 01 0e        	movlw	0x1
+    4624: 00 01        	movlb	0x0
+    4626: e8 6f        	movwf	0xe8, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:156
+; 	DMAnCON0bits.DGO = 1;
+    4628: fc 8b        	bsf	0xfc, 0x5, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:157
+; }
+    462a: 12 00        	return
+
+0000462c <__ptext71>:
+; __end_of_DMA2_StartTransfer():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:167
+;     DMASELECT = 0x00;
+    462c: 00 01        	movlb	0x0
+    462e: e8 6b        	clrf	0xe8, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:168
+; 	DMAnCON0bits.SIRQEN = 0; 
+    4630: fc 9d        	bcf	0xfc, 0x6, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:169
+; 	DMAnCON0bits.DGO = 0;
+    4632: fc 9b        	bcf	0xfc, 0x5, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:170
+; }
+    4634: 12 00        	return
+
+00004636 <__ptext86>:
+; _UART1_SetOverrunErrorHandler():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:195
+;     UART1_OverrunErrorHandler = interruptHandler;
+    4636: 40 c5 a8 f5  	movff	0x540, 0x5a8
+    463a: 41 c5 a9 f5  	movff	0x541, 0x5a9
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:196
+; }
+    463e: 12 00        	return
+
+00004640 <__ptext87>:
+; _UART1_SetFramingErrorHandler():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:191
+;     UART1_FramingErrorHandler = interruptHandler;
+    4640: 40 c5 aa f5  	movff	0x540, 0x5aa
+    4644: 41 c5 ab f5  	movff	0x541, 0x5ab
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:192
+; }
+    4648: 12 00        	return
+
+0000464a <__ptext88>:
+; _UART1_SetErrorHandler():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:199
+;     UART1_ErrorHandler = interruptHandler;
+    464a: 40 c5 a6 f5  	movff	0x540, 0x5a6
+    464e: 41 c5 a7 f5  	movff	0x541, 0x5a7
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:200
+; }
+    4652: 12 00        	return
+
+00004654 <__ptext90>:
+; __end_of_UART1_SetErrorHandler():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/tmr0.c:136
+;     TMR0_InterruptHandler = InterruptHandler;
+    4654: 40 c5 52 f5  	movff	0x540, 0x552
+    4658: 41 c5 53 f5  	movff	0x541, 0x553
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/tmr0.c:137
+; }
+    465c: 12 00        	return
+
+0000465e <__ptext96>:
+; __ptext96():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:195
+; 	 DMA2_DCNTI_InterruptHandler = InterruptHandler;
+    465e: 40 c5 54 f5  	movff	0x540, 0x554
+    4662: 41 c5 55 f5  	movff	0x541, 0x555
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:196
+; }
+    4666: 12 00        	return
+
+00004668 <__ptext98>:
+; __end_of_DMA2_SetDCNTIInterruptHandler():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:195
+; 	 DMA1_SCNTI_InterruptHandler = InterruptHandler;
+    4668: 40 c5 56 f5  	movff	0x540, 0x556
+    466c: 41 c5 57 f5  	movff	0x541, 0x557
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:196
+; }
+    4670: 12 00        	return
+
+Disassembly of section text52:
+
+0000467a <__ptext52>:
+; _TMR0_WriteTimer():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/tmr0.c:110
+; void TMR0_WriteTimer(uint8_t timerVal)
+    467a: 40 6e        	movwf	0x40, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/tmr0.c:113
+;     TMR0L = timerVal;
+    467c: 40 c5 18 f3  	movff	0x540, 0x318
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/tmr0.c:114
+;  }
+    4680: 12 00        	return
+
+00004682 <__ptext55>:
+; __end_of_TMR0_WriteTimer():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/tmr0.c:116
+; void TMR0_Reload(uint8_t periodVal)
+    4682: 40 6e        	movwf	0x40, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/tmr0.c:119
+;    TMR0H = periodVal;
+    4684: 40 c5 19 f3  	movff	0x540, 0x319
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/tmr0.c:120
+; }
+    4688: 12 00        	return
+
+0000468a <__ptext56>:
+; __end_of_TMR0_Reload():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/tmr0.c:105
+;     readVal = TMR0L;
+    468a: 18 c3 40 f5  	movff	0x318, 0x540
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/tmr0.c:107
+;     return readVal;
+    468e: 40 50        	movf	0x40, w, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/tmr0.c:108
+; }
+    4690: 12 00        	return
+
+00004692 <__ptext72>:
+; __ptext72():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:161
+;     DMASELECT = 0x00;
+    4692: 00 01        	movlb	0x0
+    4694: e8 6b        	clrf	0xe8, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:162
+; 	DMAnCON0bits.SIRQEN = 1;
+    4696: fc 8d        	bsf	0xfc, 0x6, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:163
+; }
+    4698: 12 00        	return
+
+0000469a <__ptext73>:
+; __ptext73():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:155
+;     DMASELECT = 0x00;
+    469a: 00 01        	movlb	0x0
+    469c: e8 6b        	clrf	0xe8, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:156
+; 	DMAnCON0bits.DGO = 1;
+    469e: fc 8b        	bsf	0xfc, 0x5, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:157
+; }
+    46a0: 12 00        	return
+
+000046a2 <__ptext53>:
+; _TMR0_StopTimer():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/tmr0.c:97
+;     T0CON0bits.T0EN = 0;
+    46a2: 03 01        	movlb	0x3
+    46a4: 1a 9f        	bcf	0x1a, 0x7, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/tmr0.c:98
+; }
+    46a6: 12 00        	return
+
+000046a8 <__ptext54>:
+; _TMR0_StartTimer():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/tmr0.c:91
+;     T0CON0bits.T0EN = 1;
+    46a8: 03 01        	movlb	0x3
+    46aa: 1a 8f        	bsf	0x1a, 0x7, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/tmr0.c:92
+; }
+    46ac: 12 00        	return
+
+000046ae <__ptext112>:
+; _LIN_DMA1_TxComplete_ISR():
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:44
+;     tx_dma_done = true;
+    46ae: 01 0e        	movlw	0x1
+    46b0: 21 6e        	movwf	0x21, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:45
+; }
+    46b2: 12 00        	return
+
+000046b4 <__ptext115>:
+; __end_of_LIN_DMA1_TxComplete_ISR():
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:48
+;     rx_dma_done = true;
+    46b4: 01 0e        	movlw	0x1
+    46b6: 20 6e        	movwf	0x20, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:49
+; }
+    46b8: 12 00        	return
+
+000046ba <__ptext118>:
+; __end_of_LIN_DMA2_RxComplete_ISR():
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:191
+;     tick_ms++;
+    46ba: 19 4a        	infsnz	0x19, f, a
+    46bc: 1a 2a        	incf	0x1a, f, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:192
+; }
+    46be: 12 00        	return
+
+000046c0 <__ptext10>:
+; _SW_TURN_LEFT_IS_ON():
+; D:\yiming\00work\Q84LIN_TX_V06.X/SWITCH.c:67
+;   return sw_states.turnLeft;
+    46c0: 0d 50        	movf	0xd, w, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/SWITCH.c:68
+; }
+    46c2: 12 00        	return
+
+000046c4 <__ptext11>:
+; __end_of_SW_TURN_LEFT_IS_ON():
+; D:\yiming\00work\Q84LIN_TX_V06.X/SWITCH.c:63
+;   return sw_states.hiBeam;
+    46c4: 0c 50        	movf	0xc, w, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/SWITCH.c:64
+; }
+    46c6: 12 00        	return
+
+000046c8 <__ptext12>:
+; __end_of_SW_HI_BEAM_IS_ON():
+; D:\yiming\00work\Q84LIN_TX_V06.X/SWITCH.c:59
+;   return sw_states.loBeam;
+    46c8: 0b 50        	movf	0xb, w, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/SWITCH.c:60
+; }
+    46ca: 12 00        	return
+
+000046cc <__ptext13>:
+; _SW_DRL_IS_ON():
+; D:\yiming\00work\Q84LIN_TX_V06.X/SWITCH.c:55
+;   return sw_states.drl;
+    46cc: 0a 50        	movf	0xa, w, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/SWITCH.c:56
+; }
+    46ce: 12 00        	return
+
+000046d0 <__ptext14>:
+; _SW_POS_IS_ON():
+; D:\yiming\00work\Q84LIN_TX_V06.X/SWITCH.c:51
+;   return sw_states.pos;
+    46d0: 09 50        	movf	0x9, w, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/SWITCH.c:52
+; }
+    46d2: 12 00        	return
+
+000046d4 <__ptext15>:
+; __end_of_SW_POS_IS_ON():
+; D:\yiming\00work\Q84LIN_TX_V06.X/SWITCH.c:71
+;   return sw_states.turnRight;
+    46d4: 0e 50        	movf	0xe, w, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/SWITCH.c:72
+; }
+    46d6: 12 00        	return
+
+000046d8 <__ptext35>:
+; _LED_TURN_RIGHT_IS_ON():
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:118
+;   return led_states[TURN_RIGHT];
+    46d8: 06 50        	movf	0x6, w, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:119
+; }
+    46da: 12 00        	return
+
+000046dc <__ptext36>:
+; __ptext36():
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:100
+;   return led_states[TURN_LEFT];
+    46dc: 05 50        	movf	0x5, w, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:101
+; }
+    46de: 12 00        	return
+
+000046e0 <__ptext37>:
+; _LED_POS_IS_ON():
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:28
+;   return led_states[POS];
+    46e0: 01 50        	movf	0x1, w, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:29
+; }
+    46e2: 12 00        	return
+
+000046e4 <__ptext38>:
+; __ptext38():
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:64
+;   return led_states[LO_BEAM];
+    46e4: 03 50        	movf	0x3, w, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:65
+; }
+    46e6: 12 00        	return
+
+000046e8 <__ptext39>:
+; __ptext39():
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:82
+;   return led_states[HI_BEAM];
+    46e8: 04 50        	movf	0x4, w, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:83
+; }
+    46ea: 12 00        	return
+
+000046ec <__ptext40>:
+; __ptext40():
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:46
+;   return led_states[DRL];
+    46ec: 02 50        	movf	0x2, w, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:47
+; }
+    46ee: 12 00        	return
+
+000046f0 <__ptext46>:
+; __ptext46():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:142
+;     return uart1RxLastError;
+    46f0: 1f 50        	movf	0x1f, w, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:143
+; }
+    46f2: 12 00        	return
+
+000046f4 <__ptext42>:
+; __end_of_UART1_get_last_status():
+; D:\yiming\00work\Q84LIN_TX_V06.X/Warning_ignored.c:71
+; }
+    46f4: 12 00        	return
+
+000046f6 <__ptext49>:
+; __end_of_Clear_No_Call_Warning():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:185
+; void UART1_DefaultOverrunErrorHandler(void){}
+    46f6: 12 00        	return
+
+000046f8 <__ptext50>:
+; _UART1_DefaultFramingErrorHandler():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:183
+; void UART1_DefaultFramingErrorHandler(void){}
+    46f8: 12 00        	return
+
+000046fa <__ptext51>:
+; _UART1_DefaultErrorHandler():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:188
+; }
+    46fa: 12 00        	return
+
+000046fc <__ptext57>:
+; __ptext57():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/pin_manager.c:122
+; }
+    46fc: 12 00        	return
+
+000046fe <__ptext111>:
+; _DMA1_DefaultInterruptHandler():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:201
+; }
+    46fe: 12 00        	return
+
+00004700 <__ptext114>:
+; __end_of_DMA1_DefaultInterruptHandler():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:201
+; }
+    4700: 12 00        	return
+
+Disassembly of section text99:
+
+00002ed2 <__ptext99>:
+; __ptext99():
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:195
+;     if ((sched_table != NULL) && (sched_count != 0U)) {
+    2ed2: 0f 50        	movf	0xf, w, a
+    2ed4: 10 10        	iorwf	0x10, w, a
+    2ed6: d8 b4        	btfsc	0xd8, 0x2, a
+    2ed8: 70 ef 17 f0  	goto	0x2ee0
+    2edc: 72 ef 17 f0  	goto	0x2ee4
+    2ee0: 61 ef 19 f0  	goto	0x32c2
+    2ee4: 23 50        	movf	0x23, w, a
+    2ee6: d8 b4        	btfsc	0xd8, 0x2, a
+    2ee8: 78 ef 17 f0  	goto	0x2ef0
+    2eec: 7a ef 17 f0  	goto	0x2ef4
+    2ef0: 61 ef 19 f0  	goto	0x32c2
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:197
+;         uint16_t now = LIN_Now();
+    2ef4: 6c ec 20 f0  	call	0x40d8
+    2ef8: 40 c5 a2 f5  	movff	0x540, 0x5a2
+    2efc: 41 c5 a3 f5  	movff	0x541, 0x5a3
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:198
+;         lin_schedule_entry_t *slot = &sched_table[current_slot];
+    2f00: 22 50        	movf	0x22, w, a
+    2f02: 07 0d        	mullw	0x7
+    2f04: f3 c4 48 f5  	movff	0x4f3, 0x548
+    2f08: f4 c4 49 f5  	movff	0x4f4, 0x549
+    2f0c: 48 50        	movf	0x48, w, a
+    2f0e: 0f 24        	addwf	0xf, w, a
+    2f10: 05 01        	movlb	0x5
+    2f12: a4 6f        	movwf	0xa4, b
+    2f14: 49 50        	movf	0x49, w, a
+    2f16: 10 20        	addwfc	0x10, w, a
+    2f18: a5 6f        	movwf	0xa5, b
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:199
+;         switch (bus_state) {
+    2f1a: 44 ef 19 f0  	goto	0x3288
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:201
+;                 if (LIN_Elapsed(now, slot_started_ms, slot_delay_ms) && LIN_TxIdle()) {
+    2f1e: a2 c5 40 f5  	movff	0x5a2, 0x540
+    2f22: a3 c5 41 f5  	movff	0x5a3, 0x541
+    2f26: 17 c5 42 f5  	movff	0x517, 0x542
+    2f2a: 18 c5 43 f5  	movff	0x518, 0x543
+    2f2e: 15 c5 44 f5  	movff	0x515, 0x544
+    2f32: 16 c5 45 f5  	movff	0x516, 0x545
+    2f36: ad ec 20 f0  	call	0x415a
+    2f3a: 00 09        	iorlw	0x0
+    2f3c: d8 b4        	btfsc	0xd8, 0x2, a
+    2f3e: a3 ef 17 f0  	goto	0x2f46
+    2f42: a5 ef 17 f0  	goto	0x2f4a
+    2f46: 61 ef 19 f0  	goto	0x32c2
+    2f4a: 99 ec 20 f0  	call	0x4132
+    2f4e: 00 09        	iorlw	0x0
+    2f50: d8 b4        	btfsc	0xd8, 0x2, a
+    2f52: ad ef 17 f0  	goto	0x2f5a
+    2f56: af ef 17 f0  	goto	0x2f5e
+    2f5a: 61 ef 19 f0  	goto	0x32c2
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:202
+;                     if ((slot->data_ptr == NULL) || ((slot->dir != LIN_DIR_TX) && (slot->dir != LIN_DIR_RX))) {
+    2f5e: 05 01        	movlb	0x5
+    2f60: 20 ee 02 f0  	lfsr	0x2, 0x2
+    2f64: a4 51        	movf	0xa4, w, b
+    2f66: d9 26        	addwf	0xd9, f, a
+    2f68: a5 51        	movf	0xa5, w, b
+    2f6a: da 22        	addwfc	0xda, f, a
+    2f6c: de 50        	movf	0xde, w, a
+    2f6e: de 10        	iorwf	0xde, w, a
+    2f70: d8 b4        	btfsc	0xd8, 0x2, a
+    2f72: bd ef 17 f0  	goto	0x2f7a
+    2f76: bf ef 17 f0  	goto	0x2f7e
+    2f7a: db ef 17 f0  	goto	0x2fb6
+    2f7e: 20 ee 01 f0  	lfsr	0x2, 0x1
+    2f82: a4 51        	movf	0xa4, w, b
+    2f84: d9 26        	addwf	0xd9, f, a
+    2f86: a5 51        	movf	0xa5, w, b
+    2f88: da 22        	addwfc	0xda, f, a
+    2f8a: df 50        	movf	0xdf, w, a
+    2f8c: d8 b4        	btfsc	0xd8, 0x2, a
+    2f8e: cb ef 17 f0  	goto	0x2f96
+    2f92: cd ef 17 f0  	goto	0x2f9a
+    2f96: e9 ef 17 f0  	goto	0x2fd2
+    2f9a: 20 ee 01 f0  	lfsr	0x2, 0x1
+    2f9e: a4 51        	movf	0xa4, w, b
+    2fa0: d9 26        	addwf	0xd9, f, a
+    2fa2: a5 51        	movf	0xa5, w, b
+    2fa4: da 22        	addwfc	0xda, f, a
+    2fa6: de 04        	decf	0xde, w, a
+    2fa8: d8 b4        	btfsc	0xd8, 0x2, a
+    2faa: d9 ef 17 f0  	goto	0x2fb2
+    2fae: db ef 17 f0  	goto	0x2fb6
+    2fb2: e9 ef 17 f0  	goto	0x2fd2
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:203
+;                         LIN_FinishSlot(slot, false, now);
+    2fb6: a4 c5 40 f5  	movff	0x5a4, 0x540
+    2fba: a5 c5 41 f5  	movff	0x5a5, 0x541
+    2fbe: 00 0e        	movlw	0x0
+    2fc0: 42 6e        	movwf	0x42, a
+    2fc2: a2 c5 43 f5  	movff	0x5a2, 0x543
+    2fc6: a3 c5 44 f5  	movff	0x5a3, 0x544
+    2fca: c4 ec 1d f0  	call	0x3b88
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:204
+;                     } else {
+    2fce: 61 ef 19 f0  	goto	0x32c2
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:205
+;                         LIN_StartHeader(slot->id & 0x3Fu, now);
+    2fd2: a2 c5 44 f5  	movff	0x5a2, 0x544
+    2fd6: a3 c5 45 f5  	movff	0x5a3, 0x545
+    2fda: a4 c5 d9 f4  	movff	0x5a4, 0x4d9
+    2fde: a5 c5 da f4  	movff	0x5a5, 0x4da
+    2fe2: df 50        	movf	0xdf, w, a
+    2fe4: 3f 0b        	andlw	0x3f
+    2fe6: 80 ec 1e f0  	call	0x3d00
+    2fea: 61 ef 19 f0  	goto	0x32c2
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:212
+;                 if (rx_dma_done) {
+    2fee: 20 50        	movf	0x20, w, a
+    2ff0: d8 b4        	btfsc	0xd8, 0x2, a
+    2ff2: fd ef 17 f0  	goto	0x2ffa
+    2ff6: ff ef 17 f0  	goto	0x2ffe
+    2ffa: 44 ef 18 f0  	goto	0x3088
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:213
+;                     if (dma_rx_pid != LIN_ProtectedId(slot->id) || U1ERRIRbits.TXCIF) { // PID錯誤或傳送失敗
+    2ffe: a4 c5 d9 f4  	movff	0x5a4, 0x4d9
+    3002: a5 c5 da f4  	movff	0x5a5, 0x4da
+    3006: df 50        	movf	0xdf, w, a
+    3008: 09 ec 1e f0  	call	0x3c12
+    300c: 39 18        	xorwf	0x39, w, a
+    300e: d8 a4        	btfss	0xd8, 0x2, a
+    3010: 0c ef 18 f0  	goto	0x3018
+    3014: 0e ef 18 f0  	goto	0x301c
+    3018: db ef 17 f0  	goto	0x2fb6
+    301c: 02 01        	movlb	0x2
+    301e: b2 a1        	btfss	0xb2, 0x0, b
+    3020: 14 ef 18 f0  	goto	0x3028
+    3024: 16 ef 18 f0  	goto	0x302c
+    3028: 18 ef 18 f0  	goto	0x3030
+    302c: db ef 17 f0  	goto	0x2fb6
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:215
+;                     } else if (slot->dir == LIN_DIR_TX) { // 傳送資料
+    3030: 05 01        	movlb	0x5
+    3032: 20 ee 01 f0  	lfsr	0x2, 0x1
+    3036: a4 51        	movf	0xa4, w, b
+    3038: d9 26        	addwf	0xd9, f, a
+    303a: a5 51        	movf	0xa5, w, b
+    303c: da 22        	addwfc	0xda, f, a
+    303e: df 50        	movf	0xdf, w, a
+    3040: d8 a4        	btfss	0xd8, 0x2, a
+    3042: 25 ef 18 f0  	goto	0x304a
+    3046: 27 ef 18 f0  	goto	0x304e
+    304a: 33 ef 18 f0  	goto	0x3066
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:216
+;                         LIN_StartTxResponse(slot, now);
+    304e: a4 c5 40 f5  	movff	0x5a4, 0x540
+    3052: a5 c5 41 f5  	movff	0x5a5, 0x541
+    3056: a2 c5 42 f5  	movff	0x5a2, 0x542
+    305a: a3 c5 43 f5  	movff	0x5a3, 0x543
+    305e: 46 ec 1e f0  	call	0x3c8c
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:217
+;                     } else { // 接收資料
+    3062: 61 ef 19 f0  	goto	0x32c2
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:218
+;                         U1P3 = LIN_DATA_LEN;
+    3066: 02 01        	movlb	0x2
+    3068: aa 6b        	clrf	0xaa, b
+    306a: 08 0e        	movlw	0x8
+    306c: a9 6f        	movwf	0xa9, b
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:219
+;                         bus_state = LIN_STATE_RX_DMA_BUSY;
+    306e: 03 0e        	movlw	0x3
+    3070: 24 6e        	movwf	0x24, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:221
+;                         LIN_ArmRxDma(dma_rx_data, sizeof dma_rx_data);
+    3072: 60 0e        	movlw	0x60
+    3074: 40 6e        	movwf	0x40, a
+    3076: 05 0e        	movlw	0x5
+    3078: 41 6e        	movwf	0x41, a
+    307a: 43 6a        	clrf	0x43, a
+    307c: 09 0e        	movlw	0x9
+    307e: 42 6e        	movwf	0x42, a
+    3080: f6 ec 20 f0  	call	0x41ec
+    3084: 61 ef 19 f0  	goto	0x32c2
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:223
+;                 } else if (U1FIFObits.TXWRE || U1ERRIRbits.TXCIF || LIN_Elapsed(now, frame_started_ms, LIN_HEADER_TIMEOUT_MS)) {
+    3088: 02 01        	movlb	0x2
+    308a: b0 bf        	btfsc	0xb0, 0x7, b
+    308c: 4a ef 18 f0  	goto	0x3094
+    3090: 4c ef 18 f0  	goto	0x3098
+    3094: 68 ef 18 f0  	goto	0x30d0
+    3098: b2 b1        	btfsc	0xb2, 0x0, b
+    309a: 51 ef 18 f0  	goto	0x30a2
+    309e: 53 ef 18 f0  	goto	0x30a6
+    30a2: 68 ef 18 f0  	goto	0x30d0
+    30a6: a2 c5 40 f5  	movff	0x5a2, 0x540
+    30aa: a3 c5 41 f5  	movff	0x5a3, 0x541
+    30ae: 13 c5 42 f5  	movff	0x513, 0x542
+    30b2: 14 c5 43 f5  	movff	0x514, 0x543
+    30b6: 45 6a        	clrf	0x45, a
+    30b8: 0a 0e        	movlw	0xa
+    30ba: 44 6e        	movwf	0x44, a
+    30bc: ad ec 20 f0  	call	0x415a
+    30c0: 00 09        	iorlw	0x0
+    30c2: d8 b4        	btfsc	0xd8, 0x2, a
+    30c4: 66 ef 18 f0  	goto	0x30cc
+    30c8: 68 ef 18 f0  	goto	0x30d0
+    30cc: 61 ef 19 f0  	goto	0x32c2
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:225
+;                     LIN_FinishSlot(slot, false, now);
+    30d0: a4 c5 40 f5  	movff	0x5a4, 0x540
+    30d4: a5 c5 41 f5  	movff	0x5a5, 0x541
+    30d8: 00 0e        	movlw	0x0
+    30da: 42 6e        	movwf	0x42, a
+    30dc: a2 c5 43 f5  	movff	0x5a2, 0x543
+    30e0: a3 c5 44 f5  	movff	0x5a3, 0x544
+    30e4: c4 ec 1d f0  	call	0x3b88
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:226
+;                     NOP();
+    30e8: 00 00        	nop
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:227
+;                 } else {
+    30ea: 61 ef 19 f0  	goto	0x32c2
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:232
+;                 if (U1FIFObits.TXWRE || U1ERRIRbits.TXCIF) {
+    30ee: 02 01        	movlb	0x2
+    30f0: b0 bf        	btfsc	0xb0, 0x7, b
+    30f2: 7d ef 18 f0  	goto	0x30fa
+    30f6: 7f ef 18 f0  	goto	0x30fe
+    30fa: db ef 17 f0  	goto	0x2fb6
+    30fe: b2 a1        	btfss	0xb2, 0x0, b
+    3100: 84 ef 18 f0  	goto	0x3108
+    3104: 86 ef 18 f0  	goto	0x310c
+    3108: 88 ef 18 f0  	goto	0x3110
+    310c: db ef 17 f0  	goto	0x2fb6
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:234
+;                 } else if (tx_dma_done && LIN_TxIdle()) {
+    3110: 21 50        	movf	0x21, w, a
+    3112: d8 b4        	btfsc	0xd8, 0x2, a
+    3114: 8e ef 18 f0  	goto	0x311c
+    3118: 90 ef 18 f0  	goto	0x3120
+    311c: a8 ef 18 f0  	goto	0x3150
+    3120: 99 ec 20 f0  	call	0x4132
+    3124: 00 09        	iorlw	0x0
+    3126: d8 b4        	btfsc	0xd8, 0x2, a
+    3128: 98 ef 18 f0  	goto	0x3130
+    312c: 9a ef 18 f0  	goto	0x3134
+    3130: a8 ef 18 f0  	goto	0x3150
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:235
+;                     LIN_FinishSlot(slot, true, now); // 傳送成功
+    3134: a4 c5 40 f5  	movff	0x5a4, 0x540
+    3138: a5 c5 41 f5  	movff	0x5a5, 0x541
+    313c: 01 0e        	movlw	0x1
+    313e: 42 6e        	movwf	0x42, a
+    3140: a2 c5 43 f5  	movff	0x5a2, 0x543
+    3144: a3 c5 44 f5  	movff	0x5a3, 0x544
+    3148: c4 ec 1d f0  	call	0x3b88
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:236
+;                 } else if (LIN_Elapsed(now, tx_started_ms, LIN_TX_RESPONSE_TIMEOUT_MS)) {
+    314c: 61 ef 19 f0  	goto	0x32c2
+    3150: a2 c5 40 f5  	movff	0x5a2, 0x540
+    3154: a3 c5 41 f5  	movff	0x5a3, 0x541
+    3158: 11 c5 42 f5  	movff	0x511, 0x542
+    315c: 12 c5 43 f5  	movff	0x512, 0x543
+    3160: 45 6a        	clrf	0x45, a
+    3162: 0f 0e        	movlw	0xf
+    3164: 44 6e        	movwf	0x44, a
+    3166: ad ec 20 f0  	call	0x415a
+    316a: 00 09        	iorlw	0x0
+    316c: d8 b4        	btfsc	0xd8, 0x2, a
+    316e: bb ef 18 f0  	goto	0x3176
+    3172: bd ef 18 f0  	goto	0x317a
+    3176: 61 ef 19 f0  	goto	0x32c2
+    317a: db ef 17 f0  	goto	0x2fb6
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:243
+;                 if (rx_dma_done) {
+    317e: 20 50        	movf	0x20, w, a
+    3180: d8 b4        	btfsc	0xd8, 0x2, a
+    3182: c5 ef 18 f0  	goto	0x318a
+    3186: c7 ef 18 f0  	goto	0x318e
+    318a: 25 ef 19 f0  	goto	0x324a
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:244
+;                     bool valid = !U1ERRIRbits.CERIF && !U1ERRIRbits.FERIF && !U1ERRIRbits.RXFOIF;
+    318e: 9f 6b        	clrf	0x9f, b
+    3190: 02 01        	movlb	0x2
+    3192: b2 b9        	btfsc	0xb2, 0x4, b
+    3194: ce ef 18 f0  	goto	0x319c
+    3198: d0 ef 18 f0  	goto	0x31a0
+    319c: e1 ef 18 f0  	goto	0x31c2
+    31a0: b2 b7        	btfsc	0xb2, 0x3, b
+    31a2: d5 ef 18 f0  	goto	0x31aa
+    31a6: d7 ef 18 f0  	goto	0x31ae
+    31aa: e1 ef 18 f0  	goto	0x31c2
+    31ae: b2 b3        	btfsc	0xb2, 0x1, b
+    31b0: dc ef 18 f0  	goto	0x31b8
+    31b4: de ef 18 f0  	goto	0x31bc
+    31b8: e1 ef 18 f0  	goto	0x31c2
+    31bc: 01 0e        	movlw	0x1
+    31be: 05 01        	movlb	0x5
+    31c0: 9f 6f        	movwf	0x9f, b
+    31c2: 05 01        	movlb	0x5
+    31c4: 9f 51        	movf	0x9f, w, b
+    31c6: d8 a4        	btfss	0xd8, 0x2, a
+    31c8: e8 ef 18 f0  	goto	0x31d0
+    31cc: eb ef 18 f0  	goto	0x31d6
+    31d0: 01 0e        	movlw	0x1
+    31d2: ec ef 18 f0  	goto	0x31d8
+    31d6: 00 0e        	movlw	0x0
+    31d8: a0 6f        	movwf	0xa0, b
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:245
+;                     if (valid) { // 接收成功
+    31da: a0 51        	movf	0xa0, w, b
+    31dc: d8 b4        	btfsc	0xd8, 0x2, a
+    31de: f3 ef 18 f0  	goto	0x31e6
+    31e2: f5 ef 18 f0  	goto	0x31ea
+    31e6: 17 ef 19 f0  	goto	0x322e
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:246
+;                         for (uint8_t i = 0; i < LIN_DATA_LEN; i++) {
+    31ea: a1 6b        	clrf	0xa1, b
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:247
+;                             slot->data_ptr[i] = dma_rx_data[i];
+    31ec: 60 0e        	movlw	0x60
+    31ee: a1 25        	addwf	0xa1, w, b
+    31f0: d9 6e        	movwf	0xd9, a
+    31f2: da 6a        	clrf	0xda, a
+    31f4: 05 0e        	movlw	0x5
+    31f6: da 22        	addwfc	0xda, f, a
+    31f8: 10 ee 02 f0  	lfsr	0x1, 0x2
+    31fc: a4 51        	movf	0xa4, w, b
+    31fe: e1 26        	addwf	0xe1, f, a
+    3200: a5 51        	movf	0xa5, w, b
+    3202: e2 22        	addwfc	0xe2, f, a
+    3204: e6 c4 48 f5  	movff	0x4e6, 0x548
+    3208: e5 c4 49 f5  	movff	0x4e5, 0x549
+    320c: a1 51        	movf	0xa1, w, b
+    320e: 48 24        	addwf	0x48, w, a
+    3210: e1 6e        	movwf	0xe1, a
+    3212: 00 0e        	movlw	0x0
+    3214: 49 20        	addwfc	0x49, w, a
+    3216: e2 6e        	movwf	0xe2, a
+    3218: df c4 e7 f4  	movff	0x4df, 0x4e7
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:248
+;                         }
+    321c: a1 2b        	incf	0xa1, f, b
+    321e: 07 0e        	movlw	0x7
+    3220: a1 65        	cpfsgt	0xa1, b
+    3222: 15 ef 19 f0  	goto	0x322a
+    3226: 17 ef 19 f0  	goto	0x322e
+    322a: f6 ef 18 f0  	goto	0x31ec
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:250
+;                     LIN_FinishSlot(slot, valid, now); // 接收成功或失敗
+    322e: a4 c5 40 f5  	movff	0x5a4, 0x540
+    3232: a5 c5 41 f5  	movff	0x5a5, 0x541
+    3236: a0 c5 42 f5  	movff	0x5a0, 0x542
+    323a: a2 c5 43 f5  	movff	0x5a2, 0x543
+    323e: a3 c5 44 f5  	movff	0x5a3, 0x544
+    3242: c4 ec 1d f0  	call	0x3b88
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:251
+;                 } else if (U1ERRIRbits.RXFOIF || LIN_Elapsed(now, frame_started_ms, LIN_RX_FRAME_TIMEOUT_MS)) {
+    3246: 61 ef 19 f0  	goto	0x32c2
+    324a: 02 01        	movlb	0x2
+    324c: b2 b3        	btfsc	0xb2, 0x1, b
+    324e: 2b ef 19 f0  	goto	0x3256
+    3252: 2d ef 19 f0  	goto	0x325a
+    3256: db ef 17 f0  	goto	0x2fb6
+    325a: a2 c5 40 f5  	movff	0x5a2, 0x540
+    325e: a3 c5 41 f5  	movff	0x5a3, 0x541
+    3262: 13 c5 42 f5  	movff	0x513, 0x542
+    3266: 14 c5 43 f5  	movff	0x514, 0x543
+    326a: 45 6a        	clrf	0x45, a
+    326c: 19 0e        	movlw	0x19
+    326e: 44 6e        	movwf	0x44, a
+    3270: ad ec 20 f0  	call	0x415a
+    3274: 00 09        	iorlw	0x0
+    3276: d8 b4        	btfsc	0xd8, 0x2, a
+    3278: 40 ef 19 f0  	goto	0x3280
+    327c: 42 ef 19 f0  	goto	0x3284
+    3280: 61 ef 19 f0  	goto	0x32c2
+    3284: db ef 17 f0  	goto	0x2fb6
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:259
+;         }
+    3288: 24 50        	movf	0x24, w, a
+    328a: 48 6e        	movwf	0x48, a
+    328c: 49 6a        	clrf	0x49, a
+    328e: 49 50        	movf	0x49, w, a
+    3290: 00 0a        	xorlw	0x0
+    3292: d8 b4        	btfsc	0xd8, 0x2, a
+    3294: 4e ef 19 f0  	goto	0x329c
+    3298: 61 ef 19 f0  	goto	0x32c2
+    329c: 48 50        	movf	0x48, w, a
+    329e: 00 0a        	xorlw	0x0
+    32a0: d8 b4        	btfsc	0xd8, 0x2, a
+    32a2: 8f ef 17 f0  	goto	0x2f1e
+    32a6: 01 0a        	xorlw	0x1
+    32a8: d8 b4        	btfsc	0xd8, 0x2, a
+    32aa: f7 ef 17 f0  	goto	0x2fee
+    32ae: 03 0a        	xorlw	0x3
+    32b0: d8 b4        	btfsc	0xd8, 0x2, a
+    32b2: 77 ef 18 f0  	goto	0x30ee
+    32b6: 01 0a        	xorlw	0x1
+    32b8: d8 b4        	btfsc	0xd8, 0x2, a
+    32ba: bf ef 18 f0  	goto	0x317e
+    32be: 61 ef 19 f0  	goto	0x32c2
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:261
+; }
+    32c2: 12 00        	return
+
+000032c4 <_swSetLED>:
+; _swSetLED():
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:143
+;   if (sw.pos.is_on() == ON) {
+    32c4: 33 0e        	movlw	0x33
+    32c6: f6 6e        	movwf	0xf6, a
+    32c8: 2e 0e        	movlw	0x2e
+    32ca: f7 6e        	movwf	0xf7, a
+    32cc: f8 6a        	clrf	0xf8, a
+    32ce: 09 00        	tblrd	*+
+    32d0: f5 c4 40 f5  	movff	0x4f5, 0x540
+    32d4: 09 00        	tblrd	*+
+    32d6: f5 c4 41 f5  	movff	0x4f5, 0x541
+    32da: 02 d8        	rcall	0x32e0
+    32dc: 79 ef 19 f0  	goto	0x32f2
+    32e0: 05 00        	push
+    32e2: fa 6e        	movwf	0xfa, a
+    32e4: 40 50        	movf	0x40, w, a
+    32e6: fd 6e        	movwf	0xfd, a
+    32e8: 41 50        	movf	0x41, w, a
+    32ea: fe 6e        	movwf	0xfe, a
+    32ec: ff 6a        	clrf	0xff, a
+    32ee: fa 50        	movf	0xfa, w, a
+    32f0: 12 00        	return
+    32f2: e8 06        	decf	0xe8, f, a
+    32f4: d8 a4        	btfss	0xd8, 0x2, a
+    32f6: 7f ef 19 f0  	goto	0x32fe
+    32fa: 81 ef 19 f0  	goto	0x3302
+    32fe: 9b ef 19 f0  	goto	0x3336
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:144
+;     led.pos.on();
+    3302: 01 0e        	movlw	0x1
+    3304: f6 6e        	movwf	0xf6, a
+    3306: 2e 0e        	movlw	0x2e
+    3308: f7 6e        	movwf	0xf7, a
+    330a: 00 0e        	movlw	0x0
+    330c: f8 6e        	movwf	0xf8, a
+    330e: 09 00        	tblrd	*+
+    3310: f5 c4 40 f5  	movff	0x4f5, 0x540
+    3314: 09 00        	tblrd	*+
+    3316: f5 c4 41 f5  	movff	0x4f5, 0x541
+    331a: 02 d8        	rcall	0x3320
+    331c: 99 ef 19 f0  	goto	0x3332
+    3320: 05 00        	push
+    3322: fa 6e        	movwf	0xfa, a
+    3324: 40 50        	movf	0x40, w, a
+    3326: fd 6e        	movwf	0xfd, a
+    3328: 41 50        	movf	0x41, w, a
+    332a: fe 6e        	movwf	0xfe, a
+    332c: ff 6a        	clrf	0xff, a
+    332e: fa 50        	movf	0xfa, w, a
+    3330: 12 00        	return
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:145
+;   } else {
+    3332: b2 ef 19 f0  	goto	0x3364
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:146
+;     led.pos.off();
+    3336: 03 0e        	movlw	0x3
+    3338: f6 6e        	movwf	0xf6, a
+    333a: 2e 0e        	movlw	0x2e
+    333c: f7 6e        	movwf	0xf7, a
+    333e: f8 6a        	clrf	0xf8, a
+    3340: 09 00        	tblrd	*+
+    3342: f5 c4 40 f5  	movff	0x4f5, 0x540
+    3346: 09 00        	tblrd	*+
+    3348: f5 c4 41 f5  	movff	0x4f5, 0x541
+    334c: 02 d8        	rcall	0x3352
+    334e: b2 ef 19 f0  	goto	0x3364
+    3352: 05 00        	push
+    3354: fa 6e        	movwf	0xfa, a
+    3356: 40 50        	movf	0x40, w, a
+    3358: fd 6e        	movwf	0xfd, a
+    335a: 41 50        	movf	0x41, w, a
+    335c: fe 6e        	movwf	0xfe, a
+    335e: ff 6a        	clrf	0xff, a
+    3360: fa 50        	movf	0xfa, w, a
+    3362: 12 00        	return
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:149
+;   if (sw.drl.is_on() == ON) {
+    3364: 37 0e        	movlw	0x37
+    3366: f6 6e        	movwf	0xf6, a
+    3368: 2e 0e        	movlw	0x2e
+    336a: f7 6e        	movwf	0xf7, a
+    336c: f8 6a        	clrf	0xf8, a
+    336e: 09 00        	tblrd	*+
+    3370: f5 c4 40 f5  	movff	0x4f5, 0x540
+    3374: 09 00        	tblrd	*+
+    3376: f5 c4 41 f5  	movff	0x4f5, 0x541
+    337a: 02 d8        	rcall	0x3380
+    337c: c9 ef 19 f0  	goto	0x3392
+    3380: 05 00        	push
+    3382: fa 6e        	movwf	0xfa, a
+    3384: 40 50        	movf	0x40, w, a
+    3386: fd 6e        	movwf	0xfd, a
+    3388: 41 50        	movf	0x41, w, a
+    338a: fe 6e        	movwf	0xfe, a
+    338c: ff 6a        	clrf	0xff, a
+    338e: fa 50        	movf	0xfa, w, a
+    3390: 12 00        	return
+    3392: e8 06        	decf	0xe8, f, a
+    3394: d8 a4        	btfss	0xd8, 0x2, a
+    3396: cf ef 19 f0  	goto	0x339e
+    339a: d1 ef 19 f0  	goto	0x33a2
+    339e: ea ef 19 f0  	goto	0x33d4
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:150
+;     led.drl.on();
+    33a2: 07 0e        	movlw	0x7
+    33a4: f6 6e        	movwf	0xf6, a
+    33a6: 2e 0e        	movlw	0x2e
+    33a8: f7 6e        	movwf	0xf7, a
+    33aa: f8 6a        	clrf	0xf8, a
+    33ac: 09 00        	tblrd	*+
+    33ae: f5 c4 40 f5  	movff	0x4f5, 0x540
+    33b2: 09 00        	tblrd	*+
+    33b4: f5 c4 41 f5  	movff	0x4f5, 0x541
+    33b8: 02 d8        	rcall	0x33be
+    33ba: e8 ef 19 f0  	goto	0x33d0
+    33be: 05 00        	push
+    33c0: fa 6e        	movwf	0xfa, a
+    33c2: 40 50        	movf	0x40, w, a
+    33c4: fd 6e        	movwf	0xfd, a
+    33c6: 41 50        	movf	0x41, w, a
+    33c8: fe 6e        	movwf	0xfe, a
+    33ca: ff 6a        	clrf	0xff, a
+    33cc: fa 50        	movf	0xfa, w, a
+    33ce: 12 00        	return
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:151
+;   } else {
+    33d0: 01 ef 1a f0  	goto	0x3402
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:152
+;     led.drl.off();
+    33d4: 09 0e        	movlw	0x9
+    33d6: f6 6e        	movwf	0xf6, a
+    33d8: 2e 0e        	movlw	0x2e
+    33da: f7 6e        	movwf	0xf7, a
+    33dc: f8 6a        	clrf	0xf8, a
+    33de: 09 00        	tblrd	*+
+    33e0: f5 c4 40 f5  	movff	0x4f5, 0x540
+    33e4: 09 00        	tblrd	*+
+    33e6: f5 c4 41 f5  	movff	0x4f5, 0x541
+    33ea: 02 d8        	rcall	0x33f0
+    33ec: 01 ef 1a f0  	goto	0x3402
+    33f0: 05 00        	push
+    33f2: fa 6e        	movwf	0xfa, a
+    33f4: 40 50        	movf	0x40, w, a
+    33f6: fd 6e        	movwf	0xfd, a
+    33f8: 41 50        	movf	0x41, w, a
+    33fa: fe 6e        	movwf	0xfe, a
+    33fc: ff 6a        	clrf	0xff, a
+    33fe: fa 50        	movf	0xfa, w, a
+    3400: 12 00        	return
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:155
+;   if (sw.loBeam.is_on() == ON) {
+    3402: 3b 0e        	movlw	0x3b
+    3404: f6 6e        	movwf	0xf6, a
+    3406: 2e 0e        	movlw	0x2e
+    3408: f7 6e        	movwf	0xf7, a
+    340a: f8 6a        	clrf	0xf8, a
+    340c: 09 00        	tblrd	*+
+    340e: f5 c4 40 f5  	movff	0x4f5, 0x540
+    3412: 09 00        	tblrd	*+
+    3414: f5 c4 41 f5  	movff	0x4f5, 0x541
+    3418: 02 d8        	rcall	0x341e
+    341a: 18 ef 1a f0  	goto	0x3430
+    341e: 05 00        	push
+    3420: fa 6e        	movwf	0xfa, a
+    3422: 40 50        	movf	0x40, w, a
+    3424: fd 6e        	movwf	0xfd, a
+    3426: 41 50        	movf	0x41, w, a
+    3428: fe 6e        	movwf	0xfe, a
+    342a: ff 6a        	clrf	0xff, a
+    342c: fa 50        	movf	0xfa, w, a
+    342e: 12 00        	return
+    3430: e8 06        	decf	0xe8, f, a
+    3432: d8 a4        	btfss	0xd8, 0x2, a
+    3434: 1e ef 1a f0  	goto	0x343c
+    3438: 20 ef 1a f0  	goto	0x3440
+    343c: 39 ef 1a f0  	goto	0x3472
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:156
+;     led.loBeam.on();
+    3440: 0d 0e        	movlw	0xd
+    3442: f6 6e        	movwf	0xf6, a
+    3444: 2e 0e        	movlw	0x2e
+    3446: f7 6e        	movwf	0xf7, a
+    3448: f8 6a        	clrf	0xf8, a
+    344a: 09 00        	tblrd	*+
+    344c: f5 c4 40 f5  	movff	0x4f5, 0x540
+    3450: 09 00        	tblrd	*+
+    3452: f5 c4 41 f5  	movff	0x4f5, 0x541
+    3456: 02 d8        	rcall	0x345c
+    3458: 37 ef 1a f0  	goto	0x346e
+    345c: 05 00        	push
+    345e: fa 6e        	movwf	0xfa, a
+    3460: 40 50        	movf	0x40, w, a
+    3462: fd 6e        	movwf	0xfd, a
+    3464: 41 50        	movf	0x41, w, a
+    3466: fe 6e        	movwf	0xfe, a
+    3468: ff 6a        	clrf	0xff, a
+    346a: fa 50        	movf	0xfa, w, a
+    346c: 12 00        	return
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:157
+;   } else {
+    346e: 50 ef 1a f0  	goto	0x34a0
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:158
+;     led.loBeam.off();
+    3472: 0f 0e        	movlw	0xf
+    3474: f6 6e        	movwf	0xf6, a
+    3476: 2e 0e        	movlw	0x2e
+    3478: f7 6e        	movwf	0xf7, a
+    347a: f8 6a        	clrf	0xf8, a
+    347c: 09 00        	tblrd	*+
+    347e: f5 c4 40 f5  	movff	0x4f5, 0x540
+    3482: 09 00        	tblrd	*+
+    3484: f5 c4 41 f5  	movff	0x4f5, 0x541
+    3488: 02 d8        	rcall	0x348e
+    348a: 50 ef 1a f0  	goto	0x34a0
+    348e: 05 00        	push
+    3490: fa 6e        	movwf	0xfa, a
+    3492: 40 50        	movf	0x40, w, a
+    3494: fd 6e        	movwf	0xfd, a
+    3496: 41 50        	movf	0x41, w, a
+    3498: fe 6e        	movwf	0xfe, a
+    349a: ff 6a        	clrf	0xff, a
+    349c: fa 50        	movf	0xfa, w, a
+    349e: 12 00        	return
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:161
+;   if (sw.hiBeam.is_on() == ON) {
+    34a0: 3f 0e        	movlw	0x3f
+    34a2: f6 6e        	movwf	0xf6, a
+    34a4: 2e 0e        	movlw	0x2e
+    34a6: f7 6e        	movwf	0xf7, a
+    34a8: f8 6a        	clrf	0xf8, a
+    34aa: 09 00        	tblrd	*+
+    34ac: f5 c4 40 f5  	movff	0x4f5, 0x540
+    34b0: 09 00        	tblrd	*+
+    34b2: f5 c4 41 f5  	movff	0x4f5, 0x541
+    34b6: 02 d8        	rcall	0x34bc
+    34b8: 67 ef 1a f0  	goto	0x34ce
+    34bc: 05 00        	push
+    34be: fa 6e        	movwf	0xfa, a
+    34c0: 40 50        	movf	0x40, w, a
+    34c2: fd 6e        	movwf	0xfd, a
+    34c4: 41 50        	movf	0x41, w, a
+    34c6: fe 6e        	movwf	0xfe, a
+    34c8: ff 6a        	clrf	0xff, a
+    34ca: fa 50        	movf	0xfa, w, a
+    34cc: 12 00        	return
+    34ce: e8 06        	decf	0xe8, f, a
+    34d0: d8 a4        	btfss	0xd8, 0x2, a
+    34d2: 6d ef 1a f0  	goto	0x34da
+    34d6: 6f ef 1a f0  	goto	0x34de
+    34da: 88 ef 1a f0  	goto	0x3510
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:162
+;     led.hiBeam.on();
+    34de: 13 0e        	movlw	0x13
+    34e0: f6 6e        	movwf	0xf6, a
+    34e2: 2e 0e        	movlw	0x2e
+    34e4: f7 6e        	movwf	0xf7, a
+    34e6: f8 6a        	clrf	0xf8, a
+    34e8: 09 00        	tblrd	*+
+    34ea: f5 c4 40 f5  	movff	0x4f5, 0x540
+    34ee: 09 00        	tblrd	*+
+    34f0: f5 c4 41 f5  	movff	0x4f5, 0x541
+    34f4: 02 d8        	rcall	0x34fa
+    34f6: 86 ef 1a f0  	goto	0x350c
+    34fa: 05 00        	push
+    34fc: fa 6e        	movwf	0xfa, a
+    34fe: 40 50        	movf	0x40, w, a
+    3500: fd 6e        	movwf	0xfd, a
+    3502: 41 50        	movf	0x41, w, a
+    3504: fe 6e        	movwf	0xfe, a
+    3506: ff 6a        	clrf	0xff, a
+    3508: fa 50        	movf	0xfa, w, a
+    350a: 12 00        	return
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:163
+;   } else {
+    350c: 9f ef 1a f0  	goto	0x353e
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:164
+;     led.hiBeam.off();
+    3510: 15 0e        	movlw	0x15
+    3512: f6 6e        	movwf	0xf6, a
+    3514: 2e 0e        	movlw	0x2e
+    3516: f7 6e        	movwf	0xf7, a
+    3518: f8 6a        	clrf	0xf8, a
+    351a: 09 00        	tblrd	*+
+    351c: f5 c4 40 f5  	movff	0x4f5, 0x540
+    3520: 09 00        	tblrd	*+
+    3522: f5 c4 41 f5  	movff	0x4f5, 0x541
+    3526: 02 d8        	rcall	0x352c
+    3528: 9f ef 1a f0  	goto	0x353e
+    352c: 05 00        	push
+    352e: fa 6e        	movwf	0xfa, a
+    3530: 40 50        	movf	0x40, w, a
+    3532: fd 6e        	movwf	0xfd, a
+    3534: 41 50        	movf	0x41, w, a
+    3536: fe 6e        	movwf	0xfe, a
+    3538: ff 6a        	clrf	0xff, a
+    353a: fa 50        	movf	0xfa, w, a
+    353c: 12 00        	return
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:167
+;   if (sw.turnLeft.is_on() == ON) {
+    353e: 43 0e        	movlw	0x43
+    3540: f6 6e        	movwf	0xf6, a
+    3542: 2e 0e        	movlw	0x2e
+    3544: f7 6e        	movwf	0xf7, a
+    3546: f8 6a        	clrf	0xf8, a
+    3548: 09 00        	tblrd	*+
+    354a: f5 c4 40 f5  	movff	0x4f5, 0x540
+    354e: 09 00        	tblrd	*+
+    3550: f5 c4 41 f5  	movff	0x4f5, 0x541
+    3554: 02 d8        	rcall	0x355a
+    3556: b6 ef 1a f0  	goto	0x356c
+    355a: 05 00        	push
+    355c: fa 6e        	movwf	0xfa, a
+    355e: 40 50        	movf	0x40, w, a
+    3560: fd 6e        	movwf	0xfd, a
+    3562: 41 50        	movf	0x41, w, a
+    3564: fe 6e        	movwf	0xfe, a
+    3566: ff 6a        	clrf	0xff, a
+    3568: fa 50        	movf	0xfa, w, a
+    356a: 12 00        	return
+    356c: e8 06        	decf	0xe8, f, a
+    356e: d8 a4        	btfss	0xd8, 0x2, a
+    3570: bc ef 1a f0  	goto	0x3578
+    3574: be ef 1a f0  	goto	0x357c
+    3578: d7 ef 1a f0  	goto	0x35ae
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:168
+;     led.turnLeft.on();
+    357c: 19 0e        	movlw	0x19
+    357e: f6 6e        	movwf	0xf6, a
+    3580: 2e 0e        	movlw	0x2e
+    3582: f7 6e        	movwf	0xf7, a
+    3584: f8 6a        	clrf	0xf8, a
+    3586: 09 00        	tblrd	*+
+    3588: f5 c4 40 f5  	movff	0x4f5, 0x540
+    358c: 09 00        	tblrd	*+
+    358e: f5 c4 41 f5  	movff	0x4f5, 0x541
+    3592: 02 d8        	rcall	0x3598
+    3594: d5 ef 1a f0  	goto	0x35aa
+    3598: 05 00        	push
+    359a: fa 6e        	movwf	0xfa, a
+    359c: 40 50        	movf	0x40, w, a
+    359e: fd 6e        	movwf	0xfd, a
+    35a0: 41 50        	movf	0x41, w, a
+    35a2: fe 6e        	movwf	0xfe, a
+    35a4: ff 6a        	clrf	0xff, a
+    35a6: fa 50        	movf	0xfa, w, a
+    35a8: 12 00        	return
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:169
+;   } else {
+    35aa: ee ef 1a f0  	goto	0x35dc
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:170
+;     led.turnLeft.off();
+    35ae: 1b 0e        	movlw	0x1b
+    35b0: f6 6e        	movwf	0xf6, a
+    35b2: 2e 0e        	movlw	0x2e
+    35b4: f7 6e        	movwf	0xf7, a
+    35b6: f8 6a        	clrf	0xf8, a
+    35b8: 09 00        	tblrd	*+
+    35ba: f5 c4 40 f5  	movff	0x4f5, 0x540
+    35be: 09 00        	tblrd	*+
+    35c0: f5 c4 41 f5  	movff	0x4f5, 0x541
+    35c4: 02 d8        	rcall	0x35ca
+    35c6: ee ef 1a f0  	goto	0x35dc
+    35ca: 05 00        	push
+    35cc: fa 6e        	movwf	0xfa, a
+    35ce: 40 50        	movf	0x40, w, a
+    35d0: fd 6e        	movwf	0xfd, a
+    35d2: 41 50        	movf	0x41, w, a
+    35d4: fe 6e        	movwf	0xfe, a
+    35d6: ff 6a        	clrf	0xff, a
+    35d8: fa 50        	movf	0xfa, w, a
+    35da: 12 00        	return
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:173
+;   if (sw.turnRight.is_on() == ON) {
+    35dc: 47 0e        	movlw	0x47
+    35de: f6 6e        	movwf	0xf6, a
+    35e0: 2e 0e        	movlw	0x2e
+    35e2: f7 6e        	movwf	0xf7, a
+    35e4: f8 6a        	clrf	0xf8, a
+    35e6: 09 00        	tblrd	*+
+    35e8: f5 c4 40 f5  	movff	0x4f5, 0x540
+    35ec: 09 00        	tblrd	*+
+    35ee: f5 c4 41 f5  	movff	0x4f5, 0x541
+    35f2: 02 d8        	rcall	0x35f8
+    35f4: 05 ef 1b f0  	goto	0x360a
+    35f8: 05 00        	push
+    35fa: fa 6e        	movwf	0xfa, a
+    35fc: 40 50        	movf	0x40, w, a
+    35fe: fd 6e        	movwf	0xfd, a
+    3600: 41 50        	movf	0x41, w, a
+    3602: fe 6e        	movwf	0xfe, a
+    3604: ff 6a        	clrf	0xff, a
+    3606: fa 50        	movf	0xfa, w, a
+    3608: 12 00        	return
+    360a: e8 06        	decf	0xe8, f, a
+    360c: d8 a4        	btfss	0xd8, 0x2, a
+    360e: 0b ef 1b f0  	goto	0x3616
+    3612: 0d ef 1b f0  	goto	0x361a
+    3616: 26 ef 1b f0  	goto	0x364c
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:174
+;     led.turnRight.on();
+    361a: 1f 0e        	movlw	0x1f
+    361c: f6 6e        	movwf	0xf6, a
+    361e: 2e 0e        	movlw	0x2e
+    3620: f7 6e        	movwf	0xf7, a
+    3622: f8 6a        	clrf	0xf8, a
+    3624: 09 00        	tblrd	*+
+    3626: f5 c4 40 f5  	movff	0x4f5, 0x540
+    362a: 09 00        	tblrd	*+
+    362c: f5 c4 41 f5  	movff	0x4f5, 0x541
+    3630: 02 d8        	rcall	0x3636
+    3632: 24 ef 1b f0  	goto	0x3648
+    3636: 05 00        	push
+    3638: fa 6e        	movwf	0xfa, a
+    363a: 40 50        	movf	0x40, w, a
+    363c: fd 6e        	movwf	0xfd, a
+    363e: 41 50        	movf	0x41, w, a
+    3640: fe 6e        	movwf	0xfe, a
+    3642: ff 6a        	clrf	0xff, a
+    3644: fa 50        	movf	0xfa, w, a
+    3646: 12 00        	return
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:175
+;   } else {
+    3648: 3d ef 1b f0  	goto	0x367a
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:176
+;     led.turnRight.off();
+    364c: 21 0e        	movlw	0x21
+    364e: f6 6e        	movwf	0xf6, a
+    3650: 2e 0e        	movlw	0x2e
+    3652: f7 6e        	movwf	0xf7, a
+    3654: f8 6a        	clrf	0xf8, a
+    3656: 09 00        	tblrd	*+
+    3658: f5 c4 40 f5  	movff	0x4f5, 0x540
+    365c: 09 00        	tblrd	*+
+    365e: f5 c4 41 f5  	movff	0x4f5, 0x541
+    3662: 02 d8        	rcall	0x3668
+    3664: 3d ef 1b f0  	goto	0x367a
+    3668: 05 00        	push
+    366a: fa 6e        	movwf	0xfa, a
+    366c: 40 50        	movf	0x40, w, a
+    366e: fd 6e        	movwf	0xfd, a
+    3670: 41 50        	movf	0x41, w, a
+    3672: fe 6e        	movwf	0xfe, a
+    3674: ff 6a        	clrf	0xff, a
+    3676: fa 50        	movf	0xfa, w, a
+    3678: 12 00        	return
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:190
+; }
+    367a: 12 00        	return
+
+0000367c <_swSetModeControl>:
+; __end_of_swSetLED():
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:119
+;   mode = MODE_OFF;
+    367c: 28 6a        	clrf	0x28, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:120
+;   controlMode = CONTROL_NIGHT_P;
+    367e: 27 6a        	clrf	0x27, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:122
+;   if (sw.pos.is_on() == ON) {
+    3680: 33 0e        	movlw	0x33
+    3682: f6 6e        	movwf	0xf6, a
+    3684: 2e 0e        	movlw	0x2e
+    3686: f7 6e        	movwf	0xf7, a
+    3688: f8 6a        	clrf	0xf8, a
+    368a: 09 00        	tblrd	*+
+    368c: f5 c4 40 f5  	movff	0x4f5, 0x540
+    3690: 09 00        	tblrd	*+
+    3692: f5 c4 41 f5  	movff	0x4f5, 0x541
+    3696: 02 d8        	rcall	0x369c
+    3698: 57 ef 1b f0  	goto	0x36ae
+    369c: 05 00        	push
+    369e: fa 6e        	movwf	0xfa, a
+    36a0: 40 50        	movf	0x40, w, a
+    36a2: fd 6e        	movwf	0xfd, a
+    36a4: 41 50        	movf	0x41, w, a
+    36a6: fe 6e        	movwf	0xfe, a
+    36a8: ff 6a        	clrf	0xff, a
+    36aa: fa 50        	movf	0xfa, w, a
+    36ac: 12 00        	return
+    36ae: e8 06        	decf	0xe8, f, a
+    36b0: d8 a4        	btfss	0xd8, 0x2, a
+    36b2: 5d ef 1b f0  	goto	0x36ba
+    36b6: 5f ef 1b f0  	goto	0x36be
+    36ba: 60 ef 1b f0  	goto	0x36c0
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:123
+;     mode |= MODE_POS_MASK;
+    36be: 28 80        	bsf	0x28, 0x0, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:126
+;   if (sw.drl.is_on() == ON) {
+    36c0: 37 0e        	movlw	0x37
+    36c2: f6 6e        	movwf	0xf6, a
+    36c4: 2e 0e        	movlw	0x2e
+    36c6: f7 6e        	movwf	0xf7, a
+    36c8: f8 6a        	clrf	0xf8, a
+    36ca: 09 00        	tblrd	*+
+    36cc: f5 c4 40 f5  	movff	0x4f5, 0x540
+    36d0: 09 00        	tblrd	*+
+    36d2: f5 c4 41 f5  	movff	0x4f5, 0x541
+    36d6: 02 d8        	rcall	0x36dc
+    36d8: 77 ef 1b f0  	goto	0x36ee
+    36dc: 05 00        	push
+    36de: fa 6e        	movwf	0xfa, a
+    36e0: 40 50        	movf	0x40, w, a
+    36e2: fd 6e        	movwf	0xfd, a
+    36e4: 41 50        	movf	0x41, w, a
+    36e6: fe 6e        	movwf	0xfe, a
+    36e8: ff 6a        	clrf	0xff, a
+    36ea: fa 50        	movf	0xfa, w, a
+    36ec: 12 00        	return
+    36ee: e8 06        	decf	0xe8, f, a
+    36f0: d8 a4        	btfss	0xd8, 0x2, a
+    36f2: 7d ef 1b f0  	goto	0x36fa
+    36f6: 7f ef 1b f0  	goto	0x36fe
+    36fa: 80 ef 1b f0  	goto	0x3700
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:127
+;     mode |= MODE_DRL_MASK;
+    36fe: 28 82        	bsf	0x28, 0x1, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:130
+;   if (sw.loBeam.is_on() == ON) {
+    3700: 3b 0e        	movlw	0x3b
+    3702: f6 6e        	movwf	0xf6, a
+    3704: 2e 0e        	movlw	0x2e
+    3706: f7 6e        	movwf	0xf7, a
+    3708: f8 6a        	clrf	0xf8, a
+    370a: 09 00        	tblrd	*+
+    370c: f5 c4 40 f5  	movff	0x4f5, 0x540
+    3710: 09 00        	tblrd	*+
+    3712: f5 c4 41 f5  	movff	0x4f5, 0x541
+    3716: 02 d8        	rcall	0x371c
+    3718: 97 ef 1b f0  	goto	0x372e
+    371c: 05 00        	push
+    371e: fa 6e        	movwf	0xfa, a
+    3720: 40 50        	movf	0x40, w, a
+    3722: fd 6e        	movwf	0xfd, a
+    3724: 41 50        	movf	0x41, w, a
+    3726: fe 6e        	movwf	0xfe, a
+    3728: ff 6a        	clrf	0xff, a
+    372a: fa 50        	movf	0xfa, w, a
+    372c: 12 00        	return
+    372e: e8 06        	decf	0xe8, f, a
+    3730: d8 a4        	btfss	0xd8, 0x2, a
+    3732: 9d ef 1b f0  	goto	0x373a
+    3736: 9f ef 1b f0  	goto	0x373e
+    373a: a0 ef 1b f0  	goto	0x3740
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:131
+;     controlMode |= CONTROL_LOW_BEAM_MASK;
+    373e: 27 82        	bsf	0x27, 0x1, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:134
+;   if (sw.hiBeam.is_on() == ON) {
+    3740: 3f 0e        	movlw	0x3f
+    3742: f6 6e        	movwf	0xf6, a
+    3744: 2e 0e        	movlw	0x2e
+    3746: f7 6e        	movwf	0xf7, a
+    3748: f8 6a        	clrf	0xf8, a
+    374a: 09 00        	tblrd	*+
+    374c: f5 c4 40 f5  	movff	0x4f5, 0x540
+    3750: 09 00        	tblrd	*+
+    3752: f5 c4 41 f5  	movff	0x4f5, 0x541
+    3756: 02 d8        	rcall	0x375c
+    3758: b7 ef 1b f0  	goto	0x376e
+    375c: 05 00        	push
+    375e: fa 6e        	movwf	0xfa, a
+    3760: 40 50        	movf	0x40, w, a
+    3762: fd 6e        	movwf	0xfd, a
+    3764: 41 50        	movf	0x41, w, a
+    3766: fe 6e        	movwf	0xfe, a
+    3768: ff 6a        	clrf	0xff, a
+    376a: fa 50        	movf	0xfa, w, a
+    376c: 12 00        	return
+    376e: e8 06        	decf	0xe8, f, a
+    3770: d8 a4        	btfss	0xd8, 0x2, a
+    3772: bd ef 1b f0  	goto	0x377a
+    3776: bf ef 1b f0  	goto	0x377e
+    377a: c0 ef 1b f0  	goto	0x3780
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:135
+;     controlMode |= CONTROL_HIGH_BEAM_MASK;
+    377e: 27 80        	bsf	0x27, 0x0, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:138
+;   ledOff = sw.turnLeft.is_on();
+    3780: 43 0e        	movlw	0x43
+    3782: f6 6e        	movwf	0xf6, a
+    3784: 2e 0e        	movlw	0x2e
+    3786: f7 6e        	movwf	0xf7, a
+    3788: f8 6a        	clrf	0xf8, a
+    378a: 09 00        	tblrd	*+
+    378c: f5 c4 40 f5  	movff	0x4f5, 0x540
+    3790: 09 00        	tblrd	*+
+    3792: f5 c4 41 f5  	movff	0x4f5, 0x541
+    3796: 02 d8        	rcall	0x379c
+    3798: d7 ef 1b f0  	goto	0x37ae
+    379c: 05 00        	push
+    379e: fa 6e        	movwf	0xfa, a
+    37a0: 40 50        	movf	0x40, w, a
+    37a2: fd 6e        	movwf	0xfd, a
+    37a4: 41 50        	movf	0x41, w, a
+    37a6: fe 6e        	movwf	0xfe, a
+    37a8: ff 6a        	clrf	0xff, a
+    37aa: fa 50        	movf	0xfa, w, a
+    37ac: 12 00        	return
+    37ae: 26 6e        	movwf	0x26, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:139
+;   hiBeam = sw.turnRight.is_on();
+    37b0: 47 0e        	movlw	0x47
+    37b2: f6 6e        	movwf	0xf6, a
+    37b4: 2e 0e        	movlw	0x2e
+    37b6: f7 6e        	movwf	0xf7, a
+    37b8: f8 6a        	clrf	0xf8, a
+    37ba: 09 00        	tblrd	*+
+    37bc: f5 c4 40 f5  	movff	0x4f5, 0x540
+    37c0: 09 00        	tblrd	*+
+    37c2: f5 c4 41 f5  	movff	0x4f5, 0x541
+    37c6: 02 d8        	rcall	0x37cc
+    37c8: ef ef 1b f0  	goto	0x37de
+    37cc: 05 00        	push
+    37ce: fa 6e        	movwf	0xfa, a
+    37d0: 40 50        	movf	0x40, w, a
+    37d2: fd 6e        	movwf	0xfd, a
+    37d4: 41 50        	movf	0x41, w, a
+    37d6: fe 6e        	movwf	0xfe, a
+    37d8: ff 6a        	clrf	0xff, a
+    37da: fa 50        	movf	0xfa, w, a
+    37dc: 12 00        	return
+    37de: 25 6e        	movwf	0x25, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:140
+; }
+    37e0: 12 00        	return
+
+000037e2 <__ptext28>:
+; __end_of_swSetModeControl():
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:171
+;   led.pos.off();
+    37e2: 03 0e        	movlw	0x3
+    37e4: f6 6e        	movwf	0xf6, a
+    37e6: 2e 0e        	movlw	0x2e
+    37e8: f7 6e        	movwf	0xf7, a
+    37ea: f8 6a        	clrf	0xf8, a
+    37ec: 09 00        	tblrd	*+
+    37ee: f5 c4 40 f5  	movff	0x4f5, 0x540
+    37f2: 09 00        	tblrd	*+
+    37f4: f5 c4 41 f5  	movff	0x4f5, 0x541
+    37f8: 02 d8        	rcall	0x37fe
+    37fa: 08 ef 1c f0  	goto	0x3810
+    37fe: 05 00        	push
+    3800: fa 6e        	movwf	0xfa, a
+    3802: 40 50        	movf	0x40, w, a
+    3804: fd 6e        	movwf	0xfd, a
+    3806: 41 50        	movf	0x41, w, a
+    3808: fe 6e        	movwf	0xfe, a
+    380a: ff 6a        	clrf	0xff, a
+    380c: fa 50        	movf	0xfa, w, a
+    380e: 12 00        	return
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:172
+;   led.drl.off();
+    3810: 09 0e        	movlw	0x9
+    3812: f6 6e        	movwf	0xf6, a
+    3814: 2e 0e        	movlw	0x2e
+    3816: f7 6e        	movwf	0xf7, a
+    3818: f8 6a        	clrf	0xf8, a
+    381a: 09 00        	tblrd	*+
+    381c: f5 c4 40 f5  	movff	0x4f5, 0x540
+    3820: 09 00        	tblrd	*+
+    3822: f5 c4 41 f5  	movff	0x4f5, 0x541
+    3826: 02 d8        	rcall	0x382c
+    3828: 1f ef 1c f0  	goto	0x383e
+    382c: 05 00        	push
+    382e: fa 6e        	movwf	0xfa, a
+    3830: 40 50        	movf	0x40, w, a
+    3832: fd 6e        	movwf	0xfd, a
+    3834: 41 50        	movf	0x41, w, a
+    3836: fe 6e        	movwf	0xfe, a
+    3838: ff 6a        	clrf	0xff, a
+    383a: fa 50        	movf	0xfa, w, a
+    383c: 12 00        	return
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:173
+;   led.loBeam.off();
+    383e: 0f 0e        	movlw	0xf
+    3840: f6 6e        	movwf	0xf6, a
+    3842: 2e 0e        	movlw	0x2e
+    3844: f7 6e        	movwf	0xf7, a
+    3846: f8 6a        	clrf	0xf8, a
+    3848: 09 00        	tblrd	*+
+    384a: f5 c4 40 f5  	movff	0x4f5, 0x540
+    384e: 09 00        	tblrd	*+
+    3850: f5 c4 41 f5  	movff	0x4f5, 0x541
+    3854: 02 d8        	rcall	0x385a
+    3856: 36 ef 1c f0  	goto	0x386c
+    385a: 05 00        	push
+    385c: fa 6e        	movwf	0xfa, a
+    385e: 40 50        	movf	0x40, w, a
+    3860: fd 6e        	movwf	0xfd, a
+    3862: 41 50        	movf	0x41, w, a
+    3864: fe 6e        	movwf	0xfe, a
+    3866: ff 6a        	clrf	0xff, a
+    3868: fa 50        	movf	0xfa, w, a
+    386a: 12 00        	return
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:174
+;   led.hiBeam.off();
+    386c: 15 0e        	movlw	0x15
+    386e: f6 6e        	movwf	0xf6, a
+    3870: 2e 0e        	movlw	0x2e
+    3872: f7 6e        	movwf	0xf7, a
+    3874: f8 6a        	clrf	0xf8, a
+    3876: 09 00        	tblrd	*+
+    3878: f5 c4 40 f5  	movff	0x4f5, 0x540
+    387c: 09 00        	tblrd	*+
+    387e: f5 c4 41 f5  	movff	0x4f5, 0x541
+    3882: 02 d8        	rcall	0x3888
+    3884: 4d ef 1c f0  	goto	0x389a
+    3888: 05 00        	push
+    388a: fa 6e        	movwf	0xfa, a
+    388c: 40 50        	movf	0x40, w, a
+    388e: fd 6e        	movwf	0xfd, a
+    3890: 41 50        	movf	0x41, w, a
+    3892: fe 6e        	movwf	0xfe, a
+    3894: ff 6a        	clrf	0xff, a
+    3896: fa 50        	movf	0xfa, w, a
+    3898: 12 00        	return
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:175
+;   led.turnLeft.off();
+    389a: 1b 0e        	movlw	0x1b
+    389c: f6 6e        	movwf	0xf6, a
+    389e: 2e 0e        	movlw	0x2e
+    38a0: f7 6e        	movwf	0xf7, a
+    38a2: f8 6a        	clrf	0xf8, a
+    38a4: 09 00        	tblrd	*+
+    38a6: f5 c4 40 f5  	movff	0x4f5, 0x540
+    38aa: 09 00        	tblrd	*+
+    38ac: f5 c4 41 f5  	movff	0x4f5, 0x541
+    38b0: 02 d8        	rcall	0x38b6
+    38b2: 64 ef 1c f0  	goto	0x38c8
+    38b6: 05 00        	push
+    38b8: fa 6e        	movwf	0xfa, a
+    38ba: 40 50        	movf	0x40, w, a
+    38bc: fd 6e        	movwf	0xfd, a
+    38be: 41 50        	movf	0x41, w, a
+    38c0: fe 6e        	movwf	0xfe, a
+    38c2: ff 6a        	clrf	0xff, a
+    38c4: fa 50        	movf	0xfa, w, a
+    38c6: 12 00        	return
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:176
+;   led.turnRight.off();
+    38c8: 21 0e        	movlw	0x21
+    38ca: f6 6e        	movwf	0xf6, a
+    38cc: 2e 0e        	movlw	0x2e
+    38ce: f7 6e        	movwf	0xf7, a
+    38d0: f8 6a        	clrf	0xf8, a
+    38d2: 09 00        	tblrd	*+
+    38d4: f5 c4 40 f5  	movff	0x4f5, 0x540
+    38d8: 09 00        	tblrd	*+
+    38da: f5 c4 41 f5  	movff	0x4f5, 0x541
+    38de: 02 d8        	rcall	0x38e4
+    38e0: 7b ef 1c f0  	goto	0x38f6
+    38e4: 05 00        	push
+    38e6: fa 6e        	movwf	0xfa, a
+    38e8: 40 50        	movf	0x40, w, a
+    38ea: fd 6e        	movwf	0xfd, a
+    38ec: 41 50        	movf	0x41, w, a
+    38ee: fe 6e        	movwf	0xfe, a
+    38f0: ff 6a        	clrf	0xff, a
+    38f2: fa 50        	movf	0xfa, w, a
+    38f4: 12 00        	return
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:180
+;   uint8_t tmp_pos = LED_POS_IS_ON();
+    38f6: 70 ec 23 f0  	call	0x46e0
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:181
+;   uint8_t tmp_drl = LED_DRL_IS_ON();
+    38fa: 76 ec 23 f0  	call	0x46ec
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:182
+;   uint8_t tmp_loBeam = LED_LO_BEAM_IS_ON();
+    38fe: 72 ec 23 f0  	call	0x46e4
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:183
+;   uint8_t tmp_hiBeam = LED_HI_BEAM_IS_ON();
+    3902: 74 ec 23 f0  	call	0x46e8
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:184
+;   uint8_t tmp_turnLeft = LED_TURN_LEFT_IS_ON();
+    3906: 6e ec 23 f0  	call	0x46dc
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:185
+;   uint8_t tmp_turnRight = LED_TURN_RIGHT_IS_ON();
+    390a: 6c ec 23 f0  	call	0x46d8
+; D:\yiming\00work\Q84LIN_TX_V06.X/LED.c:188
+; }
+    390e: 12 00        	return
+
+00003910 <_swState_update>:
+; __end_of_LED_Init():
+; D:\yiming\00work\Q84LIN_TX_V06.X/SWITCH.c:85
+;   sw_states.pos = sw.pos.get();
+    3910: 31 0e        	movlw	0x31
+    3912: f6 6e        	movwf	0xf6, a
+    3914: 2e 0e        	movlw	0x2e
+    3916: f7 6e        	movwf	0xf7, a
+    3918: 00 0e        	movlw	0x0
+    391a: f8 6e        	movwf	0xf8, a
+    391c: 09 00        	tblrd	*+
+    391e: f5 c4 40 f5  	movff	0x4f5, 0x540
+    3922: 09 00        	tblrd	*+
+    3924: f5 c4 41 f5  	movff	0x4f5, 0x541
+    3928: 02 d8        	rcall	0x392e
+    392a: a0 ef 1c f0  	goto	0x3940
+    392e: 05 00        	push
+    3930: fa 6e        	movwf	0xfa, a
+    3932: 40 50        	movf	0x40, w, a
+    3934: fd 6e        	movwf	0xfd, a
+    3936: 41 50        	movf	0x41, w, a
+    3938: fe 6e        	movwf	0xfe, a
+    393a: ff 6a        	clrf	0xff, a
+    393c: fa 50        	movf	0xfa, w, a
+    393e: 12 00        	return
+    3940: 09 6e        	movwf	0x9, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/SWITCH.c:86
+;   sw_states.drl = sw.drl.get();
+    3942: 35 0e        	movlw	0x35
+    3944: f6 6e        	movwf	0xf6, a
+    3946: 2e 0e        	movlw	0x2e
+    3948: f7 6e        	movwf	0xf7, a
+    394a: f8 6a        	clrf	0xf8, a
+    394c: 09 00        	tblrd	*+
+    394e: f5 c4 40 f5  	movff	0x4f5, 0x540
+    3952: 09 00        	tblrd	*+
+    3954: f5 c4 41 f5  	movff	0x4f5, 0x541
+    3958: 02 d8        	rcall	0x395e
+    395a: b8 ef 1c f0  	goto	0x3970
+    395e: 05 00        	push
+    3960: fa 6e        	movwf	0xfa, a
+    3962: 40 50        	movf	0x40, w, a
+    3964: fd 6e        	movwf	0xfd, a
+    3966: 41 50        	movf	0x41, w, a
+    3968: fe 6e        	movwf	0xfe, a
+    396a: ff 6a        	clrf	0xff, a
+    396c: fa 50        	movf	0xfa, w, a
+    396e: 12 00        	return
+    3970: 0a 6e        	movwf	0xa, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/SWITCH.c:87
+;   sw_states.loBeam = sw.loBeam.get();
+    3972: 39 0e        	movlw	0x39
+    3974: f6 6e        	movwf	0xf6, a
+    3976: 2e 0e        	movlw	0x2e
+    3978: f7 6e        	movwf	0xf7, a
+    397a: f8 6a        	clrf	0xf8, a
+    397c: 09 00        	tblrd	*+
+    397e: f5 c4 40 f5  	movff	0x4f5, 0x540
+    3982: 09 00        	tblrd	*+
+    3984: f5 c4 41 f5  	movff	0x4f5, 0x541
+    3988: 02 d8        	rcall	0x398e
+    398a: d0 ef 1c f0  	goto	0x39a0
+    398e: 05 00        	push
+    3990: fa 6e        	movwf	0xfa, a
+    3992: 40 50        	movf	0x40, w, a
+    3994: fd 6e        	movwf	0xfd, a
+    3996: 41 50        	movf	0x41, w, a
+    3998: fe 6e        	movwf	0xfe, a
+    399a: ff 6a        	clrf	0xff, a
+    399c: fa 50        	movf	0xfa, w, a
+    399e: 12 00        	return
+    39a0: 0b 6e        	movwf	0xb, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/SWITCH.c:88
+;   sw_states.hiBeam = sw.hiBeam.get();
+    39a2: 3d 0e        	movlw	0x3d
+    39a4: f6 6e        	movwf	0xf6, a
+    39a6: 2e 0e        	movlw	0x2e
+    39a8: f7 6e        	movwf	0xf7, a
+    39aa: f8 6a        	clrf	0xf8, a
+    39ac: 09 00        	tblrd	*+
+    39ae: f5 c4 40 f5  	movff	0x4f5, 0x540
+    39b2: 09 00        	tblrd	*+
+    39b4: f5 c4 41 f5  	movff	0x4f5, 0x541
+    39b8: 02 d8        	rcall	0x39be
+    39ba: e8 ef 1c f0  	goto	0x39d0
+    39be: 05 00        	push
+    39c0: fa 6e        	movwf	0xfa, a
+    39c2: 40 50        	movf	0x40, w, a
+    39c4: fd 6e        	movwf	0xfd, a
+    39c6: 41 50        	movf	0x41, w, a
+    39c8: fe 6e        	movwf	0xfe, a
+    39ca: ff 6a        	clrf	0xff, a
+    39cc: fa 50        	movf	0xfa, w, a
+    39ce: 12 00        	return
+    39d0: 0c 6e        	movwf	0xc, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/SWITCH.c:89
+;   sw_states.turnLeft = sw.turnLeft.get();
+    39d2: 41 0e        	movlw	0x41
+    39d4: f6 6e        	movwf	0xf6, a
+    39d6: 2e 0e        	movlw	0x2e
+    39d8: f7 6e        	movwf	0xf7, a
+    39da: f8 6a        	clrf	0xf8, a
+    39dc: 09 00        	tblrd	*+
+    39de: f5 c4 40 f5  	movff	0x4f5, 0x540
+    39e2: 09 00        	tblrd	*+
+    39e4: f5 c4 41 f5  	movff	0x4f5, 0x541
+    39e8: 02 d8        	rcall	0x39ee
+    39ea: 00 ef 1d f0  	goto	0x3a00
+    39ee: 05 00        	push
+    39f0: fa 6e        	movwf	0xfa, a
+    39f2: 40 50        	movf	0x40, w, a
+    39f4: fd 6e        	movwf	0xfd, a
+    39f6: 41 50        	movf	0x41, w, a
+    39f8: fe 6e        	movwf	0xfe, a
+    39fa: ff 6a        	clrf	0xff, a
+    39fc: fa 50        	movf	0xfa, w, a
+    39fe: 12 00        	return
+    3a00: 0d 6e        	movwf	0xd, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/SWITCH.c:90
+;   sw_states.turnRight = sw.turnRight.get();
+    3a02: 45 0e        	movlw	0x45
+    3a04: f6 6e        	movwf	0xf6, a
+    3a06: 2e 0e        	movlw	0x2e
+    3a08: f7 6e        	movwf	0xf7, a
+    3a0a: f8 6a        	clrf	0xf8, a
+    3a0c: 09 00        	tblrd	*+
+    3a0e: f5 c4 40 f5  	movff	0x4f5, 0x540
+    3a12: 09 00        	tblrd	*+
+    3a14: f5 c4 41 f5  	movff	0x4f5, 0x541
+    3a18: 02 d8        	rcall	0x3a1e
+    3a1a: 18 ef 1d f0  	goto	0x3a30
+    3a1e: 05 00        	push
+    3a20: fa 6e        	movwf	0xfa, a
+    3a22: 40 50        	movf	0x40, w, a
+    3a24: fd 6e        	movwf	0xfd, a
+    3a26: 41 50        	movf	0x41, w, a
+    3a28: fe 6e        	movwf	0xfe, a
+    3a2a: ff 6a        	clrf	0xff, a
+    3a2c: fa 50        	movf	0xfa, w, a
+    3a2e: 12 00        	return
+    3a30: 0e 6e        	movwf	0xe, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/SWITCH.c:91
+; }
+    3a32: 12 00        	return
+
+00003a34 <_swSetDATA>:
+; _swSetDATA():
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:196
+;   if (ledOff == ON) {
+    3a34: 26 04        	decf	0x26, w, a
+    3a36: d8 a4        	btfss	0xd8, 0x2, a
+    3a38: 20 ef 1d f0  	goto	0x3a40
+    3a3c: 22 ef 1d f0  	goto	0x3a44
+    3a40: 26 ef 1d f0  	goto	0x3a4c
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:197
+;     selectedData = ledOffData;
+    3a44: c9 0e        	movlw	0xc9
+    3a46: 41 6e        	movwf	0x41, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:198
+;   } else if ((mode < MODE_COUNT) && (controlMode < CONTROL_COUNT)) {
+    3a48: 44 ef 1d f0  	goto	0x3a88
+    3a4c: 04 0e        	movlw	0x4
+    3a4e: 28 60        	cpfslt	0x28, a
+    3a50: 2c ef 1d f0  	goto	0x3a58
+    3a54: 2e ef 1d f0  	goto	0x3a5c
+    3a58: 42 ef 1d f0  	goto	0x3a84
+    3a5c: 04 0e        	movlw	0x4
+    3a5e: 27 60        	cpfslt	0x27, a
+    3a60: 34 ef 1d f0  	goto	0x3a68
+    3a64: 36 ef 1d f0  	goto	0x3a6c
+    3a68: 42 ef 1d f0  	goto	0x3a84
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:199
+;     selectedData = linDataTable[mode][controlMode];
+    3a6c: 27 50        	movf	0x27, w, a
+    3a6e: 08 0d        	mullw	0x8
+    3a70: f3 c4 40 f5  	movff	0x4f3, 0x540
+    3a74: 28 50        	movf	0x28, w, a
+    3a76: 20 0d        	mullw	0x20
+    3a78: f3 50        	movf	0xf3, w, a
+    3a7a: 49 0f        	addlw	0x49
+    3a7c: 40 24        	addwf	0x40, w, a
+    3a7e: 41 6e        	movwf	0x41, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:200
+;   } else {
+    3a80: 44 ef 1d f0  	goto	0x3a88
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:202
+;     selectedData = linDataTable[MODE_OFF][CONTROL_NIGHT_P];
+    3a84: 49 0e        	movlw	0x49
+    3a86: 41 6e        	movwf	0x41, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:205
+;   for (index = 0U; index < DATA_LENGTH; ++index) {
+    3a88: 42 6a        	clrf	0x42, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:206
+;     linData[index] = selectedData[index];
+    3a8a: 41 50        	movf	0x41, w, a
+    3a8c: 42 24        	addwf	0x42, w, a
+    3a8e: 40 6e        	movwf	0x40, a
+    3a90: 40 c5 f6 f4  	movff	0x540, 0x4f6
+    3a94: 2e 0e        	movlw	0x2e
+    3a96: f7 6e        	movwf	0xf7, a
+    3a98: f8 6a        	clrf	0xf8, a
+    3a9a: 31 0e        	movlw	0x31
+    3a9c: 42 24        	addwf	0x42, w, a
+    3a9e: d9 6e        	movwf	0xd9, a
+    3aa0: da 6a        	clrf	0xda, a
+    3aa2: 05 0e        	movlw	0x5
+    3aa4: da 22        	addwfc	0xda, f, a
+    3aa6: 08 00        	tblrd	*
+    3aa8: f5 c4 df f4  	movff	0x4f5, 0x4df
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:207
+;   }
+    3aac: 42 2a        	incf	0x42, f, a
+    3aae: 07 0e        	movlw	0x7
+    3ab0: 42 64        	cpfsgt	0x42, a
+    3ab2: 5d ef 1d f0  	goto	0x3aba
+    3ab6: 5f ef 1d f0  	goto	0x3abe
+    3aba: 45 ef 1d f0  	goto	0x3a8a
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:209
+;   if (ledOff != ON) {
+    3abe: 26 04        	decf	0x26, w, a
+    3ac0: d8 b4        	btfsc	0xd8, 0x2, a
+    3ac2: 65 ef 1d f0  	goto	0x3aca
+    3ac6: 67 ef 1d f0  	goto	0x3ace
+    3aca: 77 ef 1d f0  	goto	0x3aee
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:210
+;     if (hiBeam == ON) {
+    3ace: 25 04        	decf	0x25, w, a
+    3ad0: d8 a4        	btfss	0xd8, 0x2, a
+    3ad2: 6d ef 1d f0  	goto	0x3ada
+    3ad6: 6f ef 1d f0  	goto	0x3ade
+    3ada: 74 ef 1d f0  	goto	0x3ae8
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:211
+;       linData[1] = (uint8_t)(linData[1] | HI_BEAM_MASK);
+    3ade: 32 50        	movf	0x32, w, a
+    3ae0: 80 09        	iorlw	0x80
+    3ae2: 32 6e        	movwf	0x32, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:212
+;     } else {
+    3ae4: 77 ef 1d f0  	goto	0x3aee
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:213
+;       linData[1] = (uint8_t)(linData[1] & (uint8_t)(~HI_BEAM_MASK));
+    3ae8: 32 50        	movf	0x32, w, a
+    3aea: 7f 0b        	andlw	0x7f
+    3aec: 32 6e        	movwf	0x32, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:216
+; }
+    3aee: 12 00        	return
+
+00003af0 <__ptext48>:
+; _UART1_Read():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:149
+;     }
+    3af0: b2 a0        	btfss	0xb2, 0x0, a
+    3af2: 7d ef 1d f0  	goto	0x3afa
+    3af6: 7f ef 1d f0  	goto	0x3afe
+    3afa: 78 ef 1d f0  	goto	0x3af0
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:151
+;     uart1RxLastError.status = 0;
+    3afe: 1f 6a        	clrf	0x1f, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:153
+;     if(U1ERRIRbits.FERIF){
+    3b00: 02 01        	movlb	0x2
+    3b02: b2 a7        	btfss	0xb2, 0x3, b
+    3b04: 86 ef 1d f0  	goto	0x3b0c
+    3b08: 88 ef 1d f0  	goto	0x3b10
+    3b0c: 96 ef 1d f0  	goto	0x3b2c
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:154
+;         uart1RxLastError.ferr = 1;
+    3b10: 1f 82        	bsf	0x1f, 0x1, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:155
+;         UART1_FramingErrorHandler();
+    3b12: 02 d8        	rcall	0x3b18
+    3b14: 96 ef 1d f0  	goto	0x3b2c
+    3b18: 05 00        	push
+    3b1a: fa 6e        	movwf	0xfa, a
+    3b1c: 05 01        	movlb	0x5
+    3b1e: aa 51        	movf	0xaa, w, b
+    3b20: fd 6e        	movwf	0xfd, a
+    3b22: ab 51        	movf	0xab, w, b
+    3b24: fe 6e        	movwf	0xfe, a
+    3b26: ff 6a        	clrf	0xff, a
+    3b28: fa 50        	movf	0xfa, w, a
+    3b2a: 12 00        	return
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:158
+;     if(U1ERRIRbits.RXFOIF){
+    3b2c: 02 01        	movlb	0x2
+    3b2e: b2 a3        	btfss	0xb2, 0x1, b
+    3b30: 9c ef 1d f0  	goto	0x3b38
+    3b34: 9e ef 1d f0  	goto	0x3b3c
+    3b38: ac ef 1d f0  	goto	0x3b58
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:159
+;         uart1RxLastError.oerr = 1;
+    3b3c: 1f 84        	bsf	0x1f, 0x2, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:160
+;         UART1_OverrunErrorHandler();
+    3b3e: 02 d8        	rcall	0x3b44
+    3b40: ac ef 1d f0  	goto	0x3b58
+    3b44: 05 00        	push
+    3b46: fa 6e        	movwf	0xfa, a
+    3b48: 05 01        	movlb	0x5
+    3b4a: a8 51        	movf	0xa8, w, b
+    3b4c: fd 6e        	movwf	0xfd, a
+    3b4e: a9 51        	movf	0xa9, w, b
+    3b50: fe 6e        	movwf	0xfe, a
+    3b52: ff 6a        	clrf	0xff, a
+    3b54: fa 50        	movf	0xfa, w, a
+    3b56: 12 00        	return
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:163
+;     if(uart1RxLastError.status){
+    3b58: 1f 50        	movf	0x1f, w, a
+    3b5a: d8 b4        	btfsc	0xd8, 0x2, a
+    3b5c: b2 ef 1d f0  	goto	0x3b64
+    3b60: b4 ef 1d f0  	goto	0x3b68
+    3b64: c1 ef 1d f0  	goto	0x3b82
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:164
+;         UART1_ErrorHandler();
+    3b68: 02 d8        	rcall	0x3b6e
+    3b6a: c1 ef 1d f0  	goto	0x3b82
+    3b6e: 05 00        	push
+    3b70: fa 6e        	movwf	0xfa, a
+    3b72: 05 01        	movlb	0x5
+    3b74: a6 51        	movf	0xa6, w, b
+    3b76: fd 6e        	movwf	0xfd, a
+    3b78: a7 51        	movf	0xa7, w, b
+    3b7a: fe 6e        	movwf	0xfe, a
+    3b7c: ff 6a        	clrf	0xff, a
+    3b7e: fa 50        	movf	0xfa, w, a
+    3b80: 12 00        	return
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:167
+;     return U1RXB;
+    3b82: 02 01        	movlb	0x2
+    3b84: a1 51        	movf	0xa1, w, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:168
+; }
+    3b86: 12 00        	return
+
+00003b88 <__ptext106>:
+; __end_of_UART1_Read():
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:117
+;     LIN_StopDma();
+    3b88: f3 ec 22 f0  	call	0x45e6
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:118
+;     if ((!success) && (bus_state != LIN_STATE_IDLE)) {
+    3b8c: 42 50        	movf	0x42, w, a
+    3b8e: d8 a4        	btfss	0xd8, 0x2, a
+    3b90: cc ef 1d f0  	goto	0x3b98
+    3b94: ce ef 1d f0  	goto	0x3b9c
+    3b98: d8 ef 1d f0  	goto	0x3bb0
+    3b9c: 24 50        	movf	0x24, w, a
+    3b9e: d8 b4        	btfsc	0xd8, 0x2, a
+    3ba0: d4 ef 1d f0  	goto	0x3ba8
+    3ba4: d6 ef 1d f0  	goto	0x3bac
+    3ba8: d8 ef 1d f0  	goto	0x3bb0
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:119
+;         LIN_ResetFrame();
+    3bac: 29 ec 22 f0  	call	0x4452
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:122
+;     slot->last_status = success;
+    3bb0: 20 ee 06 f0  	lfsr	0x2, 0x6
+    3bb4: 40 50        	movf	0x40, w, a
+    3bb6: d9 26        	addwf	0xd9, f, a
+    3bb8: 41 50        	movf	0x41, w, a
+    3bba: da 22        	addwfc	0xda, f, a
+    3bbc: 42 c5 df f4  	movff	0x542, 0x4df
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:123
+;     slot_started_ms = now;
+    3bc0: 43 c5 17 f5  	movff	0x543, 0x517
+    3bc4: 44 c5 18 f5  	movff	0x544, 0x518
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:124
+;     slot_delay_ms = slot->slot_delay_ms;
+    3bc8: 20 ee 04 f0  	lfsr	0x2, 0x4
+    3bcc: 40 50        	movf	0x40, w, a
+    3bce: d9 26        	addwf	0xd9, f, a
+    3bd0: 41 50        	movf	0x41, w, a
+    3bd2: da 22        	addwfc	0xda, f, a
+    3bd4: de c4 15 f5  	movff	0x4de, 0x515
+    3bd8: dd c4 16 f5  	movff	0x4dd, 0x516
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:125
+;     if (slot_delay_ms < LIN_MIN_SLOT_DELAY_MS) {
+    3bdc: 16 50        	movf	0x16, w, a
+    3bde: 07 e1        	bnz	0x3bee
+    3be0: 0f 0e        	movlw	0xf
+    3be2: 15 5c        	subwf	0x15, w, a
+    3be4: d8 b0        	btfsc	0xd8, 0x0, a
+    3be6: f7 ef 1d f0  	goto	0x3bee
+    3bea: f9 ef 1d f0  	goto	0x3bf2
+    3bee: fc ef 1d f0  	goto	0x3bf8
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:126
+;         slot_delay_ms = LIN_MIN_SLOT_DELAY_MS;
+    3bf2: 16 6a        	clrf	0x16, a
+    3bf4: 0f 0e        	movlw	0xf
+    3bf6: 15 6e        	movwf	0x15, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:129
+;     current_slot++;
+    3bf8: 22 2a        	incf	0x22, f, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:130
+;     if (current_slot >= sched_count) {
+    3bfa: 23 50        	movf	0x23, w, a
+    3bfc: 22 5c        	subwf	0x22, w, a
+    3bfe: d8 a0        	btfss	0xd8, 0x0, a
+    3c00: 04 ef 1e f0  	goto	0x3c08
+    3c04: 06 ef 1e f0  	goto	0x3c0c
+    3c08: 07 ef 1e f0  	goto	0x3c0e
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:131
+;         current_slot = 0;
+    3c0c: 22 6a        	clrf	0x22, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:133
+;     bus_state = LIN_STATE_IDLE;
+    3c0e: 24 6a        	clrf	0x24, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:134
+; }
+    3c10: 12 00        	return
+
+00003c12 <__ptext104>:
+; __end_of_LIN_FinishSlot():
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:63
+; static uint8_t LIN_ProtectedId(uint8_t id) {
+    3c12: 44 6e        	movwf	0x44, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:64
+;     uint8_t protected_id = id & 0x3Fu;
+    3c14: 44 50        	movf	0x44, w, a
+    3c16: 3f 0b        	andlw	0x3f
+    3c18: 47 6e        	movwf	0x47, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:65
+;     uint8_t parity0 = (protected_id ^ (protected_id >> 1) ^ (protected_id >> 2) ^ (protected_id >> 4)) & 1u;
+    3c1a: 47 c5 40 f5  	movff	0x547, 0x540
+    3c1e: 40 3a        	swapf	0x40, f, a
+    3c20: 0f 0e        	movlw	0xf
+    3c22: 40 16        	andwf	0x40, f, a
+    3c24: 47 c5 41 f5  	movff	0x547, 0x541
+    3c28: d8 90        	bcf	0xd8, 0x0, a
+    3c2a: 41 32        	rrcf	0x41, f, a
+    3c2c: d8 90        	bcf	0xd8, 0x0, a
+    3c2e: 41 32        	rrcf	0x41, f, a
+    3c30: d8 90        	bcf	0xd8, 0x0, a
+    3c32: 47 30        	rrcf	0x47, w, a
+    3c34: 41 18        	xorwf	0x41, w, a
+    3c36: 40 18        	xorwf	0x40, w, a
+    3c38: 47 18        	xorwf	0x47, w, a
+    3c3a: 01 0b        	andlw	0x1
+    3c3c: 45 6e        	movwf	0x45, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:66
+;     uint8_t parity1 = ((protected_id >> 1) ^ (protected_id >> 3) ^ (protected_id >> 4) ^ (protected_id >> 5)) ^ 1u;
+    3c3e: 47 c5 40 f5  	movff	0x547, 0x540
+    3c42: 05 0e        	movlw	0x5
+    3c44: 41 6e        	movwf	0x41, a
+    3c46: d8 90        	bcf	0xd8, 0x0, a
+    3c48: 40 32        	rrcf	0x40, f, a
+    3c4a: 41 2e        	decfsz	0x41, f, a
+    3c4c: 23 ef 1e f0  	goto	0x3c46
+    3c50: 47 c5 42 f5  	movff	0x547, 0x542
+    3c54: 42 3a        	swapf	0x42, f, a
+    3c56: 0f 0e        	movlw	0xf
+    3c58: 42 16        	andwf	0x42, f, a
+    3c5a: 47 c5 43 f5  	movff	0x547, 0x543
+    3c5e: d8 90        	bcf	0xd8, 0x0, a
+    3c60: 43 32        	rrcf	0x43, f, a
+    3c62: d8 90        	bcf	0xd8, 0x0, a
+    3c64: 43 32        	rrcf	0x43, f, a
+    3c66: d8 90        	bcf	0xd8, 0x0, a
+    3c68: 43 32        	rrcf	0x43, f, a
+    3c6a: d8 90        	bcf	0xd8, 0x0, a
+    3c6c: 47 30        	rrcf	0x47, w, a
+    3c6e: 43 18        	xorwf	0x43, w, a
+    3c70: 42 18        	xorwf	0x42, w, a
+    3c72: 40 18        	xorwf	0x40, w, a
+    3c74: 01 0a        	xorlw	0x1
+    3c76: 46 6e        	movwf	0x46, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:67
+;     return (uint8_t) (protected_id | (parity0 << 6) | (parity1 << 7));
+    3c78: 40 6a        	clrf	0x40, a
+    3c7a: 46 a0        	btfss	0x46, 0x0, a
+    3c7c: 01 d0        	bra	0x3c80
+    3c7e: 40 8e        	bsf	0x40, 0x7, a
+    3c80: 45 40        	rrncf	0x45, w, a
+    3c82: e8 42        	rrncf	0xe8, f, a
+    3c84: c0 0b        	andlw	0xc0
+    3c86: 40 10        	iorwf	0x40, w, a
+    3c88: 47 10        	iorwf	0x47, w, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:68
+; }
+    3c8a: 12 00        	return
+
+00003c8c <__ptext101>:
+; _LIN_StartTxResponse():
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:90
+;     for (uint8_t i = 0; i < LIN_DATA_LEN; i++) {
+    3c8c: 46 6a        	clrf	0x46, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:91
+;         dma_tx_data[i] = slot->data_ptr[i];
+    3c8e: 20 ee 02 f0  	lfsr	0x2, 0x2
+    3c92: 40 50        	movf	0x40, w, a
+    3c94: d9 26        	addwf	0xd9, f, a
+    3c96: 41 50        	movf	0x41, w, a
+    3c98: da 22        	addwfc	0xda, f, a
+    3c9a: de c4 44 f5  	movff	0x4de, 0x544
+    3c9e: dd c4 45 f5  	movff	0x4dd, 0x545
+    3ca2: 46 50        	movf	0x46, w, a
+    3ca4: 44 24        	addwf	0x44, w, a
+    3ca6: d9 6e        	movwf	0xd9, a
+    3ca8: 00 0e        	movlw	0x0
+    3caa: 45 20        	addwfc	0x45, w, a
+    3cac: da 6e        	movwf	0xda, a
+    3cae: 29 0e        	movlw	0x29
+    3cb0: 46 24        	addwf	0x46, w, a
+    3cb2: e1 6e        	movwf	0xe1, a
+    3cb4: e2 6a        	clrf	0xe2, a
+    3cb6: 05 0e        	movlw	0x5
+    3cb8: e2 22        	addwfc	0xe2, f, a
+    3cba: df c4 e7 f4  	movff	0x4df, 0x4e7
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:92
+;     }
+    3cbe: 46 2a        	incf	0x46, f, a
+    3cc0: 07 0e        	movlw	0x7
+    3cc2: 46 64        	cpfsgt	0x46, a
+    3cc4: 66 ef 1e f0  	goto	0x3ccc
+    3cc8: 68 ef 1e f0  	goto	0x3cd0
+    3ccc: 47 ef 1e f0  	goto	0x3c8e
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:94
+;     DMASELECT = LIN_DMA_TX_CHANNEL;
+    3cd0: 00 01        	movlb	0x0
+    3cd2: e8 6b        	clrf	0xe8, b
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:95
+;     DMAnCON0 = 0;
+    3cd4: fc 6b        	clrf	0xfc, b
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:96
+;     DMAnSSA = (uint24_t) dma_tx_data;
+    3cd6: 29 0e        	movlw	0x29
+    3cd8: f9 6f        	movwf	0xf9, b
+    3cda: 05 0e        	movlw	0x5
+    3cdc: fa 6f        	movwf	0xfa, b
+    3cde: 00 0e        	movlw	0x0
+    3ce0: fb 6f        	movwf	0xfb, b
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:97
+;     PIR2bits.DMA1SCNTIF = 0;
+    3ce2: b0 98        	bcf	0xb0, 0x4, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:98
+;     tx_dma_done = false;
+    3ce4: 21 6a        	clrf	0x21, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:99
+;     tx_started_ms = now;
+    3ce6: 42 c5 11 f5  	movff	0x542, 0x511
+    3cea: 43 c5 12 f5  	movff	0x543, 0x512
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:100
+;     bus_state = LIN_STATE_TX_DMA_BUSY;
+    3cee: 02 0e        	movlw	0x2
+    3cf0: 24 6e        	movwf	0x24, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:103
+;     DMAnCON0bits.EN = 1;
+    3cf2: fc 8f        	bsf	0xfc, 0x7, b
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:104
+;     DMAnCON0bits.SIRQEN = 1;
+    3cf4: fc 8d        	bsf	0xfc, 0x6, b
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:105
+;     U1P2 = LIN_DATA_LEN;
+    3cf6: 02 01        	movlb	0x2
+    3cf8: a8 6b        	clrf	0xa8, b
+    3cfa: 08 0e        	movlw	0x8
+    3cfc: a7 6f        	movwf	0xa7, b
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:106
+; }
+    3cfe: 12 00        	return
+
+00003d00 <__ptext102>:
+; _LIN_StartHeader():
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:141
+; static void LIN_StartHeader(uint8_t id, uint16_t now) {
+    3d00: 47 6e        	movwf	0x47, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:143
+;     U1FIFObits.RXBE = 1;
+    3d02: 02 01        	movlb	0x2
+    3d04: b0 83        	bsf	0xb0, 0x1, b
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:144
+;     U1ERRIR = 0;
+    3d06: b2 6b        	clrf	0xb2, b
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:145
+;     U1FIFObits.TXWRE = 0;
+    3d08: b0 9f        	bcf	0xb0, 0x7, b
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:146
+;     U1CON2bits.C0EN = ((id != 0x3Cu) && (id != 0x3Du));
+    3d0a: 46 6a        	clrf	0x46, a
+    3d0c: 3c 0e        	movlw	0x3c
+    3d0e: 47 18        	xorwf	0x47, w, a
+    3d10: d8 b4        	btfsc	0xd8, 0x2, a
+    3d12: 8d ef 1e f0  	goto	0x3d1a
+    3d16: 8f ef 1e f0  	goto	0x3d1e
+    3d1a: 9a ef 1e f0  	goto	0x3d34
+    3d1e: 3d 0e        	movlw	0x3d
+    3d20: 47 18        	xorwf	0x47, w, a
+    3d22: d8 b4        	btfsc	0xd8, 0x2, a
+    3d24: 96 ef 1e f0  	goto	0x3d2c
+    3d28: 98 ef 1e f0  	goto	0x3d30
+    3d2c: 9a ef 1e f0  	goto	0x3d34
+    3d30: 01 0e        	movlw	0x1
+    3d32: 46 6e        	movwf	0x46, a
+    3d34: 46 b0        	btfsc	0x46, 0x0, a
+    3d36: 02 d0        	bra	0x3d3c
+    3d38: ad 97        	bcf	0xad, 0x3, b
+    3d3a: 02 d0        	bra	0x3d40
+    3d3c: 02 01        	movlb	0x2
+    3d3e: ad 87        	bsf	0xad, 0x3, b
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:148
+;     U1P2 = 0;
+    3d40: a8 6b        	clrf	0xa8, b
+    3d42: 00 0e        	movlw	0x0
+    3d44: a7 6f        	movwf	0xa7, b
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:149
+;     U1P3 = 0;
+    3d46: aa 6b        	clrf	0xaa, b
+    3d48: 00 0e        	movlw	0x0
+    3d4a: a9 6f        	movwf	0xa9, b
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:150
+;     frame_started_ms = now;
+    3d4c: 44 c5 13 f5  	movff	0x544, 0x513
+    3d50: 45 c5 14 f5  	movff	0x545, 0x514
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:151
+;     bus_state = LIN_STATE_WAIT_PID;
+    3d54: 01 0e        	movlw	0x1
+    3d56: 24 6e        	movwf	0x24, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:152
+;     LIN_ArmRxDma(&dma_rx_pid, 1);
+    3d58: 39 0e        	movlw	0x39
+    3d5a: 40 6e        	movwf	0x40, a
+    3d5c: 05 0e        	movlw	0x5
+    3d5e: 41 6e        	movwf	0x41, a
+    3d60: 43 6a        	clrf	0x43, a
+    3d62: 01 0e        	movlw	0x1
+    3d64: 42 6e        	movwf	0x42, a
+    3d66: f6 ec 20 f0  	call	0x41ec
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:153
+;     U1P1L = id;
+    3d6a: 47 c5 a5 f2  	movff	0x547, 0x2a5
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:154
+; }
+    3d6e: 12 00        	return
+
+00003d70 <start_initialization>:
+; __initialization():
+    3d70: a6 0e        	movlw	0xa6
+    3d72: f6 6e        	movwf	0xf6, a
+    3d74: 42 0e        	movlw	0x42
+    3d76: f7 6e        	movwf	0xf7, a
+    3d78: 00 0e        	movlw	0x0
+    3d7a: f8 6e        	movwf	0xf8, a
+    3d7c: 01 ee 82 f1  	lfsr	0x0, 0x582
+    3d80: 10 ee 1d f0  	lfsr	0x1, 0x1d
+    3d84: 09 00        	tblrd	*+
+    3d86: f5 c4 ee f4  	movff	0x4f5, 0x4ee
+    3d8a: e5 50        	movf	0xe5, w, a
+    3d8c: e1 50        	movf	0xe1, w, a
+    3d8e: fa e1        	bnz	0x3f84
+    3d90: 72 0e        	movlw	0x72
+    3d92: f6 6e        	movwf	0xf6, a
+    3d94: 46 0e        	movlw	0x46
+    3d96: f7 6e        	movwf	0xf7, a
+    3d98: 00 0e        	movlw	0x0
+    3d9a: f8 6e        	movwf	0xf8, a
+    3d9c: 01 ee 4a f1  	lfsr	0x0, 0x54a
+    3da0: 10 ee 08 f0  	lfsr	0x1, 0x8
+    3da4: 09 00        	tblrd	*+
+    3da6: f5 c4 ee f4  	movff	0x4f5, 0x4ee
+    3daa: e5 50        	movf	0xe5, w, a
+    3dac: e1 50        	movf	0xe1, w, a
+    3dae: fa e1        	bnz	0x3fa4
+    3db0: 01 ee 60 f1  	lfsr	0x0, 0x560
+    3db4: 22 0e        	movlw	0x22
+    3db6: ee 6a        	clrf	0xee, a
+    3db8: e8 06        	decf	0xe8, f, a
+    3dba: fd e1        	bnz	0x3fb6
+    3dbc: 01 ee 01 f1  	lfsr	0x0, 0x501
+    3dc0: 39 0e        	movlw	0x39
+    3dc2: ee 6a        	clrf	0xee, a
+    3dc4: e8 06        	decf	0xe8, f, a
+    3dc6: fd e1        	bnz	0x3fc2
+    3dc8: 04 01        	movlb	0x4
+    3dca: 08 0e        	movlw	0x8
+    3dcc: 5d 6f        	movwf	0x5d, b
+    3dce: 00 0e        	movlw	0x0
+    3dd0: 5e 6f        	movwf	0x5e, b
+    3dd2: 00 0e        	movlw	0x0
+    3dd4: 5f 6f        	movwf	0x5f, b
+
+00003dd6 <end_of_initialization>:
+; __end_of__initialization():
+    3dd6: 00 01        	movlb	0x0
+    3dd8: 62 ef 21 f0  	goto	0x42c4
+
+00003ddc <__ptext95>:
+; _DMA2_Initialize():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:63
+;     DMASELECT = 0x01;
+    3ddc: 01 0e        	movlw	0x1
+    3dde: 00 01        	movlb	0x0
+    3de0: e8 6f        	movwf	0xe8, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:65
+;     DMAnSSA = (uint24_t)&U1RXB;
+    3de2: a1 0e        	movlw	0xa1
+    3de4: f9 6f        	movwf	0xf9, b
+    3de6: 02 0e        	movlw	0x2
+    3de8: fa 6f        	movwf	0xfa, b
+    3dea: 00 0e        	movlw	0x0
+    3dec: fb 6f        	movwf	0xfb, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:67
+;     DMAnDSA= (uint16_t)&DstVarName1;
+    3dee: 05 0e        	movlw	0x5
+    3df0: f1 6f        	movwf	0xf1, b
+    3df2: 69 0e        	movlw	0x69
+    3df4: f0 6f        	movwf	0xf0, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:69
+;     DMAnCON1 = 0x60;
+    3df6: 60 0e        	movlw	0x60
+    3df8: fd 6f        	movwf	0xfd, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:71
+;     DMAnSSZ = 1;
+    3dfa: f8 6b        	clrf	0xf8, b
+    3dfc: 01 0e        	movlw	0x1
+    3dfe: f7 6f        	movwf	0xf7, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:73
+;     DMAnDSZ = 9;
+    3e00: ef 6b        	clrf	0xef, b
+    3e02: 09 0e        	movlw	0x9
+    3e04: ee 6f        	movwf	0xee, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:75
+;     DMAnSIRQ = 0x20;
+    3e06: 20 0e        	movlw	0x20
+    3e08: ff 6f        	movwf	0xff, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:77
+;     DMAnAIRQ = 0x00;
+    3e0a: fe 6b        	clrf	0xfe, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:80
+;     PIR6bits.DMA2DCNTIF = 0; 
+    3e0c: b4 9a        	bcf	0xb4, 0x5, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:82
+;     PIR6bits.DMA2SCNTIF = 0; 
+    3e0e: b4 98        	bcf	0xb4, 0x4, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:84
+;     PIR6bits.DMA2AIF = 0; 
+    3e10: b4 9e        	bcf	0xb4, 0x7, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:86
+;     PIR6bits.DMA2ORIF =0; 
+    3e12: b4 9c        	bcf	0xb4, 0x6, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:88
+;     PIE6bits.DMA2DCNTIE = 1;
+    3e14: a4 8a        	bsf	0xa4, 0x5, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:89
+; 	DMA2_SetDCNTIInterruptHandler(DMA2_DefaultInterruptHandler);
+    3e16: 00 0e        	movlw	0x0
+    3e18: 40 6e        	movwf	0x40, a
+    3e1a: 47 0e        	movlw	0x47
+    3e1c: 41 6e        	movwf	0x41, a
+    3e1e: 2f ec 23 f0  	call	0x465e
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:90
+;     PIE6bits.DMA2SCNTIE = 0;
+    3e22: a4 98        	bcf	0xa4, 0x4, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:91
+;     PIE6bits.DMA2AIE = 0;
+    3e24: a4 9e        	bcf	0xa4, 0x7, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:92
+;     PIE6bits.DMA2ORIE = 0;
+    3e26: a4 9c        	bcf	0xa4, 0x6, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:95
+;     DMAnCON0 = 0xC0;
+    3e28: c0 0e        	movlw	0xc0
+    3e2a: 00 01        	movlb	0x0
+    3e2c: fc 6f        	movwf	0xfc, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:97
+; }
+    3e2e: 12 00        	return
+
+00003e30 <__ptext17>:
+; _PublishLinData():
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:93
+;   globalInterruptWasEnabled = INTCON0bits.GIE;
+    3e30: 00 0e        	movlw	0x0
+    3e32: d6 be        	btfsc	0xd6, 0x7, a
+    3e34: 01 0e        	movlw	0x1
+    3e36: 42 6e        	movwf	0x42, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:94
+;   INTCON0bits.GIE = 0;
+    3e38: d6 9e        	bcf	0xd6, 0x7, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:95
+;   for (index = 0U; index < DATA_LENGTH; ++index) {
+    3e3a: 43 6a        	clrf	0x43, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:96
+;     tx_id01_buf[index] = sourceData[index];
+    3e3c: 43 50        	movf	0x43, w, a
+    3e3e: 40 24        	addwf	0x40, w, a
+    3e40: d9 6e        	movwf	0xd9, a
+    3e42: 00 0e        	movlw	0x0
+    3e44: 41 20        	addwfc	0x41, w, a
+    3e46: da 6e        	movwf	0xda, a
+    3e48: 4a 0e        	movlw	0x4a
+    3e4a: 43 24        	addwf	0x43, w, a
+    3e4c: e1 6e        	movwf	0xe1, a
+    3e4e: e2 6a        	clrf	0xe2, a
+    3e50: 05 0e        	movlw	0x5
+    3e52: e2 22        	addwfc	0xe2, f, a
+    3e54: df c4 e7 f4  	movff	0x4df, 0x4e7
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:97
+;   }
+    3e58: 43 2a        	incf	0x43, f, a
+    3e5a: 07 0e        	movlw	0x7
+    3e5c: 43 64        	cpfsgt	0x43, a
+    3e5e: 33 ef 1f f0  	goto	0x3e66
+    3e62: 35 ef 1f f0  	goto	0x3e6a
+    3e66: 1e ef 1f f0  	goto	0x3e3c
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:99
+;   tx_id00_buf[0] = tx_id01_buf[0];
+    3e6a: 4a c5 97 f5  	movff	0x54a, 0x597
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:100
+;   tx_id00_buf[1] = tx_id01_buf[1];
+    3e6e: 4b c5 98 f5  	movff	0x54b, 0x598
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:101
+;   tx_id00_buf[2] = tx_id01_buf[2];
+    3e72: 4c c5 99 f5  	movff	0x54c, 0x599
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:102
+;   INTCON0bits.GIE = globalInterruptWasEnabled;
+    3e76: 42 b0        	btfsc	0x42, 0x0, a
+    3e78: 02 d0        	bra	0x3e7e
+    3e7a: d6 9e        	bcf	0xd6, 0x7, a
+    3e7c: 01 d0        	bra	0x3e80
+    3e7e: d6 8e        	bsf	0xd6, 0x7, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:103
+; }
+    3e80: 12 00        	return
+
+00003e82 <__ptext97>:
+; __end_of_PublishLinData():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:63
+;     DMASELECT = 0x00;
+    3e82: 00 01        	movlb	0x0
+    3e84: e8 6b        	clrf	0xe8, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:65
+;     DMAnSSA = (uint24_t)&SrcVarName0;
+    3e86: 72 0e        	movlw	0x72
+    3e88: f9 6f        	movwf	0xf9, b
+    3e8a: 05 0e        	movlw	0x5
+    3e8c: fa 6f        	movwf	0xfa, b
+    3e8e: 00 0e        	movlw	0x0
+    3e90: fb 6f        	movwf	0xfb, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:67
+;     DMAnDSA = (uint16_t)&U1TXB;
+    3e92: 02 0e        	movlw	0x2
+    3e94: f1 6f        	movwf	0xf1, b
+    3e96: a3 0e        	movlw	0xa3
+    3e98: f0 6f        	movwf	0xf0, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:69
+;     DMAnCON1 = 0x03;
+    3e9a: 03 0e        	movlw	0x3
+    3e9c: fd 6f        	movwf	0xfd, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:71
+;     DMAnSSZ = 8;
+    3e9e: f8 6b        	clrf	0xf8, b
+    3ea0: 08 0e        	movlw	0x8
+    3ea2: f7 6f        	movwf	0xf7, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:73
+;     DMAnDSZ = 1;
+    3ea4: ef 6b        	clrf	0xef, b
+    3ea6: 01 0e        	movlw	0x1
+    3ea8: ee 6f        	movwf	0xee, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:75
+;     DMAnSIRQ = 0x21;
+    3eaa: 21 0e        	movlw	0x21
+    3eac: ff 6f        	movwf	0xff, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:77
+;     DMAnAIRQ = 0x00;
+    3eae: fe 6b        	clrf	0xfe, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:80
+;     PIR2bits.DMA1DCNTIF = 0; 
+    3eb0: b0 9a        	bcf	0xb0, 0x5, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:82
+;     PIR2bits.DMA1SCNTIF = 0; 
+    3eb2: b0 98        	bcf	0xb0, 0x4, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:84
+;     PIR2bits.DMA1AIF = 0; 
+    3eb4: b0 9e        	bcf	0xb0, 0x7, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:86
+;     PIR2bits.DMA1ORIF =0; 
+    3eb6: b0 9c        	bcf	0xb0, 0x6, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:88
+;     PIE2bits.DMA1DCNTIE = 0;
+    3eb8: a0 9a        	bcf	0xa0, 0x5, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:89
+;     PIE2bits.DMA1SCNTIE = 1; 
+    3eba: a0 88        	bsf	0xa0, 0x4, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:90
+; 	DMA1_SetSCNTIInterruptHandler(DMA1_DefaultInterruptHandler);
+    3ebc: fe 0e        	movlw	0xfe
+    3ebe: 40 6e        	movwf	0x40, a
+    3ec0: 46 0e        	movlw	0x46
+    3ec2: 41 6e        	movwf	0x41, a
+    3ec4: 34 ec 23 f0  	call	0x4668
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:91
+;     PIE2bits.DMA1AIE = 0;
+    3ec8: a0 9e        	bcf	0xa0, 0x7, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:92
+;     PIE2bits.DMA1ORIE = 0;
+    3eca: a0 9c        	bcf	0xa0, 0x6, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:95
+;     DMAnCON0 = 0xC0;
+    3ecc: c0 0e        	movlw	0xc0
+    3ece: 00 01        	movlb	0x0
+    3ed0: fc 6f        	movwf	0xfc, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:97
+; }
+    3ed2: 12 00        	return
+
+00003ed4 <__ptext85>:
+; __ptext85():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:73
+;     U1P1L = 0x00;
+    3ed4: 02 01        	movlb	0x2
+    3ed6: a5 6b        	clrf	0xa5, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:76
+;     U1P1H = 0x00;
+    3ed8: a6 6b        	clrf	0xa6, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:79
+;     U1P2L = 0x00;
+    3eda: a7 6b        	clrf	0xa7, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:82
+;     U1P2H = 0x00;
+    3edc: a8 6b        	clrf	0xa8, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:85
+;     U1P3L = 0x00;
+    3ede: a9 6b        	clrf	0xa9, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:88
+;     U1P3H = 0x00;
+    3ee0: aa 6b        	clrf	0xaa, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:91
+;     U1CON0 = 0xBC;
+    3ee2: bc 0e        	movlw	0xbc
+    3ee4: ab 6f        	movwf	0xab, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:94
+;     U1CON1 = 0x80;
+    3ee6: 80 0e        	movlw	0x80
+    3ee8: ac 6f        	movwf	0xac, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:97
+;     U1CON2 = 0x04;
+    3eea: 04 0e        	movlw	0x4
+    3eec: ad 6f        	movwf	0xad, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:100
+;     U1BRGL = 0xFF;
+    3eee: ae 69        	setf	0xae, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:103
+;     U1BRGH = 0x05;
+    3ef0: 05 0e        	movlw	0x5
+    3ef2: af 6f        	movwf	0xaf, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:106
+;     U1FIFO = 0x00;
+    3ef4: b0 6b        	clrf	0xb0, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:109
+;     U1UIR = 0x00;
+    3ef6: b1 6b        	clrf	0xb1, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:112
+;     U1ERRIR = 0x00;
+    3ef8: b2 6b        	clrf	0xb2, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:115
+;     U1ERRIE = 0x00;
+    3efa: b3 6b        	clrf	0xb3, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:118
+;     UART1_SetFramingErrorHandler(UART1_DefaultFramingErrorHandler);
+    3efc: f8 0e        	movlw	0xf8
+    3efe: 40 6e        	movwf	0x40, a
+    3f00: 46 0e        	movlw	0x46
+    3f02: 41 6e        	movwf	0x41, a
+    3f04: 20 ec 23 f0  	call	0x4640
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:119
+;     UART1_SetOverrunErrorHandler(UART1_DefaultOverrunErrorHandler);
+    3f08: f6 0e        	movlw	0xf6
+    3f0a: 40 6e        	movwf	0x40, a
+    3f0c: 46 0e        	movlw	0x46
+    3f0e: 41 6e        	movwf	0x41, a
+    3f10: 1b ec 23 f0  	call	0x4636
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:120
+;     UART1_SetErrorHandler(UART1_DefaultErrorHandler);
+    3f14: fa 0e        	movlw	0xfa
+    3f16: 40 6e        	movwf	0x40, a
+    3f18: 46 0e        	movlw	0x46
+    3f1a: 41 6e        	movwf	0x41, a
+    3f1c: 25 ec 23 f0  	call	0x464a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:122
+;     uart1RxLastError.status = 0;
+    3f20: 1f 6a        	clrf	0x1f, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:124
+; }
+    3f22: 12 00        	return
+
+00003f24 <__ptext92>:
+; __ptext92():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/pin_manager.c:60
+;     LATA = 0x00;
+    3f24: be 6a        	clrf	0xbe, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/pin_manager.c:61
+;     LATB = 0x00;
+    3f26: bf 6a        	clrf	0xbf, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/pin_manager.c:62
+;     LATC = 0x00;
+    3f28: c0 6a        	clrf	0xc0, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/pin_manager.c:67
+;     TRISE = 0x08;
+    3f2a: 08 0e        	movlw	0x8
+    3f2c: ca 6e        	movwf	0xca, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/pin_manager.c:68
+;     TRISA = 0xFF;
+    3f2e: c6 68        	setf	0xc6, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/pin_manager.c:69
+;     TRISB = 0xFE;
+    3f30: fe 0e        	movlw	0xfe
+    3f32: c7 6e        	movwf	0xc7, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/pin_manager.c:70
+;     TRISC = 0xC0;
+    3f34: c0 0e        	movlw	0xc0
+    3f36: c8 6e        	movwf	0xc8, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/pin_manager.c:75
+;     ANSELC = 0xFF;
+    3f38: 04 01        	movlb	0x4
+    3f3a: 10 69        	setf	0x10, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/pin_manager.c:76
+;     ANSELB = 0xF4;
+    3f3c: f4 0e        	movlw	0xf4
+    3f3e: 08 6f        	movwf	0x8, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/pin_manager.c:77
+;     ANSELA = 0xC0;
+    3f40: c0 0e        	movlw	0xc0
+    3f42: 00 6f        	movwf	0x0, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/pin_manager.c:82
+;     WPUE = 0x00;
+    3f44: 21 6b        	clrf	0x21, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/pin_manager.c:83
+;     WPUB = 0x00;
+    3f46: 09 6b        	clrf	0x9, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/pin_manager.c:84
+;     WPUA = 0x00;
+    3f48: 01 6b        	clrf	0x1, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/pin_manager.c:85
+;     WPUC = 0x00;
+    3f4a: 11 6b        	clrf	0x11, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/pin_manager.c:90
+;     ODCONA = 0x00;
+    3f4c: 02 6b        	clrf	0x2, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/pin_manager.c:91
+;     ODCONB = 0x00;
+    3f4e: 0a 6b        	clrf	0xa, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/pin_manager.c:92
+;     ODCONC = 0x00;
+    3f50: 12 6b        	clrf	0x12, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/pin_manager.c:97
+;     SLRCONA = 0xFF;
+    3f52: 03 69        	setf	0x3, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/pin_manager.c:98
+;     SLRCONB = 0xFF;
+    3f54: 0b 69        	setf	0xb, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/pin_manager.c:99
+;     SLRCONC = 0xFF;
+    3f56: 13 69        	setf	0x13, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/pin_manager.c:104
+;     INLVLA = 0xFF;
+    3f58: 04 69        	setf	0x4, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/pin_manager.c:105
+;     INLVLB = 0xFF;
+    3f5a: 0c 69        	setf	0xc, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/pin_manager.c:106
+;     INLVLC = 0xFF;
+    3f5c: 14 69        	setf	0x14, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/pin_manager.c:107
+;     INLVLE = 0x08;
+    3f5e: 08 0e        	movlw	0x8
+    3f60: 24 6f        	movwf	0x24, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/pin_manager.c:116
+;     RB0PPS = 0x20;   //RB0->UART1:TX1;    
+    3f62: 20 0e        	movlw	0x20
+    3f64: 02 01        	movlb	0x2
+    3f66: 09 6f        	movwf	0x9, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/pin_manager.c:117
+;     U1RXPPS = 0x09;   //RB1->UART1:RX1;    
+    3f68: 09 0e        	movlw	0x9
+    3f6a: 72 6f        	movwf	0x72, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/pin_manager.c:118
+; }
+    3f6c: 12 00        	return
+
+00003f6e <__ptext94>:
+; __end_of_PIN_MANAGER_Initialize():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/interrupt_manager.c:54
+;     INTCON0bits.IPEN = 1;
+    3f6e: d6 8a        	bsf	0xd6, 0x5, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/interrupt_manager.c:56
+;     bool state = (unsigned char)GIE;
+    3f70: 00 0e        	movlw	0x0
+    3f72: d6 be        	btfsc	0xd6, 0x7, a
+    3f74: 01 0e        	movlw	0x1
+    3f76: 40 6e        	movwf	0x40, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/interrupt_manager.c:57
+;     GIE = 0;
+    3f78: d6 9e        	bcf	0xd6, 0x7, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/interrupt_manager.c:58
+;     IVTLOCK = 0x55;
+    3f7a: 55 0e        	movlw	0x55
+    3f7c: 04 01        	movlb	0x4
+    3f7e: 59 6f        	movwf	0x59, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/interrupt_manager.c:59
+;     IVTLOCK = 0xAA;
+    3f80: aa 0e        	movlw	0xaa
+    3f82: 59 6f        	movwf	0x59, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/interrupt_manager.c:60
+;     IVTLOCKbits.IVTLOCKED = 0x00; // unlock IVT
+    3f84: 59 91        	bcf	0x59, 0x0, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/interrupt_manager.c:62
+;     IVTBASEU = 0;
+    3f86: 5f 6b        	clrf	0x5f, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/interrupt_manager.c:63
+;     IVTBASEH = 0;
+    3f88: 5e 6b        	clrf	0x5e, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/interrupt_manager.c:64
+;     IVTBASEL = 8;
+    3f8a: 08 0e        	movlw	0x8
+    3f8c: 5d 6f        	movwf	0x5d, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/interrupt_manager.c:66
+;     IVTLOCK = 0x55;
+    3f8e: 55 0e        	movlw	0x55
+    3f90: 59 6f        	movwf	0x59, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/interrupt_manager.c:67
+;     IVTLOCK = 0xAA;
+    3f92: aa 0e        	movlw	0xaa
+    3f94: 59 6f        	movwf	0x59, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/interrupt_manager.c:68
+;     IVTLOCKbits.IVTLOCKED = 0x01; // lock IVT
+    3f96: 59 81        	bsf	0x59, 0x0, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/interrupt_manager.c:70
+;     GIE = state;
+    3f98: 40 b0        	btfsc	0x40, 0x0, a
+    3f9a: 02 d0        	bra	0x3fa0
+    3f9c: d6 9e        	bcf	0xd6, 0x7, a
+    3f9e: 01 d0        	bra	0x3fa2
+    3fa0: d6 8e        	bsf	0xd6, 0x7, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/interrupt_manager.c:73
+;     IPR6bits.DMA2DCNTIP = 1;
+    3fa2: 03 01        	movlb	0x3
+    3fa4: 68 8b        	bsf	0x68, 0x5, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/interrupt_manager.c:74
+;     IPR2bits.DMA1SCNTIP = 1;
+    3fa6: 64 89        	bsf	0x64, 0x4, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/interrupt_manager.c:75
+;     IPR3bits.TMR0IP = 1;
+    3fa8: 65 8f        	bsf	0x65, 0x7, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/interrupt_manager.c:76
+; }
+    3faa: 12 00        	return
+
+00003fac <__ptext110>:
+; _DMA1_DMASCNTI_ISR():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:184
+; void __interrupt(irq(IRQ_DMA1SCNT),base(8)) DMA1_DMASCNTI_ISR()
+    3fac: fa c4 3a f5  	movff	0x4fa, 0x53a
+    3fb0: fb c4 3b f5  	movff	0x4fb, 0x53b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:187
+;     PIR2bits.DMA1SCNTIF = 0;
+    3fb4: b0 98        	bcf	0xb0, 0x4, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:189
+;     if (DMA1_SCNTI_InterruptHandler)
+    3fb6: 56 50        	movf	0x56, w, a
+    3fb8: 57 10        	iorwf	0x57, w, a
+    3fba: d8 b4        	btfsc	0xd8, 0x2, a
+    3fbc: e2 ef 1f f0  	goto	0x3fc4
+    3fc0: e4 ef 1f f0  	goto	0x3fc8
+    3fc4: f0 ef 1f f0  	goto	0x3fe0
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:190
+;             DMA1_SCNTI_InterruptHandler();
+    3fc8: 02 d8        	rcall	0x3fce
+    3fca: f0 ef 1f f0  	goto	0x3fe0
+    3fce: 05 00        	push
+    3fd0: fa 6e        	movwf	0xfa, a
+    3fd2: 56 50        	movf	0x56, w, a
+    3fd4: fd 6e        	movwf	0xfd, a
+    3fd6: 57 50        	movf	0x57, w, a
+    3fd8: fe 6e        	movwf	0xfe, a
+    3fda: ff 6a        	clrf	0xff, a
+    3fdc: fa 50        	movf	0xfa, w, a
+    3fde: 12 00        	return
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:191
+; }
+    3fe0: 3b c5 fb f4  	movff	0x53b, 0x4fb
+    3fe4: 3a c5 fa f4  	movff	0x53a, 0x4fa
+    3fe8: 11 00        	retfie	1
+
+Disassembly of section text113:
+
+00003fec <__ptext113>:
+; __ptext113():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:184
+; void __interrupt(irq(IRQ_DMA2DCNT),base(8)) DMA2_DMADCNTI_ISR()
+    3fec: fa c4 3c f5  	movff	0x4fa, 0x53c
+    3ff0: fb c4 3d f5  	movff	0x4fb, 0x53d
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:187
+;     PIR6bits.DMA2DCNTIF = 0;
+    3ff4: b4 9a        	bcf	0xb4, 0x5, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:189
+;     if (DMA2_DCNTI_InterruptHandler)
+    3ff6: 54 50        	movf	0x54, w, a
+    3ff8: 55 10        	iorwf	0x55, w, a
+    3ffa: d8 b4        	btfsc	0xd8, 0x2, a
+    3ffc: 02 ef 20 f0  	goto	0x4004
+    4000: 04 ef 20 f0  	goto	0x4008
+    4004: 10 ef 20 f0  	goto	0x4020
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:190
+;             DMA2_DCNTI_InterruptHandler();
+    4008: 02 d8        	rcall	0x400e
+    400a: 10 ef 20 f0  	goto	0x4020
+    400e: 05 00        	push
+    4010: fa 6e        	movwf	0xfa, a
+    4012: 54 50        	movf	0x54, w, a
+    4014: fd 6e        	movwf	0xfd, a
+    4016: 55 50        	movf	0x55, w, a
+    4018: fe 6e        	movwf	0xfe, a
+    401a: ff 6a        	clrf	0xff, a
+    401c: fa 50        	movf	0xfa, w, a
+    401e: 12 00        	return
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:191
+; }
+    4020: 3d c5 fb f4  	movff	0x53d, 0x4fb
+    4024: 3c c5 fa f4  	movff	0x53c, 0x4fa
+    4028: 11 00        	retfie	1
+
+Disassembly of section text116:
+
+00004704 <__ptext116>:
+; _Default_ISR():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/interrupt_manager.c:80
+; }
+    4704: 11 00        	retfie	1
+
+00004706 <__ptext119>:
+; _TMR0_DefaultInterruptHandler():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/tmr0.c:142
+; }
+    4706: 12 00        	return
+
+Disassembly of section text117:
+
+0000402c <__ptext117>:
+; _TMR0_ISR():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/tmr0.c:122
+; void __interrupt(irq(TMR0),base(8)) TMR0_ISR()
+    402c: fa c4 3e f5  	movff	0x4fa, 0x53e
+    4030: fb c4 3f f5  	movff	0x4fb, 0x53f
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/tmr0.c:125
+;     PIR3bits.TMR0IF = 0;
+    4034: b1 9e        	bcf	0xb1, 0x7, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/tmr0.c:126
+;     if(TMR0_InterruptHandler)
+    4036: 52 50        	movf	0x52, w, a
+    4038: 53 10        	iorwf	0x53, w, a
+    403a: d8 b4        	btfsc	0xd8, 0x2, a
+    403c: 22 ef 20 f0  	goto	0x4044
+    4040: 24 ef 20 f0  	goto	0x4048
+    4044: 30 ef 20 f0  	goto	0x4060
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/tmr0.c:128
+;         TMR0_InterruptHandler();
+    4048: 02 d8        	rcall	0x404e
+    404a: 30 ef 20 f0  	goto	0x4060
+    404e: 05 00        	push
+    4050: fa 6e        	movwf	0xfa, a
+    4052: 52 50        	movf	0x52, w, a
+    4054: fd 6e        	movwf	0xfd, a
+    4056: 53 50        	movf	0x53, w, a
+    4058: fe 6e        	movwf	0xfe, a
+    405a: ff 6a        	clrf	0xff, a
+    405c: fa 50        	movf	0xfa, w, a
+    405e: 12 00        	return
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/tmr0.c:132
+; }
+    4060: 3f c5 fb f4  	movff	0x53f, 0x4fb
+    4064: 3e c5 fa f4  	movff	0x53e, 0x4fa
+    4068: 11 00        	retfie	1
+
+0000406a <__ptext26>:
+; __end_of_TMR0_ISR():
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:177
+;     LIN_StopDma();
+    406a: f3 ec 22 f0  	call	0x45e6
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:178
+;     if (bus_state != LIN_STATE_IDLE) {
+    406e: 24 50        	movf	0x24, w, a
+    4070: d8 b4        	btfsc	0xd8, 0x2, a
+    4072: 3d ef 20 f0  	goto	0x407a
+    4076: 3f ef 20 f0  	goto	0x407e
+    407a: 41 ef 20 f0  	goto	0x4082
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:179
+;         LIN_ResetFrame();
+    407e: 29 ec 22 f0  	call	0x4452
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:182
+;     sched_table = table;
+    4082: 45 c5 0f f5  	movff	0x545, 0x50f
+    4086: 46 c5 10 f5  	movff	0x546, 0x510
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:183
+;     sched_count = count;
+    408a: 47 c5 23 f5  	movff	0x547, 0x523
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:184
+;     current_slot = 0;
+    408e: 22 6a        	clrf	0x22, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:185
+;     slot_started_ms = LIN_Now();
+    4090: 6c ec 20 f0  	call	0x40d8
+    4094: 40 c5 17 f5  	movff	0x540, 0x517
+    4098: 41 c5 18 f5  	movff	0x541, 0x518
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:186
+;     slot_delay_ms = 0;
+    409c: 16 6a        	clrf	0x16, a
+    409e: 00 0e        	movlw	0x0
+    40a0: 15 6e        	movwf	0x15, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:187
+;     bus_state = LIN_STATE_IDLE;
+    40a2: 24 6a        	clrf	0x24, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:188
+; }
+    40a4: 12 00        	return
+
+000040a6 <_board_init>:
+; __end_of_LIN_DMA_SetSchedule():
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:107
+;   DMA_SetDMAPriority();
+    40a6: 07 ec 21 f0  	call	0x420e
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:108
+;   TMR0_SetInterruptHandler(LIN_DMA_Tick1ms);
+    40aa: ba 0e        	movlw	0xba
+    40ac: 40 6e        	movwf	0x40, a
+    40ae: 46 0e        	movlw	0x46
+    40b0: 41 6e        	movwf	0x41, a
+    40b2: 2a ec 23 f0  	call	0x4654
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:109
+;   LIN_DMA_Init();
+    40b6: c1 ec 20 f0  	call	0x4182
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:110
+;   LIN_DMA_SetSchedule(lin_schedule, SCHED_COUNT);
+    40ba: 82 0e        	movlw	0x82
+    40bc: 45 6e        	movwf	0x45, a
+    40be: 05 0e        	movlw	0x5
+    40c0: 46 6e        	movwf	0x46, a
+    40c2: 03 0e        	movlw	0x3
+    40c4: 47 6e        	movwf	0x47, a
+    40c6: 35 ec 20 f0  	call	0x406a
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:112
+;   LED_Init();
+    40ca: f1 ec 1b f0  	call	0x37e2
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:113
+;   Clear_No_Call_Warning();
+    40ce: 7a ec 23 f0  	call	0x46f4
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:114
+;   swState_update();
+    40d2: 88 ec 1c f0  	call	0x3910
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:116
+; }
+    40d6: 12 00        	return
+
+000040d8 <__ptext105>:
+; _LIN_Now():
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:52
+;     bool gie_high = INTCON0bits.GIEH;
+    40d8: d6 be        	btfsc	0xd6, 0x7, a
+    40da: 71 ef 20 f0  	goto	0x40e2
+    40de: 74 ef 20 f0  	goto	0x40e8
+    40e2: 01 0e        	movlw	0x1
+    40e4: 75 ef 20 f0  	goto	0x40ea
+    40e8: 00 0e        	movlw	0x0
+    40ea: 44 6e        	movwf	0x44, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:53
+;     INTERRUPT_GlobalInterruptHighDisable();
+    40ec: d6 9e        	bcf	0xd6, 0x7, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:54
+;     uint16_t now = tick_ms;
+    40ee: 19 c5 42 f5  	movff	0x519, 0x542
+    40f2: 1a c5 43 f5  	movff	0x51a, 0x543
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:55
+;     INTCON0bits.GIEH = gie_high;
+    40f6: 44 b0        	btfsc	0x44, 0x0, a
+    40f8: 02 d0        	bra	0x40fe
+    40fa: d6 9e        	bcf	0xd6, 0x7, a
+    40fc: 01 d0        	bra	0x4100
+    40fe: d6 8e        	bsf	0xd6, 0x7, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:56
+;     return now;
+    4100: 42 c5 40 f5  	movff	0x542, 0x540
+    4104: 43 c5 41 f5  	movff	0x543, 0x541
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:57
+; }
+    4108: 12 00        	return
+
+0000410a <__ptext43>:
+; __ptext43():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:133
+;     return (bool)(PIR4bits.U1TXIF && U1CON0bits.TXEN);
+    410a: 40 6a        	clrf	0x40, a
+    410c: b2 a2        	btfss	0xb2, 0x1, a
+    410e: 8b ef 20 f0  	goto	0x4116
+    4112: 8d ef 20 f0  	goto	0x411a
+    4116: 97 ef 20 f0  	goto	0x412e
+    411a: 02 01        	movlb	0x2
+    411c: ab ab        	btfss	0xab, 0x5, b
+    411e: 93 ef 20 f0  	goto	0x4126
+    4122: 95 ef 20 f0  	goto	0x412a
+    4126: 97 ef 20 f0  	goto	0x412e
+    412a: 01 0e        	movlw	0x1
+    412c: 40 6e        	movwf	0x40, a
+    412e: 40 50        	movf	0x40, w, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/uart1.c:134
+; }
+    4130: 12 00        	return
+
+00004132 <__ptext100>:
+; __end_of_UART1_is_tx_ready():
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:137
+;     return U1FIFObits.TXBE && U1ERRIRbits.TXMTIF;
+    4132: 40 6a        	clrf	0x40, a
+    4134: 02 01        	movlb	0x2
+    4136: b0 ab        	btfss	0xb0, 0x5, b
+    4138: a0 ef 20 f0  	goto	0x4140
+    413c: a2 ef 20 f0  	goto	0x4144
+    4140: ab ef 20 f0  	goto	0x4156
+    4144: b2 af        	btfss	0xb2, 0x7, b
+    4146: a7 ef 20 f0  	goto	0x414e
+    414a: a9 ef 20 f0  	goto	0x4152
+    414e: ab ef 20 f0  	goto	0x4156
+    4152: 01 0e        	movlw	0x1
+    4154: 40 6e        	movwf	0x40, a
+    4156: 40 50        	movf	0x40, w, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:139
+; }
+    4158: 12 00        	return
+
+0000415a <__ptext109>:
+; __end_of_LIN_TxIdle():
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:60
+;     return (uint16_t) (now - start) >= delay;
+    415a: 42 50        	movf	0x42, w, a
+    415c: 40 5c        	subwf	0x40, w, a
+    415e: 46 6e        	movwf	0x46, a
+    4160: 43 50        	movf	0x43, w, a
+    4162: 41 58        	subwfb	0x41, w, a
+    4164: 47 6e        	movwf	0x47, a
+    4166: 44 50        	movf	0x44, w, a
+    4168: 46 5c        	subwf	0x46, w, a
+    416a: 45 50        	movf	0x45, w, a
+    416c: 47 58        	subwfb	0x47, w, a
+    416e: d8 b0        	btfsc	0xd8, 0x0, a
+    4170: bc ef 20 f0  	goto	0x4178
+    4174: bf ef 20 f0  	goto	0x417e
+    4178: 01 0e        	movlw	0x1
+    417a: c0 ef 20 f0  	goto	0x4180
+    417e: 00 0e        	movlw	0x0
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:61
+; }
+    4180: 12 00        	return
+
+00004182 <__ptext27>:
+; __ptext27():
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:169
+;     LIN_StopDma();
+    4182: f3 ec 22 f0  	call	0x45e6
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:170
+;     DMA1_SetSCNTIInterruptHandler(LIN_DMA1_TxComplete_ISR);
+    4186: ae 0e        	movlw	0xae
+    4188: 40 6e        	movwf	0x40, a
+    418a: 46 0e        	movlw	0x46
+    418c: 41 6e        	movwf	0x41, a
+    418e: 34 ec 23 f0  	call	0x4668
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:171
+;     DMA2_SetDCNTIInterruptHandler(LIN_DMA2_RxComplete_ISR);
+    4192: b4 0e        	movlw	0xb4
+    4194: 40 6e        	movwf	0x40, a
+    4196: 46 0e        	movlw	0x46
+    4198: 41 6e        	movwf	0x41, a
+    419a: 2f ec 23 f0  	call	0x465e
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:172
+;     LIN_ResetFrame();
+    419e: 29 ec 22 f0  	call	0x4452
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:173
+;     bus_state = LIN_STATE_IDLE;
+    41a2: 24 6a        	clrf	0x24, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:174
+; }
+    41a4: 12 00        	return
+
+000041a6 <__ptext89>:
+; _TMR0_Initialize():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/tmr0.c:67
+;     T0CON1 = 0x46;
+    41a6: 46 0e        	movlw	0x46
+    41a8: 03 01        	movlb	0x3
+    41aa: 1b 6f        	movwf	0x1b, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/tmr0.c:70
+;     TMR0H = 0xF9;
+    41ac: f9 0e        	movlw	0xf9
+    41ae: 19 6f        	movwf	0x19, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/tmr0.c:73
+;     TMR0L = 0x00;
+    41b0: 18 6b        	clrf	0x18, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/tmr0.c:76
+;     PIR3bits.TMR0IF = 0;
+    41b2: b1 9e        	bcf	0xb1, 0x7, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/tmr0.c:79
+;     PIE3bits.TMR0IE = 1;
+    41b4: a1 8e        	bsf	0xa1, 0x7, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/tmr0.c:82
+;     TMR0_SetInterruptHandler(TMR0_DefaultInterruptHandler);
+    41b6: 06 0e        	movlw	0x6
+    41b8: 40 6e        	movwf	0x40, a
+    41ba: 47 0e        	movlw	0x47
+    41bc: 41 6e        	movwf	0x41, a
+    41be: 2a ec 23 f0  	call	0x4654
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/tmr0.c:85
+;     T0CON0 = 0x80;
+    41c2: 80 0e        	movlw	0x80
+    41c4: 03 01        	movlb	0x3
+    41c6: 1a 6f        	movwf	0x1a, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/tmr0.c:86
+; }
+    41c8: 12 00        	return
+
+000041ca <__ptext84>:
+; __end_of_TMR0_Initialize():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/mcc.c:52
+;     INTERRUPT_Initialize();
+    41ca: b7 ec 1f f0  	call	0x3f6e
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/mcc.c:53
+;     PMD_Initialize();
+    41ce: 1e ec 22 f0  	call	0x443c
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/mcc.c:54
+;     PIN_MANAGER_Initialize();
+    41d2: 92 ec 1f f0  	call	0x3f24
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/mcc.c:55
+;     OSCILLATOR_Initialize();
+    41d6: a0 ec 22 f0  	call	0x4540
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/mcc.c:56
+;     DMA2_Initialize();
+    41da: ee ec 1e f0  	call	0x3ddc
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/mcc.c:57
+;     DMA1_Initialize();
+    41de: 41 ec 1f f0  	call	0x3e82
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/mcc.c:58
+;     TMR0_Initialize();
+    41e2: d3 ec 20 f0  	call	0x41a6
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/mcc.c:59
+;     UART1_Initialize();
+    41e6: 6a ec 1f f0  	call	0x3ed4
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/mcc.c:60
+; }
+    41ea: 12 00        	return
+
+000041ec <__ptext103>:
+; __end_of_SYSTEM_Initialize():
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:78
+;     DMASELECT = LIN_DMA_RX_CHANNEL;
+    41ec: 01 0e        	movlw	0x1
+    41ee: 00 01        	movlb	0x0
+    41f0: e8 6f        	movwf	0xe8, b
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:79
+;     DMAnCON0 = 0;
+    41f2: fc 6b        	clrf	0xfc, b
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:81
+;     DMAnDSA = (uint16_t) ((uintptr_t) destination & 0xFFFFu);
+    41f4: 40 c5 f0 f0  	movff	0x540, 0xf0
+    41f8: 41 c5 f1 f0  	movff	0x541, 0xf1
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:82
+;     DMAnDSZ = count;
+    41fc: 42 c5 ee f0  	movff	0x542, 0xee
+    4200: 43 c5 ef f0  	movff	0x543, 0xef
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:83
+;     PIR6bits.DMA2DCNTIF = 0;
+    4204: b4 9a        	bcf	0xb4, 0x5, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:84
+;     rx_dma_done = false;
+    4206: 20 6a        	clrf	0x20, a
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:85
+;     DMAnCON0bits.EN = 1;
+    4208: fc 8f        	bsf	0xfc, 0x7, b
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:86
+;     DMAnCON0bits.SIRQEN = 1;
+    420a: fc 8d        	bsf	0xfc, 0x6, b
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:87
+; }
+    420c: 12 00        	return
+
+0000420e <__ptext41>:
+; _DMA_SetDMAPriority():
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:158
+;     PRLOCK = 0x55;
+    420e: 55 0e        	movlw	0x55
+    4210: 00 01        	movlb	0x0
+    4212: b4 6f        	movwf	0xb4, b
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:159
+;     PRLOCK = 0xAA;
+    4214: aa 0e        	movlw	0xaa
+    4216: b4 6f        	movwf	0xb4, b
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:160
+;     PRLOCKbits.PRLOCKED = 0;
+    4218: b4 91        	bcf	0xb4, 0x0, b
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:161
+;     DMA1PR = 1;
+    421a: 01 0e        	movlw	0x1
+    421c: b6 6f        	movwf	0xb6, b
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:162
+;     DMA2PR = 1;
+    421e: 01 0e        	movlw	0x1
+    4220: b7 6f        	movwf	0xb7, b
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:163
+;     PRLOCK = 0x55;
+    4222: 55 0e        	movlw	0x55
+    4224: b4 6f        	movwf	0xb4, b
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:164
+;     PRLOCK = 0xAA;
+    4226: aa 0e        	movlw	0xaa
+    4228: b4 6f        	movwf	0xb4, b
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:165
+;     PRLOCKbits.PRLOCKED = 1;
+    422a: b4 81        	bsf	0xb4, 0x0, b
+; D:\yiming\00work\Q84LIN_TX_V06.X/lin_master_dma.c:166
+; }
+    422c: 12 00        	return
+
+0000422e <_board_update>:
+; __end_of_DMA_SetDMAPriority():
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:219
+;   swState_update();
+    422e: 88 ec 1c f0  	call	0x3910
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:220
+;   swSetModeControl();
+    4232: 3e ec 1b f0  	call	0x367c
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:221
+;   swSetDATA();
+    4236: 1a ec 1d f0  	call	0x3a34
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:222
+;   PublishLinData(linData);
+    423a: 31 0e        	movlw	0x31
+    423c: 40 6e        	movwf	0x40, a
+    423e: 05 0e        	movlw	0x5
+    4240: 41 6e        	movwf	0x41, a
+    4242: 18 ec 1f f0  	call	0x3e30
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:223
+;   swSetLED();
+    4246: 62 ec 19 f0  	call	0x32c4
+; D:\yiming\00work\Q84LIN_TX_V06.X/BOARD.c:224
+; }
+    424a: 12 00        	return
+
+0000424c <__ptext66>:
+; __end_of_board_update():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:172
+; void DMA2_SetDMAPriority(uint8_t priority)
+    424c: 40 6e        	movwf	0x40, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:175
+; 	PRLOCK = 0x55;
+    424e: 55 0e        	movlw	0x55
+    4250: 00 01        	movlb	0x0
+    4252: b4 6f        	movwf	0xb4, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:176
+; 	PRLOCK = 0xAA;
+    4254: aa 0e        	movlw	0xaa
+    4256: b4 6f        	movwf	0xb4, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:177
+; 	PRLOCKbits.PRLOCKED = 0;
+    4258: b4 91        	bcf	0xb4, 0x0, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:178
+; 	DMA2PR = priority;
+    425a: 40 c5 b7 f0  	movff	0x540, 0xb7
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:179
+; 	PRLOCK = 0x55;
+    425e: 55 0e        	movlw	0x55
+    4260: b4 6f        	movwf	0xb4, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:180
+; 	PRLOCK = 0xAA;
+    4262: aa 0e        	movlw	0xaa
+    4264: b4 6f        	movwf	0xb4, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:181
+; 	PRLOCKbits.PRLOCKED = 1;
+    4266: b4 81        	bsf	0xb4, 0x0, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:182
+; }
+    4268: 12 00        	return
+
+0000426a <__ptext68>:
+; __ptext68():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:99
+; void DMA2_SelectSourceRegion(uint8_t region)
+    426a: 41 6e        	movwf	0x41, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:101
+;     DMASELECT = 0x01;
+    426c: 01 0e        	movlw	0x1
+    426e: 00 01        	movlb	0x0
+    4270: e8 6f        	movwf	0xe8, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:102
+; 	DMAnCON1bits.SMR  = region;
+    4272: 41 c5 40 f5  	movff	0x541, 0x540
+    4276: 40 46        	rlncf	0x40, f, a
+    4278: 40 46        	rlncf	0x40, f, a
+    427a: 40 46        	rlncf	0x40, f, a
+    427c: fd 51        	movf	0xfd, w, b
+    427e: 40 18        	xorwf	0x40, w, a
+    4280: e7 0b        	andlw	0xe7
+    4282: 40 18        	xorwf	0x40, w, a
+    4284: fd 6f        	movwf	0xfd, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma2.c:103
+; }
+    4286: 12 00        	return
+
+00004288 <__ptext79>:
+; __ptext79():
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:172
+; void DMA1_SetDMAPriority(uint8_t priority)
+    4288: 40 6e        	movwf	0x40, a
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:175
+; 	PRLOCK = 0x55;
+    428a: 55 0e        	movlw	0x55
+    428c: 00 01        	movlb	0x0
+    428e: b4 6f        	movwf	0xb4, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:176
+; 	PRLOCK = 0xAA;
+    4290: aa 0e        	movlw	0xaa
+    4292: b4 6f        	movwf	0xb4, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:177
+; 	PRLOCKbits.PRLOCKED = 0;
+    4294: b4 91        	bcf	0xb4, 0x0, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:178
+; 	DMA1PR = priority;
+    4296: 40 c5 b6 f0  	movff	0x540, 0xb6
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:179
+; 	PRLOCK = 0x55;
+    429a: 55 0e        	movlw	0x55
+    429c: b4 6f        	movwf	0xb4, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:180
+; 	PRLOCK = 0xAA;
+    429e: aa 0e        	movlw	0xaa
+    42a0: b4 6f        	movwf	0xb4, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:181
+; 	PRLOCKbits.PRLOCKED = 1;
+    42a2: b4 81        	bsf	0xb4, 0x0, b
+; D:\yiming\00work\Q84LIN_TX_V06.X\mcc_generated_files/dma1.c:182
+; }
+    42a4: 12 00        	return
